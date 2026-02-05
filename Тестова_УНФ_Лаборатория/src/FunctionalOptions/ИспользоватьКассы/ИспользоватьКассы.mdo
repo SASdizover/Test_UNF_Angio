@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f6d3419e-9258-4884-aa36-9e79b0cf51db">
+  <name>ИспользоватьКассы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать кассы</value>
+  </synonym>
+  <location>Constant.ИспользоватьКассы</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.Кассы</content>
+</mdclass:FunctionalOption>

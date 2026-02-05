@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c6628d7d-f618-4849-988c-764df5da0358">
+  <name>РМКМаркаКрасная</name>
+  <synonym>
+    <key>ru</key>
+    <value>РМК Марка красная</value>
+  </synonym>
+  <availabilityForChoice>true</availabilityForChoice>
+</mdclass:CommonPicture>

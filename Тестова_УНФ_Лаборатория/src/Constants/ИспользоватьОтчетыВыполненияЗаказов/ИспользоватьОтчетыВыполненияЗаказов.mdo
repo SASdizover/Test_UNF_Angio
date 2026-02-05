@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="aca4a33f-b1c9-4316-9999-d1d0645f3ee9">
+  <producedTypes>
+    <managerType typeId="cf558e6b-c814-4327-85dc-e9baa7b71c72" valueTypeId="3219eadc-ab80-48c5-ab9e-c706eef9fe6d"/>
+    <valueManagerType typeId="7e51cc81-8973-497e-8ae3-53804e2830f5" valueTypeId="8a152b96-3bb3-47cb-9bb0-c8227f492e13"/>
+    <valueKeyType typeId="3239ff81-8825-4078-890f-5831ada3e04c" valueTypeId="d36f0326-4391-4a99-bb81-7a01be88cbbf"/>
+  </producedTypes>
+  <name>ИспользоватьОтчетыВыполненияЗаказов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать отчеты выполнения заказов</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

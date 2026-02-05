@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cd047cf1-a110-4af8-af3a-e503ad4defc1">
+  <producedTypes>
+    <managerType typeId="f0549b35-cd09-44b3-8c66-3965670623a3" valueTypeId="b2eb2807-c077-4a76-9e57-069247372f02"/>
+    <valueManagerType typeId="1b3318c5-1619-4496-acfb-c42adda6f985" valueTypeId="a58a2b7a-59d4-4b89-ba6f-90758590f601"/>
+    <valueKeyType typeId="da432b16-8588-441a-9a02-46d34e99ca1e" valueTypeId="ff419d42-753e-4698-930a-acb1534d71c2"/>
+  </producedTypes>
+  <name>ИспользоватьСтруктурныеЕдиницы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать структурные единицы</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1e9549ee-d63c-4637-8674-ca9b17e80d46">
+  <name>ПримерыЭкрановПриНачалеРаботы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Примеры экранов при начале работы</value>
+  </synonym>
+</mdclass:CommonPicture>

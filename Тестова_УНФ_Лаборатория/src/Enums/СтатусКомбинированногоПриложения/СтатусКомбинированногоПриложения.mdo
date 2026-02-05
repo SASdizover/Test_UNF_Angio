@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9d86f5d4-4e34-4cdd-9247-958f22bcab01">
+  <producedTypes>
+    <refType typeId="243486f7-3d99-4095-8a4c-57a205e357ca" valueTypeId="10cf0047-fece-4d84-9487-11eba5f6126b"/>
+    <listType typeId="33376e9b-c16b-4789-a2f0-fc320e45f3eb" valueTypeId="fbc1767a-27ff-4544-82c8-ce3728752e61"/>
+    <managerType typeId="b2994a92-2e88-4849-a398-7901fe507e5e" valueTypeId="4fc09068-8570-4f4b-9471-4c2b8fbfc1f1"/>
+  </producedTypes>
+  <name>СтатусКомбинированногоПриложения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статус комбинированного приложения</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="ec758f7a-cb95-48c7-9513-695c62f8c9b4">
+    <name>ЗарегистрированоОбновление</name>
+    <synonym>
+      <key>ru</key>
+      <value>Зарегистрировано обновление</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4e3ac7b3-55d5-46d9-8a3b-012624bd7cc6">
+    <name>ЗарегистрированоУдаление</name>
+    <synonym>
+      <key>ru</key>
+      <value>Зарегистрировано удаление</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ccd38cfa-3b65-45f4-9e5f-726bbee9354c">
+    <name>НеИспользовалось</name>
+    <synonym>
+      <key>ru</key>
+      <value>Не использовалось</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="5935a61b-49e3-4b78-be91-27a8d492d40b">
+    <name>Отключено</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отключено</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3426f94b-cd63-445e-8fc1-fbd9ad512ac6">
+    <name>Подключено</name>
+    <synonym>
+      <key>ru</key>
+      <value>Подключено</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

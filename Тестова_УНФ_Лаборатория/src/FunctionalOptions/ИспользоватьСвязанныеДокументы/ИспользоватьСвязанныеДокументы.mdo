@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7d90c794-c640-47cf-8aaa-df18a265410a">
+  <name>ИспользоватьСвязанныеДокументы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать связанные документы</value>
+  </synonym>
+  <location>Constant.ИспользоватьСвязанныеДокументы</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>CommonCommand.СвязанныеДокументы</content>
+  <content>DataProcessor.ДокументыПоКритериюОтбора.Command.ДокументыПоКонтрагенту</content>
+  <content>DataProcessor.ДокументыПоКритериюОтбора.Command.ДокументыПоДоговору</content>
+  <content>DataProcessor.ДокументыПоКритериюОтбора.Command.ДокументыПоНоменклатуре</content>
+  <content>DataProcessor.ДокументыПоКритериюОтбора.Command.ДокументыПоПроекту</content>
+</mdclass:FunctionalOption>

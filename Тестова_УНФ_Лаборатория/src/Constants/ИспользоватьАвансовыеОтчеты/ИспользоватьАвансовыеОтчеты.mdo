@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="233a7df8-b26f-4ea9-bc3d-58b863043798">
+  <producedTypes>
+    <managerType typeId="e75db580-4173-436f-b165-05a5f1f2ec85" valueTypeId="fe1f2d2f-a26b-4194-b2b4-b818afc3c37c"/>
+    <valueManagerType typeId="3e7e5c48-256a-45ae-b799-46cf6d2c3595" valueTypeId="47245c3f-c307-4075-b205-328657413105"/>
+    <valueKeyType typeId="d5963aff-44bc-4465-a185-66318f5650ac" valueTypeId="03378fef-341d-4f86-bf2a-fc2c90aac9b7"/>
+  </producedTypes>
+  <name>ИспользоватьАвансовыеОтчеты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать авансовые отчеты</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

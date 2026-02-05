@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="39e1376c-afb3-475d-aaef-a67116ead54d">
+  <name>НастроитьСовместноеИспользованиеСВнешнейУчетнойСистемой</name>
+  <synonym>
+    <key>ru</key>
+    <value>1С:БухОбслуживание</value>
+  </synonym>
+  <group>NavigationPanelOrdinary</group>
+  <commandParameterType/>
+  <representation>Auto</representation>
+</mdclass:CommonCommand>

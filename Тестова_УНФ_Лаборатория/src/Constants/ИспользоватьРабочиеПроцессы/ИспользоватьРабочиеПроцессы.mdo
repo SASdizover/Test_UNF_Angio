@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f911183a-2443-4a50-b8c1-d4e7ae4caf72">
+  <producedTypes>
+    <managerType typeId="11009483-5256-4e38-84a5-f588af71015f" valueTypeId="0ecfcc26-163e-4598-9183-58587daa2425"/>
+    <valueManagerType typeId="eed81d04-f6e9-4386-a6da-e0b65ae65334" valueTypeId="655d18aa-abe5-47a5-919d-b9bd15c715d6"/>
+    <valueKeyType typeId="d918bc08-17d0-48e3-b2d0-fb93fcd120b0" valueTypeId="50173179-25af-45ce-aa76-1c560cb9215c"/>
+  </producedTypes>
+  <name>ИспользоватьРабочиеПроцессы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать рабочие процессы</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

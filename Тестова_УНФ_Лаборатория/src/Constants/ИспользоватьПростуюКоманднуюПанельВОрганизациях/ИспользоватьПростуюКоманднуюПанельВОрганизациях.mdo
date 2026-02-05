@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1eeeb42b-cef7-4855-9f11-595dd4d91ee7">
+  <producedTypes>
+    <managerType typeId="9d20e772-dc7e-4449-9b92-2f2e9bd1c0e4" valueTypeId="9de73d46-7fea-43b1-99b9-11d3644bf332"/>
+    <valueManagerType typeId="da7031f8-cdba-4776-9e5d-9e7ff845adbe" valueTypeId="1a19f47b-ac54-4815-9c6c-a6415b0ab12d"/>
+    <valueKeyType typeId="41308eb7-4270-451e-89fc-abfcb0c0c58e" valueTypeId="eb9cf39c-d3c7-4cd5-9b71-b09d678ff360"/>
+  </producedTypes>
+  <name>ИспользоватьПростуюКоманднуюПанельВОрганизациях</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать простую командную панель в организациях</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

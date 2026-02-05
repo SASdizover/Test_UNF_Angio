@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8480cd57-a372-4f9b-b0cc-131fb2343e70">
+  <name>ИспользоватьАвансовыеОтчеты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать авансовые отчеты</value>
+  </synonym>
+  <location>Constant.ИспользоватьАвансовыеОтчеты</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Document.АвансовыйОтчет</content>
+  <content>Report.РасчетыСПодотчетниками</content>
+</mdclass:FunctionalOption>

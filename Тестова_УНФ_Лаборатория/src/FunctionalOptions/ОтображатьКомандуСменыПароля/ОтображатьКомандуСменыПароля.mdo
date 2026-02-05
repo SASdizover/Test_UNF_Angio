@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="08fc44ef-13f0-4f11-8aa5-2c77d39023af">
+  <name>ОтображатьКомандуСменыПароля</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать команду смены пароля</value>
+  </synonym>
+  <location>Constant.ФункциональнаяОпцияОтображатьКомандуСменыПароля</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>CommonCommand.СменитьПароль</content>
+</mdclass:FunctionalOption>

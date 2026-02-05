@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fd1056a0-6931-462f-8fb2-3a6b07d89746">
+  <name>СтатистикаПоПоказателям</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статистика по показателям</value>
+  </synonym>
+  <content>XDTOPackage.Статистика_1_0_0_1</content>
+  <content>CommonModule.СообщенияСтатистикаПоПоказателямИнтерфейс</content>
+  <content>CommonModule.СтатистикаПоПоказателямСлужебный</content>
+  <content>CommonModule.СтатистикаПоПоказателям</content>
+  <content>ScheduledJob.ЭкспортНакопленнойСтатистики</content>
+  <content>Constant.НижняяГраницаСчитыванияСтатистики</content>
+  <content>EventSubscription.КонтрольНеразделенныхОбъектовПриЗаписиСтатистика</content>
+  <content>CommonModule.СтатистикаПоПоказателямКлиентСервер</content>
+  <content>Constant.СобиратьСтатистикуПоПоказателям</content>
+  <content>DataProcessor.НастройкаСбораСтатистикиПоПоказателям</content>
+  <content>Constant.НеДобавлятьИдентификаторВСтатистику</content>
+  <content>Constant.ПозицияИдентификатораВСтатистике</content>
+  <content>CommonModule.СтатистикаПоПоказателямВызовСервера</content>
+  <content>CommonModule.СтатистикаПоПоказателямКлиентСерверПовтИсп</content>
+</mdclass:Subsystem>

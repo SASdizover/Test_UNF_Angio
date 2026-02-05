@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e3ee9039-2a4e-43da-bda7-9fe721d6f757">
+  <producedTypes>
+    <refType typeId="1d5f4479-87e8-4d6e-906d-1efecc107aa1" valueTypeId="55bce9b8-8eda-4e64-8a32-7e1d2801259e"/>
+    <listType typeId="ba5ebadb-ea2c-44d1-84f4-d53ae68c8124" valueTypeId="5d1cddbb-5374-4d80-804c-b94857c1c945"/>
+    <managerType typeId="c420ff34-5855-4b38-8efe-fc3f24ea9223" valueTypeId="01795832-eb13-44b4-9293-ddf7a7649a9f"/>
+  </producedTypes>
+  <name>ВидыПоступленияОплатыСБПb2b</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды поступления оплаты СБПb2b</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="b91b3dde-9305-481f-8905-9b1ba67ce34e">
+    <name>ОплатаОтПокупателя</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оплата от покупателя</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1f57be8b-8a98-4ba1-bd4a-fa4da26bd58c">
+    <name>Эквайринг</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поступление по платежным картам</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

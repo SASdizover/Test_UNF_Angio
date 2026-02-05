@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a2e95069-da93-485e-aa26-f3c33c6fa368">
+  <producedTypes>
+    <managerType typeId="d782c57f-de01-4f4a-b4b9-ad98d289be00" valueTypeId="cae8a961-96c3-4761-ad81-c3f05d25cc22"/>
+    <valueManagerType typeId="1362e418-4d24-4fdb-bdfb-072f9924925c" valueTypeId="8a624784-e157-4a09-acde-10598e58dc15"/>
+    <valueKeyType typeId="cdcc0058-ca37-48f5-a6a4-96f86c7e0f8e" valueTypeId="14422f0f-1766-4246-9683-0b2f5e1edc2b"/>
+  </producedTypes>
+  <name>ФункциональнаяОпцияУчетЦенПродажи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Функциональная опция учет цен продажи</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <extendedPresentation>
+    <key>ru</key>
+    <value>Запись и анализ цен продажи (исходящих цен)</value>
+  </extendedPresentation>
+  <explanation>
+    <key>ru</key>
+    <value>Запись и анализ цен продажи (исходящих цен)</value>
+  </explanation>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

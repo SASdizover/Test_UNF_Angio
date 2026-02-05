@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d42c515f-a092-4d28-baa2-f1e78e600159">
+  <producedTypes>
+    <managerType typeId="5238c1a4-bce5-4d32-b8bd-7b923fdc4fe3" valueTypeId="03fc2e4e-a240-4611-a648-47f17b5150c9"/>
+    <valueManagerType typeId="3f5b1d67-df24-46ca-9ebc-669a3b4b84eb" valueTypeId="3ac2bf36-c3c6-4f27-a5cd-a95591bb1fd2"/>
+    <valueKeyType typeId="573fcbf7-3e5d-48ad-9a4d-e6d9d1400369" valueTypeId="2f66cfa2-87d1-4805-aa7c-0aaa05310bf6"/>
+  </producedTypes>
+  <name>ПротоколОбменаФЭСНСПКРМК</name>
+  <synonym>
+    <key>ru</key>
+    <value>Протокол обмена ФЭС НСПК РМК</value>
+  </synonym>
+  <type>
+    <types>DefinedType.ПротоколОбменаФЭСНСПКРМК</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c6340648-cbcb-4559-9467-c8ff42817317">
+  <name>ИспользоватьПодсистемуМобильныйЛичныйКабинет</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать подсистему мобильный личный кабинет</value>
+  </synonym>
+  <location>Constant.ИспользоватьПодсистемуМобильныйЛичныйКабинет</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Subsystem.CRM.Subsystem.CRMСлужебный.Subsystem.МобильныйЛичныйКабинет</content>
+  <content>Catalog.НастройкиПубликацииМЛК</content>
+  <content>CommonCommand.ОткрытьКонструкторМобильногоПриложения</content>
+</mdclass:FunctionalOption>

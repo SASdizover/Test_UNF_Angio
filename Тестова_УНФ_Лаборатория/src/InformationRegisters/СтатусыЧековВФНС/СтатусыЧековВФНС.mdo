@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a7d8babe-749a-4275-b312-74092f308752">
+  <producedTypes>
+    <selectionType typeId="924ffef4-1b4a-473c-8b8e-7e2145c4e78a" valueTypeId="280e2e54-669f-4a16-b9eb-66b55e016203"/>
+    <listType typeId="16be8962-acba-496f-b862-f63cf62473df" valueTypeId="f88c88c6-6c44-4b52-909f-ccc65f631b61"/>
+    <managerType typeId="03e98fc3-3865-4486-8eab-48a0528c67b3" valueTypeId="cb31fcf7-9e42-45f4-a0fe-1b5a2863d99a"/>
+    <recordSetType typeId="2c29f2da-694a-4d62-80f8-7f55431912ef" valueTypeId="fe32d9c9-4aac-45e1-a2a9-55ada3e450ee"/>
+    <recordKeyType typeId="17e6b894-cc7e-4e2f-a746-21e14800da4c" valueTypeId="f967bd60-2c86-4eda-9cc2-38d76b357392"/>
+    <recordType typeId="7428bc60-fe3f-45a5-9a33-7873e691a0db" valueTypeId="57332317-8feb-42c7-b6a3-25ffa76870f2"/>
+    <recordManagerType typeId="46183dd9-8852-4768-85c3-50602938e90c" valueTypeId="ea750dcd-602a-4040-a574-49c24b669e60"/>
+  </producedTypes>
+  <name>СтатусыЧековВФНС</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы чеков в ФНС</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <attributes uuid="a4b675b9-3075-435f-9d5b-4d153cb3a634">
+    <name>СтатусЧекаВФНС</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус чека в ФНС</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </attributes>
+  <attributes uuid="41c31fcf-ad04-4cf3-a9e9-fcb3ee80f0cc">
+    <name>КодыОшибокФНС</name>
+    <synonym>
+      <key>ru</key>
+      <value>Коды ошибок ФНС</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </attributes>
+  <dimensions uuid="0d4956c5-0a3e-43dc-bb0f-fc2f58b87d3e">
+    <name>ДокументОснование</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ основание</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ЧекККМВозврат</types>
+      <types>DocumentRef.ЧекККМ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

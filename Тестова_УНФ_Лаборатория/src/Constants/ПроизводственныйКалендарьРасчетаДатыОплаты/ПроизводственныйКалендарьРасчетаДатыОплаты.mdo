@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7f64a244-67ec-4a4a-a015-0f6ab92ad297">
+  <producedTypes>
+    <managerType typeId="2c49e154-6b94-4420-81fd-c56656ae1966" valueTypeId="a435d45f-e322-463a-b3c9-de0a0ad3fc2a"/>
+    <valueManagerType typeId="71f14df9-8b01-4c54-b004-d91f88e10d0e" valueTypeId="dcfd1094-f629-4064-a24c-507950543c9c"/>
+    <valueKeyType typeId="3bd8f957-af01-46cc-8696-bbfbfe15610d" valueTypeId="229de8b2-a4f9-4ca4-a94e-272fe442b670"/>
+  </producedTypes>
+  <name>ПроизводственныйКалендарьРасчетаДатыОплаты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Производственный календарь для расчета даты оплаты</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.ПроизводственныеКалендари</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

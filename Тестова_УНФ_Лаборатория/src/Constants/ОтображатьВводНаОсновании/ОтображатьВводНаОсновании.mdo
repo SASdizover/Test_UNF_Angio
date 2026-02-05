@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="41c1bab2-2d2e-4c67-9c4f-eca7cd8b0ce2">
+  <producedTypes>
+    <managerType typeId="3e2dc757-3566-45f3-a1dd-5d09e61b7091" valueTypeId="7b761129-3ef8-413f-bc1f-8ac14088f93d"/>
+    <valueManagerType typeId="c374c68e-651f-4cf1-97c6-c660a60496bd" valueTypeId="ae3332fa-87f5-4d25-bf82-be192f561e16"/>
+    <valueKeyType typeId="91fbe5a3-5bac-4126-b8a1-8454e44dfb6e" valueTypeId="335d0863-8855-4e60-a35d-d956bab084a5"/>
+  </producedTypes>
+  <name>ОтображатьВводНаОсновании</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать ввод на основании</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

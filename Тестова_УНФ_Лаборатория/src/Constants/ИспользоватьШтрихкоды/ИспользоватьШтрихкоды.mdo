@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dad76c42-1db9-4b0f-bff4-b60e84ed8878">
+  <producedTypes>
+    <managerType typeId="fd1fc032-330a-4134-9a45-a3609b26fc88" valueTypeId="c75b4cbb-52a6-4b72-b902-697dbb5f4c4d"/>
+    <valueManagerType typeId="06d00e06-a6c3-4c10-a410-1c6a3ece8c36" valueTypeId="bf790a1a-de24-4c41-a490-7ee3f145a3a3"/>
+    <valueKeyType typeId="9a9a3419-c5e8-4d38-9dfe-3b42038dd162" valueTypeId="93f22555-4737-4d80-82d5-20b83e0a1454"/>
+  </producedTypes>
+  <name>ИспользоватьШтрихкоды</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать штрихкоды</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

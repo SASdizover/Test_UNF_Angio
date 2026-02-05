@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="11ce9e10-5746-4d3b-a8e8-d8e0a58f3edc">
+  <producedTypes>
+    <managerType typeId="bd085d5e-1221-4568-949f-862e36b0972e" valueTypeId="d1d8a40c-c293-4613-80ba-8b45c22c7f7a"/>
+    <valueManagerType typeId="009d5b7a-6199-452c-afcf-c1faafe7a054" valueTypeId="8eb2f7ed-7ee1-4e1e-bbb5-a3f2890aeb7d"/>
+    <valueKeyType typeId="3aca64e3-9f0c-4b35-8740-b4180ca7377c" valueTypeId="e033bbfc-9ac0-4cec-b08e-d2a0afa164c2"/>
+  </producedTypes>
+  <name>ИспользоватьЗагрузкуДанныхИзИнтернетМагазина</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать загрузку данных из интернет-магазина</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

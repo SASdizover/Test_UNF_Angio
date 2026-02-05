@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0e390223-df60-4658-a476-294315d77ef0">
+  <name>ПодсистемаРозница</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подсистема розница</value>
+  </synonym>
+</mdclass:CommonPicture>

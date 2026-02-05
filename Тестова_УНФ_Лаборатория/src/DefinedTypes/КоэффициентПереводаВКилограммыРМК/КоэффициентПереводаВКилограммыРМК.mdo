@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="eb54d17b-39e9-41f6-ae67-483519818eb1">
+  <producedTypes>
+    <containerType typeId="bd22bac2-d869-403e-b509-39b40a7116f8" valueTypeId="4ed69334-548b-493d-93ac-e4c76302916a"/>
+  </producedTypes>
+  <name>КоэффициентПереводаВКилограммыРМК</name>
+  <synonym>
+    <key>ru</key>
+    <value>Коэффициент перевода в килограммы РМК</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>15</precision>
+      <scale>7</scale>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+</mdclass:DefinedType>

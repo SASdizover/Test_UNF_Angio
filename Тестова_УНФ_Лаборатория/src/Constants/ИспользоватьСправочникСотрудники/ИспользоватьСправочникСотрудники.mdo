@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="000a8519-ea12-4f8a-aab2-71e8688214e6">
+  <producedTypes>
+    <managerType typeId="695cf592-45fd-4cda-ad5b-766a535ee4f8" valueTypeId="c3604390-89dc-4e5a-9922-9f49a1b63c40"/>
+    <valueManagerType typeId="4ff29434-c544-4a6a-a031-3374b444ca26" valueTypeId="93251740-0cd4-4f12-a141-86d3ccab249f"/>
+    <valueKeyType typeId="9777461a-b2ce-4f2e-a044-b0116ca1743d" valueTypeId="b3f4f66e-3557-4161-93b4-45a428e766b1"/>
+  </producedTypes>
+  <name>ИспользоватьСправочникСотрудники</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать справочник сотрудники</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

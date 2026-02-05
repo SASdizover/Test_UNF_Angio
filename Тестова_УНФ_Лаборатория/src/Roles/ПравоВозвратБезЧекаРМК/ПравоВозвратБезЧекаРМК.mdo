@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2b5821a8-2397-4670-a522-49fd53f2ab74">
+  <name>ПравоВозвратБезЧекаРМК</name>
+  <synonym>
+    <key>ru</key>
+    <value>Право возврат без чека РМК</value>
+  </synonym>
+</mdclass:Role>

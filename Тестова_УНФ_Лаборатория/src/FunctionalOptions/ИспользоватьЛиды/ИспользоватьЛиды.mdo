@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f586c05f-b258-44a9-a6ac-6e93c5af27f0">
+  <name>ИспользоватьЛиды</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать лиды</value>
+  </synonym>
+  <location>Constant.ИспользоватьЛиды</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.ГруппыДоступаЛидов</content>
+  <content>Catalog.КонтактыЛидов</content>
+  <content>Catalog.Лиды</content>
+  <content>Catalog.ЛидыПрисоединенныеФайлы</content>
+  <content>Catalog.ПричиныНеуспешногоЗавершенияРаботыСЛидом</content>
+  <content>Catalog.СостоянияЛидов</content>
+  <content>Enum.ВариантЗавершенияРаботыСЛидом</content>
+  <content>Report.АнализБазыЛидов</content>
+  <content>Report.ВоронкаПоЛидам</content>
+  <content>InformationRegister.ИсторияСостоянийЛидов</content>
+  <content>InformationRegister.КанбанЛидов</content>
+  <content>InformationRegister.СвязиКонтрагентЛид</content>
+  <content>InformationRegister.СоответствиеПолейЛидаИКонтрагента</content>
+</mdclass:FunctionalOption>

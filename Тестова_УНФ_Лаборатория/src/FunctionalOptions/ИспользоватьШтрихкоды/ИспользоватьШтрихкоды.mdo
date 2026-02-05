@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bd982b4d-ac0d-4641-8d75-815acd4c2c61">
+  <name>ИспользоватьШтрихкоды</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать штрихкоды</value>
+  </synonym>
+  <location>Constant.ИспользоватьШтрихкоды</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>CommonCommand.СвязанныеДокументы</content>
+  <content>DataProcessor.ДокументыПоКритериюОтбора.Command.ДокументыПоКонтрагенту</content>
+  <content>DataProcessor.ДокументыПоКритериюОтбора.Command.ДокументыПоДоговору</content>
+  <content>DataProcessor.ДокументыПоКритериюОтбора.Command.ДокументыПоНоменклатуре</content>
+  <content>DataProcessor.ДокументыПоКритериюОтбора.Command.ДокументыПоПроекту</content>
+  <content>InformationRegister.ШтрихкодыНоменклатуры</content>
+</mdclass:FunctionalOption>

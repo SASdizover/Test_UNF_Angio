@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1ddc1348-2275-4fe5-90d9-aa4743b4d64b">
+  <producedTypes>
+    <selectionType typeId="60adfc52-46eb-483f-a37c-5fd104af617e" valueTypeId="8c1ff7da-9745-4223-9845-dd5c2f1452b8"/>
+    <listType typeId="1505e603-a118-4b34-acda-12616de48938" valueTypeId="7a03e71c-6970-4ff2-a288-f4e037440aeb"/>
+    <managerType typeId="19272216-7fc0-440c-aace-037c4ad232e0" valueTypeId="d1d85575-97de-4b95-93b2-f40cfcc7b71c"/>
+    <recordSetType typeId="46bb97c7-71f4-4d30-a1e3-ba57a288d0f3" valueTypeId="23840d44-1b9f-49c1-8960-dda09ed8b0b8"/>
+    <recordKeyType typeId="aeae5eb3-9553-4515-a6bd-daa628ac19de" valueTypeId="3206753c-4e17-4831-b8f6-cf76d8438c73"/>
+    <recordType typeId="c216a189-711b-4a50-aed2-c3217d0613cc" valueTypeId="520d3a1d-b265-43f8-8d09-53bd68e19af8"/>
+    <recordManagerType typeId="c36d5edd-a542-4c96-9315-f2bfd52d6bc7" valueTypeId="f1e6509e-8e77-452f-87fd-b9924fbb6aac"/>
+  </producedTypes>
+  <name>ПодключениеКомбинированныхПриложений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подключение комбинированных приложений</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultListForm>InformationRegister.ПодключениеКомбинированныхПриложений.Form.СтатусПриложений</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <mainFilterOnPeriod>true</mainFilterOnPeriod>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="1338a056-9230-4bdc-9691-2ec56267a6ca">
+    <name>Статус</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус</value>
+    </synonym>
+    <type>
+      <types>EnumRef.СтатусКомбинированногоПриложения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="60755b4b-7cde-41a4-bec8-97cf5be11166">
+    <name>ОписаниеСобытия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Описание события</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </attributes>
+  <dimensions uuid="3f5df3be-c384-48a9-9e33-eb7066c3333a">
+    <name>ИмяПриложения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Имя приложения</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>255</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="4378bc01-0b56-4f2c-9bf7-66e259201e51">
+    <name>СтатусПриложений</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус приложений</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

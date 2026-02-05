@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5c1d837e-f540-46ef-887d-24cda21f5abe">
+  <producedTypes>
+    <managerType typeId="c05d092e-b78e-470a-851e-212d04c1fe59" valueTypeId="6bd03e27-88c1-4e0b-b27c-c5b4870d487e"/>
+    <valueManagerType typeId="067b16b9-e8ac-41e7-8199-4066016472b0" valueTypeId="dcb1e18b-81c7-424a-86f0-141a1c61d6de"/>
+    <valueKeyType typeId="7f8d62bd-9252-49dc-8f89-9979d5d44a46" valueTypeId="9c41f7d3-6e4b-4956-a066-95384a405e64"/>
+  </producedTypes>
+  <name>ВариантЗаполненияДатыОплаты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вариант заполнения даты оплаты</value>
+  </synonym>
+  <type>
+    <types>EnumRef.ВариантыЗаполненияДатыОтгрузки</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

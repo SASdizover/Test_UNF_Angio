@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b9dc0017-583a-401c-b83d-56d5f498f17b">
+  <name>ЭлектронноеВзаимодействиеВнедрение</name>
+  <synonym>
+    <key>ru</key>
+    <value>Электронное взаимодействие внедрение</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <subsystems>ТорговыеПредложения</subsystems>
+</mdclass:Subsystem>

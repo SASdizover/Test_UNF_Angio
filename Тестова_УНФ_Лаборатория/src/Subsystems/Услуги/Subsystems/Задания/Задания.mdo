@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0055044c-7d5f-46eb-98bd-5c2b5e618d0b">
+  <name>Задания</name>
+  <synonym>
+    <key>ru</key>
+    <value>Задания</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>DocumentJournal.ДокументыПоУчетуВремени</content>
+  <content>Document.ЗаданиеНаРаботу</content>
+  <content>Document.УчетВремени</content>
+  <content>CommonCommand.ОткрытьРабочееМестоКалендаря</content>
+  <content>CommandGroup.Задания</content>
+  <content>Role.РазделРаботыЗадания</content>
+  <content>Report.ЗаданияНаРаботу</content>
+  <content>Report.ОтработанноеВремя</content>
+  <content>Constant.ИспользоватьЗаданияНаРаботу</content>
+  <content>FunctionalOption.ИспользоватьЗаданияНаРаботу</content>
+  <parentSubsystem>Subsystem.Услуги</parentSubsystem>
+</mdclass:Subsystem>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="60287f54-6fe0-4578-8db2-13c62981268a">
+  <name>ДанныеВыбораПрофилейГруппДоступа</name>
+  <synonym>
+    <key>ru</key>
+    <value>Данные выбора профилей групп доступа</value>
+  </synonym>
+  <source>
+    <types>CatalogManager.ПрофилиГруппДоступа</types>
+  </source>
+  <event>ChoiceDataGetProcessing</event>
+  <handler>CommonModule.УправлениеДоступомУНФ.ДанныеВыбораПрофилейГруппДоступаОбработкаПолученияДанныхВыбора</handler>
+</mdclass:EventSubscription>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmi:CommandInterface xmlns:cmi="http://g5.1c.ru/v8/dt/cmi">
+  <subsystemsOrder>
+    <subsystems>Subsystem.CRM</subsystems>
+    <subsystems>Subsystem.Онлайн</subsystems>
+    <subsystems>Subsystem.Розница</subsystems>
+    <subsystems>Subsystem.Продажи</subsystems>
+    <subsystems>Subsystem.Закупки</subsystems>
+    <subsystems>Subsystem.Склад</subsystems>
+    <subsystems>Subsystem.Услуги</subsystems>
+    <subsystems>Subsystem.Работы</subsystems>
+    <subsystems>Subsystem.Производство</subsystems>
+    <subsystems>Subsystem.Деньги</subsystems>
+    <subsystems>Subsystem.Персонал</subsystems>
+    <subsystems>Subsystem.Налоги</subsystems>
+    <subsystems>Subsystem.Компания</subsystems>
+    <subsystems>Subsystem.Бухгалтерия</subsystems>
+    <subsystems>Subsystem.Настройки</subsystems>
+    <subsystems>Subsystem.Помощь</subsystems>
+    <subsystems>Subsystem.АдминистрированиеСервиса</subsystems>
+    <subsystems>Subsystem.ОбменСКассовымСерверомШтрихМ</subsystems>
+    <subsystems>Subsystem.ВыставлениеСчетовСчета</subsystems>
+    <subsystems>Subsystem.ВыставлениеСчетовПокупатели</subsystems>
+    <subsystems>Subsystem.ВыставлениеСчетовТовары</subsystems>
+    <subsystems>Subsystem.Демо</subsystems>
+    <subsystems>Subsystem.ЗарплатаКадрыПриложения</subsystems>
+    <subsystems>Subsystem.ВыставлениеСчетовСлужебная</subsystems>
+    <subsystems>Subsystem.СлужебныеПодсистемы</subsystems>
+    <subsystems>Subsystem.НормативноСправочнаяИнформация</subsystems>
+    <subsystems>Subsystem.ЗарплатаКадрыПодсистемы</subsystems>
+    <subsystems>Subsystem.РМК</subsystems>
+    <subsystems>Subsystem.ИнтеграцияС1СДокументооборотом</subsystems>
+    <subsystems>Subsystem.ПодключаемоеОборудованиеВнедрение</subsystems>
+  </subsystemsOrder>
+</cmi:CommandInterface>

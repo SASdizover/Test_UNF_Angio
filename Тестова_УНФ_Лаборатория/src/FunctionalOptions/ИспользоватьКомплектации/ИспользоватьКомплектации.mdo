@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4b0f83dd-5afe-48a5-bfbb-292230dde6b2">
+  <name>ИспользоватьКомплектации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать комплектации</value>
+  </synonym>
+  <location>Constant.ИспользоватьКомплектации</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.КомплектацииНоменклатуры</content>
+  <content>Catalog.КомплектацииНоменклатуры.Command.Комплектации</content>
+  <content>Report.СоставКомплектов</content>
+  <content>Document.КомплектацияЗапасов</content>
+  <content>Document.ЗаказПокупателя.Command.Комплектация</content>
+</mdclass:FunctionalOption>

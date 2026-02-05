@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bcabdbbe-202c-4d70-9f51-7d6d0ed5a544">
+  <name>ИспользоватьПодсистемуТорговыеПредложения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать подсистему торговые предложения</value>
+  </synonym>
+  <location>Constant.ИспользоватьПодсистемуТорговыеПредложения</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Subsystem.Закупки.Subsystem.ТорговыеПредложения</content>
+  <content>Subsystem.Продажи.Subsystem.ТорговыеПредложения</content>
+  <content>Subsystem.ЭлектронноеВзаимодействие.Subsystem.ТорговыеПредложения</content>
+  <content>CommonCommand.ТорговыеПредложенияБизнесСеть</content>
+  <content>Catalog.ТорговыеПредложения</content>
+  <content>CommonCommand.ПоискТорговыхПредложений</content>
+</mdclass:FunctionalOption>

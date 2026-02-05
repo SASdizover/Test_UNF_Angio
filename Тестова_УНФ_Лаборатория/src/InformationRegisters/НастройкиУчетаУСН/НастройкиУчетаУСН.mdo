@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="44158d2c-f640-4c6e-849f-fd934702febb">
+  <producedTypes>
+    <selectionType typeId="30d11a06-c8a5-4800-b14c-cd290deafd87" valueTypeId="f6dfb8bb-c597-4ccf-8eba-be62796685cc"/>
+    <listType typeId="f5fc66a0-1b13-471f-afdd-dc39510484b0" valueTypeId="749af98b-97f5-4aaf-b19d-3e5176961e7d"/>
+    <managerType typeId="f263b3e9-4676-4f1a-89e2-40eabd1a82c8" valueTypeId="2b5eb847-a60a-43b8-8188-17e7fbafe227"/>
+    <recordSetType typeId="8756eb2e-d037-4caf-917b-2c24cacf63a8" valueTypeId="c1022eee-44b9-41a0-ade3-ec307bb723bd"/>
+    <recordKeyType typeId="82346879-b82d-410e-b5ed-be4599cb572c" valueTypeId="625ec434-6842-4766-8e56-af11ce83146e"/>
+    <recordType typeId="dbcc02f9-5f94-4fdb-abf8-680d22599c38" valueTypeId="d4dce2f9-96f7-4a7a-9fb7-df50d424bb54"/>
+    <recordManagerType typeId="97b0431c-fcbe-4c5f-8ba2-d8b3dc60e2d0" valueTypeId="98031e8d-5f97-427f-991d-abf6adba36f0"/>
+  </producedTypes>
+  <name>НастройкиУчетаУСН</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройки учета УСН</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.НастройкиУчетаУСН.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.НастройкиУчетаУСН.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:BooleanValue"/>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <format>
+      <key>ru</key>
+      <value>Л=ru; ДФ='ММММ гггг'</value>
+    </format>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <informationRegisterPeriodicity>Quarter</informationRegisterPeriodicity>
+  <mainFilterOnPeriod>true</mainFilterOnPeriod>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>История изменения: настройки учета для УСН</value>
+  </extendedListPresentation>
+  <resources uuid="81efbf39-69b5-458a-a79d-82f7d86b6fb2">
+    <name>ПризнаватьДоходОтКомиссионераНаДатуОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Признавать доход от комиссионера на дату отчета</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <forms uuid="66162a0a-6e9a-4be3-b8d5-2d92685b1a88">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="a21a11d9-7e08-4877-ab9d-cda67fa708af">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="999c49c8-0a4d-46de-933e-57be76b1b8cc">
+    <name>НастройкаУчетаУСН</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройка учета УСН</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

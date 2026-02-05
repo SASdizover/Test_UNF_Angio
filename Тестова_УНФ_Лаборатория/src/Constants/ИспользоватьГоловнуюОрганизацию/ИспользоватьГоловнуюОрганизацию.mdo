@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7fb99819-bd44-4193-8d13-b8426e6108b3">
+  <producedTypes>
+    <managerType typeId="95562419-a160-44ba-92f4-eb659a823622" valueTypeId="0b320bf2-71cf-4888-8401-73f9bb3189b7"/>
+    <valueManagerType typeId="15742661-36a2-4613-b7b3-5713dd75ad81" valueTypeId="505ced0f-8f97-406a-bc61-7953e691bc54"/>
+    <valueKeyType typeId="33214307-a769-4cd3-9f77-6cad918a9112" valueTypeId="c000304a-a727-4679-9454-575d2abd09b7"/>
+  </producedTypes>
+  <name>ИспользоватьГоловнуюОрганизацию</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать головную организацию</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

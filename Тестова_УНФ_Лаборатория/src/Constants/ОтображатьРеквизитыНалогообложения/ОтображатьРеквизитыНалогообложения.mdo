@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a925b3e0-cb1b-42e7-a437-2692efb0e67e">
+  <producedTypes>
+    <managerType typeId="377a85fe-1e48-4a03-a5c7-3caf85db3809" valueTypeId="f75a8169-c63c-400a-935b-0d92d344d63c"/>
+    <valueManagerType typeId="f3231ca5-ab08-4465-a12f-c44d52ed9b1a" valueTypeId="edbd3262-9913-49df-bc23-f18a814a3c09"/>
+    <valueKeyType typeId="455be147-e768-4fcb-aa8b-9dbd067b790e" valueTypeId="6ea00ca2-e106-4183-8ce7-116c94d8f6ed"/>
+  </producedTypes>
+  <name>ОтображатьРеквизитыНалогообложения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать реквизиты налогообложения</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

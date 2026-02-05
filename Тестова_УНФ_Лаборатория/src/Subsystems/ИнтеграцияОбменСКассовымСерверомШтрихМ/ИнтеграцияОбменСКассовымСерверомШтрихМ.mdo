@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="eb5e55b1-718f-4aa7-bac3-d5c3e6a4dd19">
+  <name>ИнтеграцияОбменСКассовымСерверомШтрихМ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Интеграция обмен с кассовым сервером штрих М</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>Constant.ФункциональнаяОпцияЛегкиеРозничныеПродажи</content>
+  <content>Catalog.КассыККМ</content>
+  <content>ScheduledJob.ОбменТоваромССерверомШтрихМ</content>
+  <content>Catalog.Номенклатура</content>
+  <content>CommonModule.ИнтеграцияОбменШтрихМ</content>
+  <content>Document.ЧекККМВозврат</content>
+  <content>Constant.ЭлектроннаяПочтаОтветственногоПерехода1СКасса</content>
+  <content>Catalog.ПрайсЛисты</content>
+  <content>Constant.УдалитьИспользоватьОбменСКассойMinikassir</content>
+  <content>Document.ЧекККМ</content>
+  <content>InformationRegister.УдалитьНастройкиКассыШтрихМ</content>
+  <content>Constant.ЛегкиеРозничныеПродажиБылиУстановлены</content>
+  <content>FunctionalOption.ИспользоватьОбменСКассойMinikassir</content>
+</mdclass:Subsystem>

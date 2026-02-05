@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1b556030-9871-46ce-8aa5-13526f17e392">
+  <producedTypes>
+    <managerType typeId="37e5efc2-55f7-40e6-80c8-224eee773788" valueTypeId="d7d0583d-6d5e-4182-9180-41d2c4a6ab15"/>
+    <valueManagerType typeId="6a17c805-f098-4a68-8f0c-7fea08d9c43b" valueTypeId="f1ca9e58-1327-41fc-87bd-ce722b4ca4e4"/>
+    <valueKeyType typeId="45495415-7dda-44db-a6ad-c607eabc4357" valueTypeId="b9aa5820-14fa-442a-b582-ac32ebff158c"/>
+  </producedTypes>
+  <name>ИспользоватьСогласияНаОбработкуПерсональныхДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать согласия на обработку персональных данных</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

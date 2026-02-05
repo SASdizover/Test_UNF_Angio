@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a5bd5041-e639-48cb-be80-436c9ec7d724">
+  <producedTypes>
+    <objectType typeId="61aaea0a-1813-499a-b185-392b2997fc82" valueTypeId="284067af-04af-4a72-bb0e-18dc0ea8ca2c"/>
+    <managerType typeId="6e5a10d4-2b03-4e01-9af3-16fe3cc622c2" valueTypeId="954a66e8-58de-4357-818f-9bf230211f14"/>
+  </producedTypes>
+  <name>ВыполнениеЭтаповПроизводства</name>
+  <synonym>
+    <key>ru</key>
+    <value>Выполнение этапов производства</value>
+  </synonym>
+  <defaultForm>CommonForm.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.ВыполнениеЭтаповПроизводства.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <variantsStorage>SettingsStorage.ХранилищеВариантовОтчетов</variantsStorage>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <attributes uuid="4f127894-7de6-405d-87e6-572ee0774c2b">
+    <name>ЭтоОтчетУНФ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Расширенные настройки</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <templates uuid="e9974363-dabc-405a-be93-b37dbc463536">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <templates uuid="3f97fcce-9fb9-4d8c-9c96-e58d8e111541">
+    <name>ОбразецВыполнениеЭтапов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Образец выполнение этапов</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+  <templates uuid="a36573d5-6e3b-4e64-825d-2e1f6ee8acb3">
+    <name>ОбразецВыпускПродукцииПоЭтапам</name>
+    <synonym>
+      <key>ru</key>
+      <value>Образец выпуск продукции по этапам</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+</mdclass:Report>

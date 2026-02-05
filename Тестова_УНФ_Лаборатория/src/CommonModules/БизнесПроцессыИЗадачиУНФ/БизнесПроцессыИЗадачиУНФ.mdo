@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3ec57516-6ae0-48d5-adb7-3e89a71b46f5">
+  <name>БизнесПроцессыИЗадачиУНФ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Бизнес процессы и задачи УНФ</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

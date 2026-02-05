@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6ca21881-4a52-402e-8c66-a44e74ead3cd">
+  <producedTypes>
+    <managerType typeId="00d5a4ea-f0b6-4a54-89f2-8dd61ebd1c29" valueTypeId="3b6c9c92-7baf-495c-b54d-2db93aa6753b"/>
+    <valueManagerType typeId="603f0c36-24ea-4679-8b70-0666226b8962" valueTypeId="bb8778c1-2bdb-4981-9d6f-9e2a24b5f55c"/>
+    <valueKeyType typeId="f7c919d0-9685-4385-a5e0-77ed09b2a6c7" valueTypeId="61df7e45-07c3-4a3a-93dc-10f862eb057e"/>
+  </producedTypes>
+  <name>ИспользоватьИсториюРеквизитов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать историю реквизитов</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

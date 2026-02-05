@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="235166f9-be30-4b0e-a61e-9df86ed4373e">
+  <name>ИспользоватьИнтеграцииСистемыВзаимодействия</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать интеграции системы взаимодействия</value>
+  </synonym>
+  <location>Constant.ИспользоватьИнтеграцииСистемыВзаимодействия</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>DataProcessor.ПодключениеОбсуждений.Command.НастройкиСообщенийИзДругихПриложений</content>
+</mdclass:FunctionalOption>

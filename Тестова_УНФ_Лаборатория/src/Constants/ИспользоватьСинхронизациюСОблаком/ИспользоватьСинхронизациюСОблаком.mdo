@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d925aebf-3a26-44e6-9b19-cc78e1e54112">
+  <producedTypes>
+    <managerType typeId="cab1a2d4-bf5b-40b3-b359-efc09e387616" valueTypeId="23dcf085-59a7-4584-a4f1-226e0e0907ec"/>
+    <valueManagerType typeId="ccd67324-fee3-49d2-a820-154e91093533" valueTypeId="9029a7b5-152c-43a9-9382-073a9fe2a306"/>
+    <valueKeyType typeId="52278576-936f-4afd-b2e8-8caec9e858db" valueTypeId="653be3f3-8aed-4911-863c-14944bc7fa78"/>
+  </producedTypes>
+  <name>ИспользоватьСинхронизациюСОблаком</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать синхронизацию с облаком</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

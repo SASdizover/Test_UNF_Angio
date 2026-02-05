@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a750a641-a8e7-4d69-926f-27cc4688002c">
+  <producedTypes>
+    <refType typeId="a3363a97-cbad-43a3-9067-51b94174c1e5" valueTypeId="164dff82-bd56-461e-be75-daddbceefad5"/>
+    <listType typeId="048e474a-4a90-4c79-aab6-b1fcce0eb94b" valueTypeId="acced38f-45b0-4747-a15e-3fd1be291f08"/>
+    <managerType typeId="40b59f21-7528-4479-9d28-8cf1ad78664b" valueTypeId="b73eafbc-bc9b-4db3-8991-3d05911be2cb"/>
+  </producedTypes>
+  <name>ВидыОперацийРезервированиеЗапасов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды операций резервирование запасов</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="fe372482-8b7e-419c-ab9b-6dfefcacac85">
+    <name>СкладРезервирование</name>
+    <synonym>
+      <key>ru</key>
+      <value>Резервирование на складе</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f0d5064b-b6b8-4114-b7e0-15d31e34e6d6">
+    <name>СкладСнятиеСРезерва</name>
+    <synonym>
+      <key>ru</key>
+      <value>Снятие с резерва на складе</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="97f7a7fe-4e66-4287-ac2a-7ed0931632dd">
+    <name>ЗаказПоставщикуРезервирование</name>
+    <synonym>
+      <key>ru</key>
+      <value>Резервирование в заказе поставщику</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d1482ef7-4dad-4ad7-a726-c6e2822ca8f2">
+    <name>ЗаказПоставщикуСнятиеСРезерва</name>
+    <synonym>
+      <key>ru</key>
+      <value>Снятие с резерва в заказе поставщику</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="5508dd8e-ca25-466d-97c9-f94f83825d5b">
+    <name>ЗаказНаПроизводствоРезервирование</name>
+    <synonym>
+      <key>ru</key>
+      <value>Резервирование в заказе на производство</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7a4f0bb1-a375-4cad-869f-291e3bc5f394">
+    <name>ЗаказНаПроизводствоСнятиеСРезерва</name>
+    <synonym>
+      <key>ru</key>
+      <value>Снятие с резерва в заказе на производство</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

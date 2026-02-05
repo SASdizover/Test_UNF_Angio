@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="454bd712-0fb3-4604-b085-35ad5366133f">
+  <name>ИспользоватьОтчетыВыполненияЗаказов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать отчеты выполнения заказов</value>
+  </synonym>
+  <location>Constant.ИспользоватьОтчетыВыполненияЗаказов</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Report.АнализЗаказовПокупателей</content>
+</mdclass:FunctionalOption>

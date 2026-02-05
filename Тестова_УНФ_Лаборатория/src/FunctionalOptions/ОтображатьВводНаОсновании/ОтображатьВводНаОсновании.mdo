@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fe8af4c3-243d-43f6-9b3b-465aa60ee800">
+  <name>ОтображатьВводНаОсновании</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать ввод на основании</value>
+  </synonym>
+  <location>Constant.ОтображатьВводНаОсновании</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="814cc0c9-abae-4852-bd7e-3a6c0b0aaf62">
+  <name>УстановитьПризнакИзмененияЦеныДокументом</name>
+  <synonym>
+    <key>ru</key>
+    <value>Установить признак изменения цены документом</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.УстановкаЦенНоменклатуры</types>
+  </source>
+  <event>BeforeWrite</event>
+  <handler>CommonModule.ОбщегоНазначенияРМКУНФ.УстановитьПризнакИзмененияЦеныДокументомПередЗаписью</handler>
+</mdclass:EventSubscription>

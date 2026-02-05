@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0038c8db-b8f4-40eb-aa78-b0e6fd1713cb">
+  <name>РМККрасноЗеленыйКруг</name>
+  <synonym>
+    <key>ru</key>
+    <value>РМК красно-зеленый круг</value>
+  </synonym>
+  <availabilityForChoice>true</availabilityForChoice>
+</mdclass:CommonPicture>

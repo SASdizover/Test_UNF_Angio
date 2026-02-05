@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="69b33789-e74b-4850-b3f0-6ba2df5abbe1">
+  <name>СоответствиеТребованиямГИСМТПриЗаписиДокумента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Соответствие требованиям ГИСМТПри записи документа</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.ПриходнаяНакладная</types>
+    <types>DocumentObject.РасходнаяНакладная</types>
+  </source>
+  <event>OnWrite</event>
+  <handler>CommonModule.СоответствиеТребованиямГИСМТ.СоответствиеТребованиямГИСМТПриЗаписиДокумента</handler>
+</mdclass:EventSubscription>

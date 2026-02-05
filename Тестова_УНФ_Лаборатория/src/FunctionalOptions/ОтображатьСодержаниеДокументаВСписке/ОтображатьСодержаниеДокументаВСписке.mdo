@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b8b72633-be6b-4194-b7d9-3a979db9cebb">
+  <name>ОтображатьСодержаниеДокументаВСписке</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать содержание документа в списке</value>
+  </synonym>
+  <location>Constant.ОтображатьСодержаниеДокументаВСписке</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

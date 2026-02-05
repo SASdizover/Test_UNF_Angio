@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="14da6abd-20e8-4382-8ba5-b807b3618b0e">
+  <name>ИспользоватьСтруктурныеЕдиницы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать структурные единицы</value>
+  </synonym>
+  <location>Constant.ИспользоватьСтруктурныеЕдиницы</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.СтруктурныеЕдиницы</content>
+</mdclass:FunctionalOption>

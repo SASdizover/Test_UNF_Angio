@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="760f4baf-5fc2-45a4-a3d4-8d146a20978e">
+  <name>ИспользоватьСервисыДоставки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать сервисы доставки</value>
+  </synonym>
+  <location>Constant.ИспользоватьСервисыДоставки</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>DataProcessor.ПанельАдминистрированияИнтеграцийУНФ.Command.Доставка</content>
+  <content>InformationRegister.ДанныеЗаказовСервисДоставки</content>
+</mdclass:FunctionalOption>

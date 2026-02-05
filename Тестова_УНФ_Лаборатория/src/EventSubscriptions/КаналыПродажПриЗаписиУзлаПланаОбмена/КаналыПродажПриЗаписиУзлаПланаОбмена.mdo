@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4830d3ce-cf9e-415d-8028-df5165a95804">
+  <name>КаналыПродажПриЗаписиУзлаПланаОбмена</name>
+  <synonym>
+    <key>ru</key>
+    <value>Каналы продаж при записи узла плана обмена</value>
+  </synonym>
+  <source>
+    <types>ExchangePlanObject.ИнтеграцияСИнтернетМагазиномТовары</types>
+    <types>ExchangePlanObject.ИнтеграцияСМагазинамиСоцСетей</types>
+    <types>ExchangePlanObject.ИнтеграцияСИнтернетМагазиномЗаказы</types>
+    <types>ExchangePlanObject.ИнтеграцияСИнтернетМагазиномУслуги</types>
+  </source>
+  <event>OnWrite</event>
+  <handler>CommonModule.КаналыПродажСлужебный.ПриЗаписиУзлаПланаОбмена</handler>
+</mdclass:EventSubscription>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c90c2614-d059-4167-9ff8-f1099b1b9494">
+  <name>КаналыПродажСлужебныйПовтИсп</name>
+  <synonym>
+    <key>ru</key>
+    <value>Каналы продаж: Служебный: Повторное использование</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+  <returnValuesReuse>DuringSession</returnValuesReuse>
+</mdclass:CommonModule>

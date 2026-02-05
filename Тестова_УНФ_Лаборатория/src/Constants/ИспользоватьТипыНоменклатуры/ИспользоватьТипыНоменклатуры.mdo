@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bae46f20-e981-432c-a34e-9ad83b936ad7">
+  <producedTypes>
+    <managerType typeId="fc952d27-0fd3-4734-9466-1da482304917" valueTypeId="2b0c87ed-3cb7-4f92-b46c-b0bf239372c6"/>
+    <valueManagerType typeId="6d429b34-c1b6-4bf7-b2ef-ba77751aef36" valueTypeId="3d88b8c4-1d1e-4d13-bd4d-f54f92e44701"/>
+    <valueKeyType typeId="c94a8c46-bc6a-4d6e-bdea-fd7f56b3a129" valueTypeId="a6bdd3a1-faff-4bfc-b6ee-465a40cab7b2"/>
+  </producedTypes>
+  <name>ИспользоватьТипыНоменклатуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать типы номенклатуры</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

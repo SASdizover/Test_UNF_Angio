@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cf39261c-b9a4-4c7d-8d96-66e52f7950d8">
+  <name>Продажи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Продажи</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.Контрагенты</content>
+  <content>Document.ЗаказПокупателя</content>
+  <content>Document.РасходнаяНакладная</content>
+  <content>DocumentJournal.КомиссионнаяТорговля</content>
+  <parentSubsystem>Subsystem.Онлайн</parentSubsystem>
+</mdclass:Subsystem>

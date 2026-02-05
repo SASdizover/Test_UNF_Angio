@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="092b0dbf-c416-4a22-b0b9-61b1a077e675">
+  <name>ОтображатьДополнительныеНаименованияВСправочниках</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать дополнительные наименования в справочниках</value>
+  </synonym>
+  <location>Constant.ОтображатьДополнительныеНаименованияВСправочниках</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.Организации.Attribute.НаименованиеПолное</content>
+  <content>Catalog.Организации.Attribute.НаименованиеСокращенное</content>
+</mdclass:FunctionalOption>

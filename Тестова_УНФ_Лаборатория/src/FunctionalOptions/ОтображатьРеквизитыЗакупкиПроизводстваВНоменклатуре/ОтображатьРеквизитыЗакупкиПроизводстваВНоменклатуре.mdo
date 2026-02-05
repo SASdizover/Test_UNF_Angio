@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="57fcb13c-00f6-4f4c-b86a-b8a8cb89fb77">
+  <name>ОтображатьРеквизитыЗакупкиПроизводстваВНоменклатуре</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать реквизиты закупки производства в номенклатуре</value>
+  </synonym>
+  <location>Constant.ОтображатьРеквизитыЗакупкиПроизводстваВНоменклатуре</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.Номенклатура.Attribute.Поставщик</content>
+  <content>Catalog.Номенклатура.Attribute.Производитель</content>
+  <content>Catalog.Номенклатура.Attribute.СтранаПроисхождения</content>
+  <content>Catalog.Номенклатура.Attribute.КодОКПД2</content>
+  <content>Catalog.Номенклатура.Attribute.СрокПополнения</content>
+</mdclass:FunctionalOption>

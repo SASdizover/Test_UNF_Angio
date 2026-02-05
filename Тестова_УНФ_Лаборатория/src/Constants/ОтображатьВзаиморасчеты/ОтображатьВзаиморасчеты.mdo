@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f645f87b-8b9a-4317-b249-93a491a20a5f">
+  <producedTypes>
+    <managerType typeId="c6934482-5728-49a7-80cb-db7d8a6b551c" valueTypeId="0bc10c2c-b125-48ef-9ba2-e0475ae7cd35"/>
+    <valueManagerType typeId="c27a26e9-55c1-4b2a-b93b-583776296699" valueTypeId="a5bbb37c-8862-4eb5-88cf-950b72c4d807"/>
+    <valueKeyType typeId="ca3ed8cb-3b83-4235-96a6-54469aa8663b" valueTypeId="1be24a72-bbca-4afd-8973-801708fe9805"/>
+  </producedTypes>
+  <name>ОтображатьВзаиморасчеты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать взаиморасчеты</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

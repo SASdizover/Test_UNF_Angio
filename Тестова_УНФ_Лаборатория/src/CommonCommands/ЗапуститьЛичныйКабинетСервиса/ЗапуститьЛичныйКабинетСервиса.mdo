@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="949a02e9-7161-4d27-8122-d63f84135ee8">
+  <name>ЗапуститьЛичныйКабинетСервиса</name>
+  <synonym>
+    <key>ru</key>
+    <value>Личный кабинет</value>
+  </synonym>
+  <group>NavigationPanelOrdinary</group>
+  <commandParameterType/>
+  <representation>Auto</representation>
+</mdclass:CommonCommand>

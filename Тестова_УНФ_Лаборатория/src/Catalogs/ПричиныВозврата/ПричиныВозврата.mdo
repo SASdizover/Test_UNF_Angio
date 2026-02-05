@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="832c7de2-4ab0-405f-a7b2-4c6b60d408f3">
+  <producedTypes>
+    <objectType typeId="80e3300e-3ab5-4062-8281-650e045d117d" valueTypeId="8640fedb-701d-4394-a54e-684a0201c82b"/>
+    <refType typeId="80e9d8df-5ea4-45ed-ae68-878b91f62d07" valueTypeId="6d317588-5dc8-49ca-bca3-395c342f7843"/>
+    <selectionType typeId="807308e7-ed04-4e9e-a62d-b5eb322bc4a0" valueTypeId="64ce86ba-737d-4438-add0-5e5eb4a39de4"/>
+    <listType typeId="89384594-a6cf-43d4-828f-b3a5767e7b17" valueTypeId="96408b5e-71e0-4fbd-9dbf-f7116ee609d3"/>
+    <managerType typeId="953524aa-3083-45fa-9e62-e98d58c14b05" valueTypeId="c508c816-d119-4005-964a-e4bfdbc5af22"/>
+  </producedTypes>
+  <name>ПричиныВозврата</name>
+  <synonym>
+    <key>ru</key>
+    <value>Причины возврата</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ПричиныВозврата.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Причина возврата</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <descriptionLength>50</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <commands uuid="996f0690-9966-484a-a95f-1e3ca0ad52ef">
+    <name>ПричиныВозврата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Причины возврата</value>
+    </synonym>
+    <group>CommandGroup.Сервис</group>
+    <commandParameterType/>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:Catalog>

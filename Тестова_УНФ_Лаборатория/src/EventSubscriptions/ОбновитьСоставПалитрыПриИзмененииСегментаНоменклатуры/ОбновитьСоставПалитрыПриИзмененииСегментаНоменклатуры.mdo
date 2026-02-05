@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c56ac74c-40b3-4057-9db2-073783121506">
+  <name>ОбновитьСоставПалитрыПриИзмененииСегментаНоменклатуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обновить состав палитры при изменении сегмента номенклатуры</value>
+  </synonym>
+  <source>
+    <types>InformationRegisterRecordSet.СоставСегментаНоменклатуры</types>
+  </source>
+  <event>OnWrite</event>
+  <handler>CommonModule.ОбщегоНазначенияРМКУНФ.ОбновитьСоставПалитрыПриИзмененииСегментаНоменклатуры</handler>
+</mdclass:EventSubscription>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonTemplate xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5ead5f74-96af-49fb-8b61-58fecb282027">
+  <name>ПорядокВнедренияБРМК</name>
+  <synonym>
+    <key>ru</key>
+    <value>Порядок внедрения БРМК</value>
+  </synonym>
+  <templateType>HTMLDocument</templateType>
+</mdclass:CommonTemplate>

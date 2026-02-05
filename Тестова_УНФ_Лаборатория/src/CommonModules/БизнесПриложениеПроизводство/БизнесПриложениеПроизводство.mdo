@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2124ec81-eede-45be-8c93-db0ea94cdd5e">
+  <name>БизнесПриложениеПроизводство</name>
+  <synonym>
+    <key>ru</key>
+    <value>Бизнес приложение производство</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

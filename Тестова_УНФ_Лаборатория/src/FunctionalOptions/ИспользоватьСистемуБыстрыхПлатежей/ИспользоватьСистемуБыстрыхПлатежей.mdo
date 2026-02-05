@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3a6e8818-263e-4a40-a662-c9cefb1a1ae8">
+  <name>ИспользоватьСистемуБыстрыхПлатежей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать систему быстрых платежей</value>
+  </synonym>
+  <location>Constant.ИспользоватьСистемуБыстрыхПлатежей</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Document.СверкаВзаиморасчетовСБПc2b</content>
+  <content>Report.ОплатаСБП</content>
+  <content>Report.РеестрОперацийСБПc2b</content>
+  <content>Report.СверкаОперацийСБПc2b</content>
+</mdclass:FunctionalOption>

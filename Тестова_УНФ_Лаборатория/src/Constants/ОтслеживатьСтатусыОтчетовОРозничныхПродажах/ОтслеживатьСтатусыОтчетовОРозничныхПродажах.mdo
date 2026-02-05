@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5e953855-c190-4e5e-ab6d-518061916e3e">
+  <producedTypes>
+    <managerType typeId="6f1befb1-dc9b-4a37-b044-49bd977fe3ab" valueTypeId="2074f667-d99a-4a31-9b9b-7b35123b0ce2"/>
+    <valueManagerType typeId="ff3a9f6b-a10d-4a70-ab70-4f60db3d5f75" valueTypeId="8af9ffa4-8c25-4058-af71-d338bcb4575f"/>
+    <valueKeyType typeId="b01faa30-7e58-4453-b445-db4f529a0421" valueTypeId="a34f0f61-2d9d-40d7-9c79-b913b13c6cb3"/>
+  </producedTypes>
+  <name>ОтслеживатьСтатусыОтчетовОРозничныхПродажах</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отслеживать статусы отчетов о розничных продажах</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

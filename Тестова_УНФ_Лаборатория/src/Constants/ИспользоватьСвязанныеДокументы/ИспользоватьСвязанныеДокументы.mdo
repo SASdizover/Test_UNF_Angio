@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="27c747fc-d1e8-4631-b155-2157b618d7fd">
+  <producedTypes>
+    <managerType typeId="d190fdf6-e878-4d76-9244-fc2a60740cd8" valueTypeId="b9e3743b-29bd-443f-83e8-1ac852bf3315"/>
+    <valueManagerType typeId="1b06a7c5-7888-497d-a42a-0f40ec648a99" valueTypeId="0263936e-4be7-4c6c-bf74-3fea3ceca562"/>
+    <valueKeyType typeId="2d365c9d-766e-4e4f-a2cb-9ef76e508f21" valueTypeId="0b189ecd-d177-482e-bb1b-3be2aee42ca0"/>
+  </producedTypes>
+  <name>ИспользоватьСвязанныеДокументы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать связанные документы</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d4f5ae65-2228-4b46-ba65-3535235aea57">
+  <name>РазделУчетаБезПредупреждений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Раздел учета без предупреждений</value>
+  </synonym>
+</mdclass:CommonPicture>

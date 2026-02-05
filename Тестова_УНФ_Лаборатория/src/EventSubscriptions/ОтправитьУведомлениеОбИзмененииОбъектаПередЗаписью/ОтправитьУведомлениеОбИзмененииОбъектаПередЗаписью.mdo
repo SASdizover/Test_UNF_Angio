@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a9852a82-a283-40ea-bd4b-3147db01e405">
+  <name>ОтправитьУведомлениеОбИзмененииОбъектаПередЗаписью</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отправить уведомление об изменении объекта перед записью</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.ЗадачаСотрудника</types>
+  </source>
+  <event>BeforeWrite</event>
+  <handler>CommonModule.УведомлениеОбИзмененииОбъектов.УведомленияОбИзмененииОбъектовПередЗаписью</handler>
+</mdclass:EventSubscription>

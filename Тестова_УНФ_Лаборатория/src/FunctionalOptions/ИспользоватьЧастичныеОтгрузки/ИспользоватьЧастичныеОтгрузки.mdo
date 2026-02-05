@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c7fdb7f9-dcdb-4873-aa86-ff82be847e73">
+  <name>ИспользоватьЧастичныеОтгрузки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать частичные отгрузки</value>
+  </synonym>
+  <location>Constant.ИспользоватьЧастичныеОтгрузки</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

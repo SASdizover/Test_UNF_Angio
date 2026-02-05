@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fc1e5caf-8f00-4154-ac91-6ee1d6d8b136">
+  <producedTypes>
+    <objectType typeId="1523e0b4-e458-468f-bb99-7df860f03c35" valueTypeId="ab4db4bd-216b-4796-8ae7-1b23c487a30f"/>
+    <managerType typeId="c47df2d8-59d7-4f7c-86cd-a4d8346bae5d" valueTypeId="e4f507fd-9f5f-474c-8a75-71f856ad5c01"/>
+  </producedTypes>
+  <name>ДвижениеДенежныхСредствПоПроектам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Движение денежных средств по проектам</value>
+  </synonym>
+  <defaultForm>CommonForm.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.ДвижениеДенежныхСредствПоПроектам.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <variantsStorage>SettingsStorage.ХранилищеВариантовОтчетов</variantsStorage>
+  <attributes uuid="deb2c9ce-fdc8-4388-8535-7245ac0c68d4">
+    <name>ЭтоОтчетУНФ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Это отчет УНФ</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <templates uuid="ec9782c9-5937-4448-aac5-a7aa0befa346">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

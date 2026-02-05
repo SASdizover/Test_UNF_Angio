@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="05c9bc36-79b6-4bd2-82ec-5b8bb7602288">
+  <producedTypes>
+    <managerType typeId="0ce064b0-a690-4fbb-8a6a-c3e9fc429537" valueTypeId="446a20db-84db-44b9-ae2a-cf998e2f1d7a"/>
+    <valueManagerType typeId="67714062-6ab7-4b10-ad77-0abf4357eaa8" valueTypeId="5a8fba2c-8253-48b9-b2cc-23f2fa42e281"/>
+    <valueKeyType typeId="48b76d39-6df6-454b-be78-df9d89e53dac" valueTypeId="9a6c500d-48f3-463e-9650-befad1d301ab"/>
+  </producedTypes>
+  <name>ВидДнейРасчетаДатыОплаты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вид дней для расчета даты оплаты</value>
+  </synonym>
+  <type>
+    <types>EnumRef.ВидыДнейРасчетаДатыОтгрузки</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

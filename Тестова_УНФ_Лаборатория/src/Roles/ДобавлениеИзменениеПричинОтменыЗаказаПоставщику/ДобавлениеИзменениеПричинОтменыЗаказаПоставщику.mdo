@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c6a1fcd0-7d05-48d8-bf72-1a89a98df3a8">
+  <name>ДобавлениеИзменениеПричинОтменыЗаказаПоставщику</name>
+  <synonym>
+    <key>ru</key>
+    <value>Добавление изменение причин отмены заказа поставщику</value>
+  </synonym>
+</mdclass:Role>

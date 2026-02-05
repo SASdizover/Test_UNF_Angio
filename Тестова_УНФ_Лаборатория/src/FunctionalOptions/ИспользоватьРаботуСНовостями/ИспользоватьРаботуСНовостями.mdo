@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="46eab829-480e-47c1-995b-6069577dc227">
+  <name>ИспользоватьРаботуСНовостями</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать работу с новостями</value>
+  </synonym>
+  <location>Constant.ИспользоватьРаботуСНовостями</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>CommonCommand.СтраницаВсеНовости</content>
+</mdclass:FunctionalOption>

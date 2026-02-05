@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e9b79d1a-49f4-4e1b-a379-130c3d8c94e3">
+  <name>ИспользоватьСогласияНаОбработкуПерсональныхДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать согласия на обработку персональных данных</value>
+  </synonym>
+  <location>Constant.ИспользоватьСогласияНаОбработкуПерсональныхДанных</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Report.СогласияНаОбработкуПерсональныхДанныхИстекающие</content>
+  <content>Catalog.Контрагенты.Command.ОткрытьФормуСогласияНаОбработкуПерсональныхДанных</content>
+  <content>DocumentJournal.СогласияНаОбработкуПерсональныхДанных</content>
+  <content>InformationRegister.СогласияНаОбработкуПерсональныхДанных</content>
+  <content>Report.СогласияНаОбработкуПерсональныхДанныхДействующие</content>
+  <content>CommonCommand.СогласияНаОбработкуПерсональныхДанных</content>
+  <content>Document.ОтзывСогласияНаОбработкуПерсональныхДанных</content>
+  <content>Document.СогласиеНаОбработкуПерсональныхДанных</content>
+</mdclass:FunctionalOption>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="42aa6243-1658-405f-bb71-75757efd16cc">
+  <producedTypes>
+    <managerType typeId="5978ae04-9266-4b0e-bb58-f437da937729" valueTypeId="867d0068-93c5-4559-aafe-87a12ec76e81"/>
+    <valueManagerType typeId="eef25e13-5244-4e3d-b36e-b3dbbb9126e5" valueTypeId="4fcf1e8c-bbd7-4878-93a7-567f97836024"/>
+    <valueKeyType typeId="76769805-b4a2-4d04-ac56-7fdb5b4d8732" valueTypeId="956a6ab1-0bc0-4d65-8265-063f07d8cc98"/>
+  </producedTypes>
+  <name>ТребуетсяКонтрольДоговоровКонтрагентовВДенежныхДокументах</name>
+  <synonym>
+    <key>ru</key>
+    <value>Требуется контроль договоров контрагентов в денежных документах</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

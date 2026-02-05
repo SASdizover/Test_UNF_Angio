@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a64f316a-f816-4b14-8dad-2779a3cf1548">
+  <producedTypes>
+    <managerType typeId="3ae1e586-bb79-4195-9d41-38bc337b8075" valueTypeId="db14b792-739d-4d4d-b926-d1f7f510f298"/>
+    <valueManagerType typeId="183469db-1ffd-41d8-bf14-0eae638f9fb9" valueTypeId="ee557803-3a0a-4faf-a094-baddc3e26834"/>
+    <valueKeyType typeId="80821c38-f6f0-4557-9842-5636f2fe7112" valueTypeId="a0f6dc78-d85b-468c-a599-bab7e283ad53"/>
+  </producedTypes>
+  <name>ИспользоватьКонтактыКонтрагентов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать контакты контрагентов</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

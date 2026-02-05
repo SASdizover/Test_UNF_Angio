@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f00a72d9-52ed-49b4-81b4-014d3438d25f">
+  <producedTypes>
+    <managerType typeId="fb90f418-87a6-4f22-9cfe-24424533658a" valueTypeId="9a6784b9-0835-4e4e-b1d7-728f6e46c069"/>
+    <valueManagerType typeId="d6b1172a-8596-40c3-99ff-631dd5542819" valueTypeId="4b45f8a2-fc8c-4bdc-bd97-aeb19596e73a"/>
+    <valueKeyType typeId="d36e5bce-7439-4317-bee5-d0e0eca5e310" valueTypeId="8dea89d7-8444-486f-8ee4-5a05e55252ff"/>
+  </producedTypes>
+  <name>ИспользоватьПодсистемуКаналыПродаж</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать подсистему каналы продаж</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

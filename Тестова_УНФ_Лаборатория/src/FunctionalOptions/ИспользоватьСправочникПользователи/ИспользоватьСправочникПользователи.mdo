@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c5ed44b4-90e2-4205-a16d-f0b96fd8d204">
+  <name>ИспользоватьСправочникПользователи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать справочник пользователи</value>
+  </synonym>
+  <location>Constant.ИспользоватьСправочникПользователи</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.Пользователи</content>
+</mdclass:FunctionalOption>

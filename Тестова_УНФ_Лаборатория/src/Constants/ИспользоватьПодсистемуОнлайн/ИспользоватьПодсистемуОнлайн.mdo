@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="31a399f6-55bb-4e8e-8aed-896dd7c4c773">
+  <producedTypes>
+    <managerType typeId="854e731c-184c-4782-82dc-cddf1bae2a38" valueTypeId="e354f5b2-ae29-4664-b473-96a3459962bc"/>
+    <valueManagerType typeId="550ede04-7236-40bd-8861-9c810fdf7003" valueTypeId="c63c90ea-e702-4ca0-939f-4b5dad92e15f"/>
+    <valueKeyType typeId="13e10699-7d04-4c84-b50f-ba1af42beec3" valueTypeId="5107b6cf-12be-41c0-8507-9ac981c02bbb"/>
+  </producedTypes>
+  <name>ИспользоватьПодсистемуОнлайн</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать подсистему онлайн</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

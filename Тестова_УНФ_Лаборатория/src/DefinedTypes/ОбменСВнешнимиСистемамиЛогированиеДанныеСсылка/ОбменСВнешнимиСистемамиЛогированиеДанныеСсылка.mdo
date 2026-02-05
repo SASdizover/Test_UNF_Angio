@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f1c7b4c7-8560-4e35-b45a-ff271d3f702a">
+  <producedTypes>
+    <containerType typeId="acd78550-efaa-4c1f-8d43-e0e239b9d38c" valueTypeId="350a13b4-111d-4a4f-bcee-84f62c0e88fb"/>
+  </producedTypes>
+  <name>ОбменСВнешнимиСистемамиЛогированиеДанныеСсылка</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обмен с внешними системами логирование данные ссылка</value>
+  </synonym>
+  <type>
+    <types>ExchangePlanRef.ИнтеграцияСИнтернетМагазиномЗаказы</types>
+    <types>CatalogRef.УчетныеЗаписиМаркетплейсов</types>
+    <types>ExchangePlanRef.ИнтеграцияСМагазинамиСоцСетей</types>
+    <types>CatalogRef.СтруктурныеЕдиницы</types>
+    <types>CatalogRef.ВидыЦен</types>
+    <types>CatalogRef.КонтактныеЛица</types>
+    <types>CatalogRef.Номенклатура</types>
+    <types>DocumentRef.ЗаказПокупателя</types>
+    <types>CatalogRef.НастройкиИнтеграцииСИнтернетМагазином</types>
+    <types>CatalogRef.ХарактеристикиНоменклатуры</types>
+    <types>ExchangePlanRef.ИнтеграцияСИнтернетМагазиномТовары</types>
+    <types>CatalogRef.НоменклатураПрисоединенныеФайлы</types>
+    <types>CatalogRef.Организации</types>
+    <types>CatalogRef.Контрагенты</types>
+    <types>CatalogRef.ХарактеристикиНоменклатурыПрисоединенныеФайлы</types>
+    <types>DocumentRef.ВводНачальныхОстатков</types>
+    <types>ExchangePlanRef.ИнтеграцияСИнтернетМагазиномУслуги</types>
+  </type>
+</mdclass:DefinedType>

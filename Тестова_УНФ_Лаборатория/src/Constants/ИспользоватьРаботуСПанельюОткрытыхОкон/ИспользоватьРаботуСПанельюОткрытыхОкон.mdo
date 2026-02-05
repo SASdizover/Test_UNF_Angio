@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1e3c3b10-4905-400e-be44-8eca51e785a7">
+  <producedTypes>
+    <managerType typeId="2ca7cff0-b18b-4458-be4a-025a0f601b4c" valueTypeId="3cdd27c3-384d-44fb-bcda-7d3875dc29ab"/>
+    <valueManagerType typeId="1a767019-71e3-4514-b2bc-e8c83e4758a4" valueTypeId="7ab0b179-1480-4071-8cc1-a162da3b427b"/>
+    <valueKeyType typeId="41fc061e-aa52-4c1e-bcec-d2d7bf7709e3" valueTypeId="f45f5e4b-6247-47df-b530-00585130af3d"/>
+  </producedTypes>
+  <name>ИспользоватьРаботуСПанельюОткрытыхОкон</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать работу с панелью открытых окон</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="09d2c45b-d4ac-4182-8f67-96e59b9903d7">
+  <name>БизнесПроцессыИЗадачиВнедрение</name>
+  <synonym>
+    <key>ru</key>
+    <value>Бизнес процессы и задачи внедрение</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>CommonModule.БизнесПроцессыИЗадачиУНФ</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыВнедрение</parentSubsystem>
+</mdclass:Subsystem>

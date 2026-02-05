@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f96ea422-e258-4772-a032-10ae821d975e">
+  <producedTypes>
+    <managerType typeId="6b491cf2-1668-4189-a11c-bce70b67f9b9" valueTypeId="221eb118-12f5-4549-8a31-0a06da1adbc2"/>
+    <valueManagerType typeId="46b3928b-0a09-4bb1-8531-df9e6b27afba" valueTypeId="754dc32e-7bfd-42a5-85cd-a504a946110d"/>
+    <valueKeyType typeId="c5bce452-88cd-4ba8-a4bd-dd261059bc54" valueTypeId="fe5a1b5f-e0c7-4eee-b087-091084d268a8"/>
+  </producedTypes>
+  <name>ИспользоватьКомплектации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать комплектации</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

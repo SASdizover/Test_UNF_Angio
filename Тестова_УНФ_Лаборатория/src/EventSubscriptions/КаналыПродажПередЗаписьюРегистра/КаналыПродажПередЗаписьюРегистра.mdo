@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8c398768-c77e-4fe7-bd4e-818da58f88ab">
+  <name>КаналыПродажПередЗаписьюРегистра</name>
+  <synonym>
+    <key>ru</key>
+    <value>Каналы продаж перед записью регистра</value>
+  </synonym>
+  <source>
+    <types>AccumulationRegisterRecordSet.ОплатаСчетовИЗаказов</types>
+    <types>AccumulationRegisterRecordSet.ЗаказыПокупателей</types>
+    <types>InformationRegisterRecordSet.ОтклоненияОтГрафиковРаботыРесурсов</types>
+    <types>InformationRegisterRecordSet.ЦеныНоменклатуры</types>
+    <types>InformationRegisterRecordSet.НоменклатураХарактеристикДляМагазинаСоцСетейВиртуальныеКаталоги</types>
+    <types>InformationRegisterRecordSet.ГрафикиРаботыРесурсов</types>
+    <types>InformationRegisterRecordSet.ОстаткиТоваров</types>
+    <types>InformationRegisterRecordSet.НоменклатураХарактеристикДляМагазинаСоцСетей</types>
+    <types>InformationRegisterRecordSet.ОстаткиТоваровПоставщиков</types>
+  </source>
+  <event>BeforeWrite</event>
+  <handler>CommonModule.КаналыПродажСлужебный.ПередЗаписьюРегистра</handler>
+</mdclass:EventSubscription>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dce9ff4f-4fce-464e-8d50-f82ae0da723a">
+  <name>ИспользоватьПодсистемуСклад</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать подсистему Склад</value>
+  </synonym>
+  <location>Constant.ИспользоватьПодсистемуСклад</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Subsystem.Склад</content>
+  <content>Catalog.СостоянияЗаказовНаПеремещение</content>
+  <content>Report.ДвижениеТоваров</content>
+  <content>Report.ОстаткиТоваров</content>
+  <content>Report.ОстаткиТоваровМеньшеНуля</content>
+  <content>Report.ОстаткиТоваровПоСрокамГодности</content>
+  <content>Report.АнализДоступности</content>
+  <content>Report.РасчетыПоПрочимОперациям</content>
+  <content>Catalog.Номенклатура.Attribute.Склад</content>
+  <content>Catalog.Номенклатура.Attribute.НижняяГраницаОстатков</content>
+  <content>Catalog.Номенклатура.Attribute.ВерхняяГраницаОстатков</content>
+  <content>Catalog.КатегорииНоменклатуры.Attribute.ПодакцизныйТовар</content>
+  <content>Catalog.КатегорииНоменклатуры.Attribute.Склад</content>
+  <content>Report.Склад</content>
+  <content>Report.ИзлишкиИНедостачи</content>
+  <content>Report.ОборачиваемостьЗапасов</content>
+  <content>Document.ПеремещениеЗапасов</content>
+  <content>Document.ОприходованиеЗапасов</content>
+  <content>Document.ИнвентаризацияЗапасов</content>
+  <content>Document.СписаниеЗапасов</content>
+  <content>Report.Запасы</content>
+  <content>Report.ГрафикДвиженияЗапасов</content>
+  <content>Document.ПересортицаЗапасов</content>
+</mdclass:FunctionalOption>

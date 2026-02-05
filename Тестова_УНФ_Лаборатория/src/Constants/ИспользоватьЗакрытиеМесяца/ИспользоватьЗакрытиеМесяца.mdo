@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f1037b69-1995-4824-9fc8-6cba6b15f9cb">
+  <producedTypes>
+    <managerType typeId="12aaf702-3879-4bff-90f4-5bdc8f6f04fa" valueTypeId="3885df81-463f-4cb7-a09c-10d055b87c6c"/>
+    <valueManagerType typeId="f8f05118-8bfb-45d7-ba28-6855bcfca23f" valueTypeId="03b50402-2c91-43bd-8f06-2f1b11e0614c"/>
+    <valueKeyType typeId="e43d1faa-9f3b-44e4-a5f4-4536c326482e" valueTypeId="23d8adcb-ac83-4cc2-b71a-4c20b9fed849"/>
+  </producedTypes>
+  <name>ИспользоватьЗакрытиеМесяца</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать закрытие месяца</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

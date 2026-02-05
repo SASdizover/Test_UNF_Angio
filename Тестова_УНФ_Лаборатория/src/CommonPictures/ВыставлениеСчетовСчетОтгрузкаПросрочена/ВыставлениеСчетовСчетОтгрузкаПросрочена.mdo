@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ea115911-9da7-48f4-a57b-7b0334c16094">
+  <name>ВыставлениеСчетовСчетОтгрузкаПросрочена</name>
+  <synonym>
+    <key>ru</key>
+    <value>Выставление счетов счет отгрузка просрочена</value>
+  </synonym>
+</mdclass:CommonPicture>

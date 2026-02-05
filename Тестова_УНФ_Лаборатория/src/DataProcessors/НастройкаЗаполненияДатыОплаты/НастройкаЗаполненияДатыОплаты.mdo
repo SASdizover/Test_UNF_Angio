@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7b1b2911-8442-4aa1-b188-97b393a6544b">
+  <producedTypes>
+    <objectType typeId="23aae43b-58b2-469b-abba-f8690d42195c" valueTypeId="53f8b2f6-92f7-486f-9e2e-cb0240a52627"/>
+    <managerType typeId="5d8e031e-8946-4e99-b5c3-ad871f64c69c" valueTypeId="74378a83-3bbc-4832-b374-a6703fc58f70"/>
+  </producedTypes>
+  <name>НастройкаЗаполненияДатыОплаты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройка заполнения даты оплаты</value>
+  </synonym>
+  <defaultForm>DataProcessor.НастройкаЗаполненияДатыОплаты.Form.ФормаНастроек</defaultForm>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <forms uuid="6176e64e-007c-47b3-a8a3-46a9e81ee16c">
+    <name>ФормаНастроек</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма настроек</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

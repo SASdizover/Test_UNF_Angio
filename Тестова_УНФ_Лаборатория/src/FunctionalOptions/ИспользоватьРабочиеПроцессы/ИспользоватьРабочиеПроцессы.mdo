@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="318cb064-26e2-425f-a307-b1091195ceb8">
+  <name>ИспользоватьРабочиеПроцессы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать рабочие процессы</value>
+  </synonym>
+  <location>Constant.ИспользоватьРабочиеПроцессы</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.ПравилаРабочегоПроцесса.Command.ПравилаРабочегоПроцесса</content>
+  <content>Catalog.ПравилаРабочегоПроцесса</content>
+  <content>Catalog.ДействияРабочегоПроцесса</content>
+  <content>InformationRegister.ВыполнениеПравилРабочегоПроцесса</content>
+</mdclass:FunctionalOption>

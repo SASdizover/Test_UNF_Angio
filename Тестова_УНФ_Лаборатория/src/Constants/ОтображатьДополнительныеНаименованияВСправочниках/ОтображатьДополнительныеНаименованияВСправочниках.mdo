@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0a3f1fe9-3422-4924-994e-da46163d4982">
+  <producedTypes>
+    <managerType typeId="680610ee-a6ab-4642-9321-3a4e33e5c7e7" valueTypeId="66cb9c92-4dff-41ab-bee9-bd96ac8feab6"/>
+    <valueManagerType typeId="ef875493-7f76-41c8-bb4d-987db7b2ce69" valueTypeId="3315eeba-afa9-4ec3-b892-60dfddb7a298"/>
+    <valueKeyType typeId="a12ec14a-9212-4a5a-aef4-324254299db3" valueTypeId="53104d09-d3e5-4cbb-9659-4a0d0ceedadc"/>
+  </producedTypes>
+  <name>ОтображатьДополнительныеНаименованияВСправочниках</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать дополнительные наименования в справочниках</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

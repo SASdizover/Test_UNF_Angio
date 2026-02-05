@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="94f34fca-ee8a-44de-81cb-d9312a2c406f">
+  <name>УчетЦенПродажи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учет цен продажи</value>
+  </synonym>
+  <location>Constant.ФункциональнаяОпцияУчетЦенПродажи</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

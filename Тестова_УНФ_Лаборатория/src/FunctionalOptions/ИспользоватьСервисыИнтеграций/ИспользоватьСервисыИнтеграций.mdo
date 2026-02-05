@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ec78dc85-dfff-4419-bf78-acd4b39f6f38">
+  <name>ИспользоватьСервисыИнтеграций</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать сервисы интеграций</value>
+  </synonym>
+  <location>Constant.ИспользоватьСервисыИнтеграций</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>DataProcessor.ПанельАдминистрированияБЭД.Command.ОбменЭлектроннымиДокументами</content>
+  <content>DataProcessor.ПанельАдминистрированияИнтеграцийУНФ.Command.БизнесСеть</content>
+  <content>DataProcessor.ПанельАдминистрированияИнтеграцийУНФ.Command.ОбменЭлектроннымиДокументами</content>
+  <content>DataProcessor.ПанельАдминистрированияБРД.Command.НастройкиРаспознаванияДокументов</content>
+  <content>DataProcessor.ПанельАдминистрированияБРД</content>
+  <content>DataProcessor.РаботаСНоменклатурой</content>
+  <content>DataProcessor.РаботаСНоменклатурой.Command.РаботаСНоменклатурой</content>
+  <content>DataProcessor.РаботаСНоменклатурой.Command.ПомощникОбновленияНоменклатуры</content>
+  <content>DataProcessor.РаботаСНоменклатурой.Command.ЗагрузитьНоменклатуру</content>
+  <content>DataProcessor.РаботаСНоменклатурой.Command.ЗагрузитьКатегории</content>
+  <content>DataProcessor.РаботаСНоменклатурой.Command.ВыгрузитьНоменклатуру</content>
+  <content>DataProcessor.ПанельАдминистрированияБПО.Command.ПоддержкаОборудования</content>
+  <content>DataProcessor.ПанельАдминистрированияБПО.Command.ПоддержкаОборудованияВажное</content>
+</mdclass:FunctionalOption>

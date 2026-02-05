@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="10167901-4163-46f8-85a2-67441682025c">
+  <producedTypes>
+    <objectType typeId="327746f7-94ca-42c3-9e23-0924e1e3009d" valueTypeId="a365e4c5-87c9-4810-8668-67541ae4aefd"/>
+    <managerType typeId="924baf8d-853e-4645-9e59-9fc7b91ff657" valueTypeId="d40ba545-16f2-4dfb-a927-55809f972242"/>
+  </producedTypes>
+  <name>СоставПалитры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состав палитры</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.СоставПалитры.Form.ФормаОтчета</defaultForm>
+  <forms uuid="5b2d185a-8703-4c3e-9e48-b682d66f4ff1">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="3a0ddf55-454b-4457-9dbb-09cc7b61a48d">
+    <name>СоставПалитры</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав палитры</value>
+    </synonym>
+  </templates>
+</mdclass:Report>

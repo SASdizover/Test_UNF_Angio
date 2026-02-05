@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3343918f-766a-435e-a695-41aab009ec24">
+  <name>ИспользоватьПодсистемуУслуги</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать подсистему услуги</value>
+  </synonym>
+  <location>Constant.ИспользоватьПодсистемуУслуги</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Subsystem.Услуги</content>
+  <content>Document.УчетВремени</content>
+</mdclass:FunctionalOption>

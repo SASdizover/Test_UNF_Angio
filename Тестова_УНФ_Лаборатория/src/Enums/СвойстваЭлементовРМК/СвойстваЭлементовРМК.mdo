@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3fbb35eb-4252-4ce6-8a34-d63e96eb14cc">
+  <producedTypes>
+    <refType typeId="99dc0642-da11-46cc-b109-0e788eaac051" valueTypeId="e280351f-6a2f-47cd-b7c2-ad76577a4630"/>
+    <listType typeId="590ccb67-e4bc-47eb-8776-c501af0babac" valueTypeId="5cb9a409-2784-49df-8d54-4a8b4d51663b"/>
+    <managerType typeId="3ff67e4b-ff8f-47d9-9fc4-dc2fa2165723" valueTypeId="46ceeaa5-6e3b-48df-926a-d3032ffbe048"/>
+  </producedTypes>
+  <name>СвойстваЭлементовРМК</name>
+  <synonym>
+    <key>ru</key>
+    <value>Свойства элементов РМК</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="8ec9f5d9-a151-4c61-aa40-5a629e1d6c5b">
+    <name>РазмерКнопок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Размер кнопок</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7679dd0e-01ab-4622-868f-1640df0bdbc8">
+    <name>ЦветКнопок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Цвет кнопок</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="41f4c599-cd4f-4f33-8959-646158a3706c">
+    <name>ВыравниваниеЭлементов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выравнивание элементов</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="bebb6ae5-adf0-42ca-a721-6483d1cecf01">
+    <name>ШрифтКнопок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шрифт кнопок</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f37ea50e-3f03-4526-8a76-a2320cdff29e">
+    <name>ЦветШрифта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Цвет шрифта</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7f51381d-fc62-4a40-a364-daee06f32a1d">
+    <name>ПоложениеЧасов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Положение часов</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="59e4aa5f-4e06-4d62-b642-faea8924aa9b">
+    <name>ФигураКнопок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Фигура кнопок</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="9619e8c5-bd0e-4679-8806-f69b695cb47d">
+    <name>ВысотаКнопок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Высота кнопок</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="31f832e9-7656-4f7e-aa84-057cb55d8cd5">
+    <name>ШиринаКнопок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ширина кнопок</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="8b473a10-0a83-42e0-aa62-7fe2761a466f">
+    <name>ОбластьПрименения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Область применения</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4ed0ed62-c828-40f4-9d00-281740a387a8">
+    <name>ПереноситьТекст</name>
+    <synonym>
+      <key>ru</key>
+      <value>Переносить текст</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b9eb4c6f-50aa-46a4-a1e6-0eff2b9ff9e9">
+    <name>ЗаголовокКнопки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заголовок кнопки</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a1897860-1aaa-4705-978d-a8f7e50d9e30">
+    <name>ВеличинаДробногоКоличества</name>
+    <synonym>
+      <key>ru</key>
+      <value>Величина дробного количества</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ca18e153-aeb1-4849-b2c4-a45bafcc36ed">
+    <name>ШагДробногоКоличества</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаг дробного количества</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e6fea786-4fd5-4e9b-a009-1dcdabaaecb5">
+    <name>ПодтверждениеДробногоТовара</name>
+    <synonym>
+      <key>ru</key>
+      <value>Подтверждение добавления дробного товара</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a9267097-f774-4a9d-a6bc-5ea2c58f9faf">
+    <name>ПоказыватьСтатусСмены</name>
+    <synonym>
+      <key>ru</key>
+      <value>Показывать статус смены</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

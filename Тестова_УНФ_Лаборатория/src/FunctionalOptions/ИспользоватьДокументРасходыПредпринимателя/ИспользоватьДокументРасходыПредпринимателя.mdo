@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6f25a65f-35b2-4168-b93e-ba4917126943">
+  <name>ИспользоватьДокументРасходыПредпринимателя</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать документ расходы предпринимателя</value>
+  </synonym>
+  <location>Constant.ИспользоватьДокументРасходыПредпринимателя</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Document.РасходыПредпринимателя</content>
+</mdclass:FunctionalOption>

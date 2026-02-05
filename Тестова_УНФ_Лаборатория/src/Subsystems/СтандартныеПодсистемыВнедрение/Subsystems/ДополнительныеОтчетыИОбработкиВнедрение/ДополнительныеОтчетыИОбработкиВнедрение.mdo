@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0f7ae0a3-7c3b-44dc-98a7-f5b3b4dff616">
+  <name>ДополнительныеОтчетыИОбработкиВнедрение</name>
+  <synonym>
+    <key>ru</key>
+    <value>Дополнительные отчеты и обработки внедрение</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>FunctionalOption.ОтображатьДополнительныеОбработки</content>
+  <content>Constant.ОтображатьДополнительныеОбработки</content>
+  <content>CommonCommand.ДополнительныеОбработкиАнализ</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыВнедрение</parentSubsystem>
+</mdclass:Subsystem>

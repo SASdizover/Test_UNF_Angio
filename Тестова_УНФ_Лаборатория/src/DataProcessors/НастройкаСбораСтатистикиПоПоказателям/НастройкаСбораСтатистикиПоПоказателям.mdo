@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8efc40ac-fa51-4641-889b-a03d90470ca0">
+  <producedTypes>
+    <objectType typeId="69faf47b-ceb3-4603-92db-0e3c582beb63" valueTypeId="0299bda8-c540-4236-bc2e-cc30041b546d"/>
+    <managerType typeId="f9ab3cc0-21e2-4e21-b50f-fd1704583233" valueTypeId="e488cb13-0690-4385-a8f6-9c0c97e9e557"/>
+  </producedTypes>
+  <name>НастройкаСбораСтатистикиПоПоказателям</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройка сбора статистики по показателям</value>
+  </synonym>
+  <defaultForm>DataProcessor.НастройкаСбораСтатистикиПоПоказателям.Form.Форма</defaultForm>
+  <attributes uuid="2c6b65d1-97ae-45f4-ab1c-058241becd44">
+    <name>СобиратьСтатистикуПоПоказателям</name>
+    <synonym>
+      <key>ru</key>
+      <value>Собирать статистику по показателям</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="37d9bc75-4bc0-417a-8434-a40d317d65c8">
+    <name>НижняяГраницаСчитыванияСтатистики</name>
+    <synonym>
+      <key>ru</key>
+      <value>Нижняя граница считывания статистики</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="48239783-2067-4b58-b372-70023d8c92c4">
+    <name>НеДобавлятьИдентификаторВСтатистику</name>
+    <synonym>
+      <key>ru</key>
+      <value>Не добавлять идентификатор в статистику</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="445888e4-d73a-4e38-9dfd-8f995815598a">
+    <name>ПозицияИдентификатораВСтатистике</name>
+    <synonym>
+      <key>ru</key>
+      <value>Позиция идентификатора в статистике</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <forms uuid="2c3ec9cc-b00c-41f5-a91f-2568d7642cf0">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

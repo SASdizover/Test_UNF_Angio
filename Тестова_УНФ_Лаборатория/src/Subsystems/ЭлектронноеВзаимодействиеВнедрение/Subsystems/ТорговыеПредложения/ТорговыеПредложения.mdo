@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e1867b7a-1cd1-4402-ac85-6f6d7fe804d7">
+  <name>ТорговыеПредложения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Торговые предложения</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>FunctionalOption.ИспользоватьПодсистемуТорговыеПредложения</content>
+  <content>Constant.ИспользоватьПодсистемуТорговыеПредложения</content>
+  <parentSubsystem>Subsystem.ЭлектронноеВзаимодействиеВнедрение</parentSubsystem>
+</mdclass:Subsystem>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5ee472f1-f6a0-4249-ae55-e90ae6a205ef">
+  <producedTypes>
+    <managerType typeId="b21655ea-d103-460d-ab17-4ba6a6879847" valueTypeId="8ed3847f-89ac-44ba-a43b-b41e4e0c91b6"/>
+    <valueManagerType typeId="ddbb9423-797a-4b29-b1d5-3676bcf77c49" valueTypeId="afeacf78-d636-4ce1-ad73-edc250606ac5"/>
+    <valueKeyType typeId="bd13e5f2-cc8f-4dab-a901-1de15c87e284" valueTypeId="7697f661-5c32-4cad-9162-4746c861157a"/>
+  </producedTypes>
+  <name>ИспользоватьДокументРасходыПредпринимателя</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать документ расходы предпринимателя</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

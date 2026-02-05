@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="172d4f99-d55b-4152-93b0-2a5fc691d8d8">
+  <name>ПродавецКрасный_РМК</name>
+  <synonym>
+    <key>ru</key>
+    <value>Продавец красный (РМК)</value>
+  </synonym>
+</mdclass:CommonPicture>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a4eeb686-e861-48de-b7d6-57e2f9c216b4">
+  <producedTypes>
+    <managerType typeId="147620dc-bb60-48db-800b-c1dbdf424565" valueTypeId="864ed627-9252-43ef-be4b-e0c0ec0f12eb"/>
+    <valueManagerType typeId="92ec52e7-a964-436a-89cf-88ee458abbab" valueTypeId="b83bc14f-d7e0-429c-b3ff-b59613bb02ae"/>
+    <valueKeyType typeId="3e53a700-8003-4ee6-89ab-4b9acaa49308" valueTypeId="fe29a125-9919-4d89-9eaa-3395a0f9710c"/>
+  </producedTypes>
+  <name>ИспользоватьНастройкуФормы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать настройку формы</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

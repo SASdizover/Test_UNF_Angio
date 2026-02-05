@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7953f777-ded9-429b-80cf-90adc49f5c1b">
+  <name>ОтображатьПодсистемуРаботы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать подсистему работы</value>
+  </synonym>
+  <location>Constant.ОтображатьПодсистемуРаботы</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Subsystem.Работы</content>
+</mdclass:FunctionalOption>

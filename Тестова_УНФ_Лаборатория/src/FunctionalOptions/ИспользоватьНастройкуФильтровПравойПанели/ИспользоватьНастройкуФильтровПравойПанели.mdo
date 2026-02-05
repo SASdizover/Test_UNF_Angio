@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="02d8cc52-bd4e-41e2-bdf9-ce2c15851f59">
+  <name>ИспользоватьНастройкуФильтровПравойПанели</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать настройку фильтров правой панели</value>
+  </synonym>
+  <location>Constant.ИспользоватьНастройкуФильтровПравойПанели</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

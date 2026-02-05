@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b9d3c525-4548-4688-a8c6-e274f41e015b">
+  <name>ОтображатьОтчетыВФормеНоменклатуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать отчеты в форме номенклатуры</value>
+  </synonym>
+  <location>Constant.ОтображатьОтчетыВФормеНоменклатуры</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>CommonCommand.СвязанныеДокументы</content>
+  <content>DataProcessor.ДокументыПоКритериюОтбора.Command.ДокументыПоКонтрагенту</content>
+  <content>DataProcessor.ДокументыПоКритериюОтбора.Command.ДокументыПоДоговору</content>
+  <content>DataProcessor.ДокументыПоКритериюОтбора.Command.ДокументыПоНоменклатуре</content>
+  <content>DataProcessor.ДокументыПоКритериюОтбора.Command.ДокументыПоПроекту</content>
+</mdclass:FunctionalOption>

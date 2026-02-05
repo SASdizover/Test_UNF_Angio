@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7efb1eeb-c200-4a3a-9324-6f9f36d8ac82">
+  <name>ВидБизнесаРозничнаяТорговляОтключен</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вид бизнеса розничная торговля отключен</value>
+  </synonym>
+</mdclass:CommonPicture>

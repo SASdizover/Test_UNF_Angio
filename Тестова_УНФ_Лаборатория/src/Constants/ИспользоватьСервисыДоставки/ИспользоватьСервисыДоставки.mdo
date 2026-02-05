@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f9270a73-87cc-466e-8a96-e6c5b83fb00e">
+  <producedTypes>
+    <managerType typeId="4457a007-14a9-41b5-a204-bf7d546e87c7" valueTypeId="60878867-5f6c-4037-a4d0-1e89ec6e91ac"/>
+    <valueManagerType typeId="412d257f-bbf7-42a0-baa7-9ed539ca71ae" valueTypeId="9dd280b6-8ce6-4811-8f2d-a8b1f4dfeff1"/>
+    <valueKeyType typeId="8a1008af-69e4-4f77-9876-06604b81dbb2" valueTypeId="1233f63b-d3be-4ec9-8de3-080a8d2e587c"/>
+  </producedTypes>
+  <name>ИспользоватьСервисыДоставки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать сервисы доставки</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

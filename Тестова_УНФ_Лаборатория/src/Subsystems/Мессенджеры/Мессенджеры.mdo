@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1003ed64-d32f-49bb-9516-817b8c6fe444">
+  <name>Мессенджеры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Мессенджеры</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>CommonModule.МессенджерыКлиентСервер</content>
+  <content>CommonModule.МессенджерыКлиент</content>
+  <content>CommonModule.МессенджерыВызовСервера</content>
+  <content>CommonModule.МессенджерыWhatsAppКлиент</content>
+  <content>CommonModule.МессенджерыWhatsAppВызовСервера</content>
+  <content>CommonModule.МессенджерыWhatsApp</content>
+  <content>CommonModule.Мессенджеры</content>
+  <content>DataProcessor.Мессенджеры</content>
+</mdclass:Subsystem>

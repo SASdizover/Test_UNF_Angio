@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d9dded92-848d-4e1d-a91f-4c095e6994f2">
+  <producedTypes>
+    <managerType typeId="17a91fd9-4557-4663-95ac-0969c69afeb8" valueTypeId="6af713be-ca6b-49a4-8e9c-6e51d35fbca9"/>
+    <valueManagerType typeId="496293d1-d5a7-479e-a7dc-3e8c3185eb13" valueTypeId="42e752a4-faa2-4152-8b86-a9c80c8e0e01"/>
+    <valueKeyType typeId="e4c0cb7a-8d65-4e0d-8c26-972e53140144" valueTypeId="caa95fe1-bb6c-452a-97f6-e61abf9abbfb"/>
+  </producedTypes>
+  <name>УказыватьПричинуВозвратов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Указывать причину возвратов</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

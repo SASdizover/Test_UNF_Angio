@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4d2e4ba5-518e-43d8-888a-32826efe1a0d">
+  <name>ВыставлениеСчетовСчетНеОплаченСегодня</name>
+  <synonym>
+    <key>ru</key>
+    <value>Выставление счетов счет не оплачен сегодня</value>
+  </synonym>
+</mdclass:CommonPicture>

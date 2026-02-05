@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f4300c5a-d5e4-446f-ad8a-ff0adca78b1e">
+  <name>СовместноеИспользованиеСВнешнейУчетнойСистемой</name>
+  <synonym>
+    <key>ru</key>
+    <value>Совместное использование с внешней учетной системой</value>
+  </synonym>
+  <location>Constant.ФункциональнаяОпцияСовместноеИспользованиеСВнешнейУчетнойСистемой</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>CommonCommand.НастроитьСовместноеИспользованиеСВнешнейУчетнойСистемой</content>
+</mdclass:FunctionalOption>

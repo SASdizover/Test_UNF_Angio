@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="485ef150-5de4-4a4e-a39d-90c5996ea686">
+  <name>РегламентированнаяОтчетностьСотрудникиАрхивныеАлгоритмы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Регламентированная отчетность сотрудники архивные алгоритмы</value>
+  </synonym>
+  <server>true</server>
+  <serverCall>true</serverCall>
+</mdclass:CommonModule>

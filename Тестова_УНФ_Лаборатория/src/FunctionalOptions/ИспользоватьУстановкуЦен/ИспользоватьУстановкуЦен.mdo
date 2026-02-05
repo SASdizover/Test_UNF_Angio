@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="55a1bacc-d667-40b3-811d-d26e8f0f1bd4">
+  <name>ИспользоватьУстановкуЦен</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать установку цен</value>
+  </synonym>
+  <location>Constant.ИспользоватьУстановкуЦен</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>CommonCommand.СвязанныеДокументы</content>
+  <content>DataProcessor.ДокументыПоКритериюОтбора.Command.ДокументыПоКонтрагенту</content>
+  <content>DataProcessor.ДокументыПоКритериюОтбора.Command.ДокументыПоДоговору</content>
+  <content>DataProcessor.ДокументыПоКритериюОтбора.Command.ДокументыПоНоменклатуре</content>
+  <content>DataProcessor.ДокументыПоКритериюОтбора.Command.ДокументыПоПроекту</content>
+  <content>Document.ПриходнаяНакладная.Command.УстановкаЦенПоИзмененным</content>
+  <content>Document.УстановкаЦенНоменклатуры</content>
+  <content>DataProcessor.ФормированиеЦенНоменклатуры</content>
+  <content>DataProcessor.ФормированиеЦенНоменклатуры.Command.Ценообразование</content>
+  <content>CommonCommand.ФормированиеЦенНаОснованииПриходнойНакладной</content>
+</mdclass:FunctionalOption>

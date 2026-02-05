@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="64116470-42af-4642-92be-b52f05602a03">
+  <producedTypes>
+    <managerType typeId="8494108a-6d42-447b-9f7d-cee2f8d66e66" valueTypeId="aa5c6c4c-227b-4100-b532-7c51cc5d641d"/>
+    <valueManagerType typeId="02652aa7-ebc3-4ef2-9ce1-d1f3760f4ed5" valueTypeId="e4522c67-af87-4938-bbd2-5990d24b802a"/>
+    <valueKeyType typeId="189891f3-d534-4336-a879-6af9a53a696b" valueTypeId="7d0b7d21-05f7-4eff-9c94-8eac3a070c68"/>
+  </producedTypes>
+  <name>ИспользоватьКассы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать кассы</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

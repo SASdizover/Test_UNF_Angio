@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2c07a879-7f3f-4832-b710-8aa075815421">
+  <producedTypes>
+    <managerType typeId="cc4a7bc6-4cfd-4e86-b9a7-eabbf8131392" valueTypeId="dc6f016d-b975-4f42-9cc4-0e17e0e594b3"/>
+    <valueManagerType typeId="da81d00b-017f-4a99-af74-1404a8b4fa68" valueTypeId="1a51b81b-9c14-4153-ba0a-6a2af1c0f90f"/>
+    <valueKeyType typeId="a7549712-0cc1-4fd0-9b13-f4a1e96aafdc" valueTypeId="a21857f0-6d43-48ea-a41e-0a6cf4999b4b"/>
+  </producedTypes>
+  <name>ИспользоватьРаботуСПоискомКонтрагентовВСписке</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать работу с поиском контрагентов в списке</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

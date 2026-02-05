@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cf9fa403-e863-4699-b6bd-5017ef0843b7">
+  <producedTypes>
+    <managerType typeId="67e40315-fcde-4984-ab47-3060210f0ddf" valueTypeId="cd07b645-6f15-41ea-8eb5-085c2458ce42"/>
+    <valueManagerType typeId="b2b91f78-f35b-4fae-983a-0241e4045213" valueTypeId="5367c703-73d7-437e-8b4f-f398f784e45b"/>
+    <valueKeyType typeId="a26b7ed6-bc13-4c3d-82df-3e5907b3a094" valueTypeId="be7178c1-559a-4e68-99f5-c897bcf6fe52"/>
+  </producedTypes>
+  <name>ОтображатьОтчетыВФормеНоменклатуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать отчеты в форме номенклатуры</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

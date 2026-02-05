@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d66931f1-4e20-429d-9493-8854cf806c7f">
+  <producedTypes>
+    <refType typeId="17b4236e-6158-4e5c-a34f-6395f7dc18bc" valueTypeId="67ec616c-a774-43be-840b-67c45197aaba"/>
+    <listType typeId="84853577-67f9-47df-a030-ca7933a60d6b" valueTypeId="b0b7d325-8189-41f0-a3f1-6f04156fce99"/>
+    <managerType typeId="c453f36c-86a1-45c0-bd80-10443f917c4f" valueTypeId="829352d2-04d7-4d45-be86-34d5802cb18a"/>
+  </producedTypes>
+  <name>ВариантыНДСУпрощенно</name>
+  <synonym>
+    <key>ru</key>
+    <value>Варианты НДС (упрощенно)</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="7ac745d1-87bd-43e1-b320-b8f6b1594b70">
+    <name>БезНДС</name>
+    <synonym>
+      <key>ru</key>
+      <value>Без НДС</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="c21e6858-a5d3-4a8a-bba3-73035d3ea2e4">
+    <name>НДСВЦене</name>
+    <synonym>
+      <key>ru</key>
+      <value>Цены с НДС</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="cc360def-9b49-4c9b-b2e2-bfde352f6d01">
+    <name>НДССверху</name>
+    <synonym>
+      <key>ru</key>
+      <value>НДС сверху</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

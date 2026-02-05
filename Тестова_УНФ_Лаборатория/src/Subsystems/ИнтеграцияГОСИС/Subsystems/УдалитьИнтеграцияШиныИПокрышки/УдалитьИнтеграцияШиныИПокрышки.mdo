@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="09268ad2-6335-405d-81cb-fdb0006900d1">
+  <name>УдалитьИнтеграцияШиныИПокрышки</name>
+  <synonym>
+    <key>ru</key>
+    <value>(не используется) Интеграция шины и покрышки</value>
+  </synonym>
+  <content>FunctionalOption.УдалитьВестиУчетШинИПокрышек</content>
+  <content>Constant.УдалитьВестиУчетШинИПокрышек</content>
+  <parentSubsystem>Subsystem.ИнтеграцияГОСИС</parentSubsystem>
+</mdclass:Subsystem>

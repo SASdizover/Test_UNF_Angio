@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="03c34878-b5d7-4f55-a961-f070d1bf8ab8">
+  <producedTypes>
+    <managerType typeId="c380978c-2a25-4847-b488-6783dc3df7b6" valueTypeId="5a3a18df-b206-4e5a-9eea-a46d2d811243"/>
+    <valueManagerType typeId="0c02a4d8-e1a9-415a-8d29-3a18b881ac52" valueTypeId="52321f5e-c399-4efd-951d-7397ff1bb11a"/>
+    <valueKeyType typeId="26edeb39-3568-4a80-9e09-42ffda64371c" valueTypeId="c09ddc5d-f9db-4de2-a100-4f597240cc52"/>
+  </producedTypes>
+  <name>ФункциональнаяОпцияРегистрироватьЦеныКонтрагентов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Функциональная опция регистрировать цены контрагентов</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

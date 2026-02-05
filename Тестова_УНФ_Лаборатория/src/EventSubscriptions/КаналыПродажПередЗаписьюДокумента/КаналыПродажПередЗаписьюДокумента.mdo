@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b17fca15-f814-4500-8b90-c7c42040cf63">
+  <name>КаналыПродажПередЗаписьюДокумента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Каналы продаж перед записью документа</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.ЗаказПокупателя</types>
+  </source>
+  <event>BeforeWrite</event>
+  <handler>CommonModule.КаналыПродажСлужебный.ПередЗаписьюДокумента</handler>
+</mdclass:EventSubscription>

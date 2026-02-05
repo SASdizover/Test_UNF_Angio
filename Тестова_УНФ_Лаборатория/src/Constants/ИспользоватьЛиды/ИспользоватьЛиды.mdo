@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f918546b-8b84-43d1-8558-8fb88a427b61">
+  <producedTypes>
+    <managerType typeId="a31c3ed1-a094-4364-afe5-d7c45afbdc4f" valueTypeId="eec1e3c0-6b2a-4b63-937d-030a2233a601"/>
+    <valueManagerType typeId="574233e0-7b6a-43bb-aba2-81c4666f610b" valueTypeId="e3d9fecc-63c2-4bc1-a979-a713006b7dd1"/>
+    <valueKeyType typeId="a8c70340-059e-4a88-a7dc-b4f28346ed06" valueTypeId="14c739fe-2b38-480e-a294-a4c2e967b02c"/>
+  </producedTypes>
+  <name>ИспользоватьЛиды</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать лиды</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

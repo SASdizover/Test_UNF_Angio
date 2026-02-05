@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="270fd48c-38d4-4f20-b36d-19042c9f464d">
+  <name>МиграцияПерсональныхНастроекЗавершена</name>
+  <synonym>
+    <key>ru</key>
+    <value>Миграция персональных настроек завершена</value>
+  </synonym>
+  <location>Constant.МиграцияПерсональныхНастроекЗавершена</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

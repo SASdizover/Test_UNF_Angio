@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9a58cbab-96c5-4916-99c8-536795ce8023">
+  <name>РМКККТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>ККТ (32х32)</value>
+  </synonym>
+</mdclass:CommonPicture>

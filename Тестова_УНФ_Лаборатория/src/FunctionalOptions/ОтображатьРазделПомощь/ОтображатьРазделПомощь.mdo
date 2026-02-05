@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2336464c-d502-45e0-816b-0a34b1152b50">
+  <name>ОтображатьРазделПомощь</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать раздел помощь</value>
+  </synonym>
+  <location>Constant.ОтображатьРазделПомощь</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Subsystem.Помощь</content>
+</mdclass:FunctionalOption>

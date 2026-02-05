@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7e0f67c5-958d-41f1-afaf-dca91d558189">
+  <name>ИспользоватьЗакрытиеМесяца</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать закрытие месяца</value>
+  </synonym>
+  <location>Constant.ИспользоватьЗакрытиеМесяца</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Document.ЗакрытиеМесяца</content>
+  <content>DataProcessor.ЗакрытиеМесяца.Command.ОткрытьЗакрытиеМесяца</content>
+</mdclass:FunctionalOption>

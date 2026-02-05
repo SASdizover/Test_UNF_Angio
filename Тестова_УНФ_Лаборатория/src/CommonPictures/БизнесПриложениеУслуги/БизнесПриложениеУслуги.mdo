@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4c032909-a943-4347-99d7-4e24c6daa026">
+  <name>БизнесПриложениеУслуги</name>
+  <synonym>
+    <key>ru</key>
+    <value>Бизнес приложение услуги</value>
+  </synonym>
+</mdclass:CommonPicture>

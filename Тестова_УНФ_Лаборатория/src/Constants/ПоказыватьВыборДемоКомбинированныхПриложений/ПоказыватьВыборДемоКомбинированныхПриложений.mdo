@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="08079218-2767-4c53-aea1-e810ea672fd8">
+  <producedTypes>
+    <managerType typeId="68265e78-9a87-45bc-853a-22c3483c2e5d" valueTypeId="a8ca68b6-c193-4283-ba1a-df8a728cd652"/>
+    <valueManagerType typeId="8f24b424-3f40-49d5-8238-bfbaa57cdb84" valueTypeId="5a21bbd4-5b87-4ee1-8beb-7b90c4e3d71e"/>
+    <valueKeyType typeId="1bcaa17b-f66b-41ab-a82a-c0359c6a6e49" valueTypeId="3d3cae64-3c17-4af4-b23b-0a2b355382c6"/>
+  </producedTypes>
+  <name>ПоказыватьВыборДемоКомбинированныхПриложений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Показывать выбор демо комбинированных приложений</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

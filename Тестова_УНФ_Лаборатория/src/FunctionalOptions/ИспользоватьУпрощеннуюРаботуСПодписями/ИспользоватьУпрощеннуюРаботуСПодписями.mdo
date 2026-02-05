@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="878bd3c4-7ae4-4c1b-a838-e769c9c3eeb0">
+  <name>ИспользоватьУпрощеннуюРаботуСПодписями</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать упрощенную работу с подписями</value>
+  </synonym>
+  <location>Constant.ИспользоватьУпрощеннуюРаботуСПодписями</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="191e0531-4251-47ac-833b-df1202bb63e5">
+  <producedTypes>
+    <refType typeId="068a461d-18dd-4a8b-847b-731a95853f00" valueTypeId="28a4eb82-cb80-4a38-aad8-a4e76ae29226"/>
+    <listType typeId="7c5f6770-89ea-43ce-996a-c92140adb665" valueTypeId="5214f158-c049-4510-8511-75a9042c1f4c"/>
+    <managerType typeId="2affb204-c571-4062-85d5-5eab7bc87cfd" valueTypeId="e04bb66a-49e2-4c77-becf-7cf75028c8f4"/>
+  </producedTypes>
+  <name>ДоступныеПечатныеФормыВыставлениеСчетов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Доступные печатные формы выставление счетов</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="9ea1226c-ff98-41cb-95f3-ebc43ed2f6ec">
+    <name>Акт</name>
+    <synonym>
+      <key>ru</key>
+      <value>Акт</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f8f1a5f7-4bd1-4303-ba77-37d3b4fddc4f">
+    <name>Накладная</name>
+    <synonym>
+      <key>ru</key>
+      <value>Накладная</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

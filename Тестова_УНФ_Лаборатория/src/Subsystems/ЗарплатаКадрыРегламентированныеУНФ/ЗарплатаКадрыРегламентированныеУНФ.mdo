@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8150a9a2-612a-4923-9aa1-41734860777c">
+  <name>ЗарплатаКадрыРегламентированныеУНФ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Зарплата и кадры (регламентированные)</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>DataProcessor.ФормированиеКадровыхДокументовРеглУчет</content>
+  <content>DataProcessor.ПомощникВыплатыЗарплаты</content>
+  <content>DataProcessor.ПечатьДокументовБЗКБ</content>
+  <content>Role.РазделПерсоналРегламентированныйУчет</content>
+  <content>EventSubscription.ПроверкаЗаполненияДокументаБЗКБ</content>
+  <content>EventSubscription.ПроверкаЗаполненияКадровогоДокументаБЗКБ</content>
+  <content>CommonModule.ИнтеграцияБЗКБСлужебныйУНФ</content>
+  <content>CommonModule.ИнтеграцияБЗКБУНФ</content>
+  <content>EventSubscription.ЗаполнитьКадровыйДокументБЗКБ</content>
+  <subsystems>Аналитика</subsystems>
+  <subsystems>Зарплата</subsystems>
+  <subsystems>ИнтеграцияБЗКБ</subsystems>
+  <subsystems>Кадры</subsystems>
+</mdclass:Subsystem>

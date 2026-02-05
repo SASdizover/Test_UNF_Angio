@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7ed8fd54-3f4d-4bea-b547-8f9bd49eef9b">
+  <name>РМКЭлементПалитрыТовар</name>
+  <synonym>
+    <key>ru</key>
+    <value>РМКЭлемент палитры товар</value>
+  </synonym>
+  <availabilityForChoice>true</availabilityForChoice>
+</mdclass:CommonPicture>

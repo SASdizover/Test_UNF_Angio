@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3f81649b-6615-464d-9294-91fe29d9baab">
+  <name>Работы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работы</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Document.ЗаказПокупателя</content>
+  <content>Report.ЗаказыПокупателей</content>
+  <content>Report.АнализЗаказовПокупателей</content>
+  <content>Report.АнализДоступности</content>
+  <content>Report.РазмещениеЗаказов</content>
+  <content>Report.ГрафикДвиженияЗапасов</content>
+  <content>Report.КалендарьСобытий</content>
+  <content>Report.СводныйАнализЗаказовПокупателей</content>
+  <content>Catalog.Контрагенты</content>
+  <content>Document.ПриемИПередачаВРемонт</content>
+  <content>Role.РазделРаботы</content>
+  <content>Report.Себестоимость</content>
+  <content>Document.АктВыполненныхРабот</content>
+  <parentSubsystem>Subsystem.Услуги</parentSubsystem>
+</mdclass:Subsystem>

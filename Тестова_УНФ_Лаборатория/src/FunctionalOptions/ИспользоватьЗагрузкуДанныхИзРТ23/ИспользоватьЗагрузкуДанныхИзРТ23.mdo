@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a9fec0ad-00ca-43b2-acbf-b3ce65cfea74">
+  <name>ИспользоватьЗагрузкуДанныхИзРТ23</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать загрузку данных из Розницы 2.3</value>
+  </synonym>
+  <location>Constant.ИспользоватьЗагрузкуДанныхИзРТ23</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>DataProcessor.ЗагрузкаДанныхИзРТ23</content>
+</mdclass:FunctionalOption>

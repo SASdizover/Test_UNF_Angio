@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="535fa3a9-38bc-42a3-9786-00c7dfb8fcb3">
+  <name>УказыватьПричинуВозвратов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Указывать причину возвратов</value>
+  </synonym>
+  <location>Constant.УказыватьПричинуВозвратов</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.ПричиныВозврата</content>
+</mdclass:FunctionalOption>

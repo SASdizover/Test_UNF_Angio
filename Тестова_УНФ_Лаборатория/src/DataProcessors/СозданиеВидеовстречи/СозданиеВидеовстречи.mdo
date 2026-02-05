@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="09a3b13c-c57b-4a01-b0b5-25ac8d513329">
+  <producedTypes>
+    <objectType typeId="eedb5359-175d-486b-a47c-6b008dcc6d98" valueTypeId="8198e578-9885-4f0b-89e5-8e431d35810c"/>
+    <managerType typeId="5c226802-302c-4aa4-94b6-c8604742f9d0" valueTypeId="8a9d4550-6704-4a89-8387-35d6b878c61d"/>
+  </producedTypes>
+  <name>СозданиеВидеовстречи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Приглашение в обсуждение/видеозвонок</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.СозданиеВидеовстречи.Form.Форма</defaultForm>
+  <attributes uuid="08c09a03-ab65-412f-a1cc-310e3d794a3f">
+    <name>Ссылка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Событие</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.Событие</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="9aa3b591-1790-4bcc-8862-88f0ac3ea679">
+    <name>Основание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основание</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ОснованиеВидеовстречи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="901d5d07-93f6-4242-880d-5d9d2c5e6d44">
+    <name>Тема</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тема</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="ff9b2032-53d6-420b-ba1d-7ddb4f2156db">
+    <name>Содержание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Содержание</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="74a86ba0-027c-4b1a-86f7-ea37d90b4e9c">
+    <name>ДатаНачала</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата начала</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="0a5f0807-863c-4b9b-83fb-cd8e279bc9ae">
+    <name>ДатаОкончания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата окончания</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="cd0c0694-3931-4ed6-8941-688500b9092d">
+    <name>АдресОбсуждения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Адрес обсуждения</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="64378068-c7c7-4786-b214-f1b1880399e8">
+    <name>ВнешнийАдресОбсуждения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Внешний адрес обсуждения</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="1ee48195-1635-4639-855b-93b721cc60b1">
+    <name>ИдентификаторОбсуждения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор обсуждения</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <forms uuid="bff3c3f1-ccfc-4a61-b780-e33e239c1ae9">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

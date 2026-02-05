@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:StyleItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="20a6d08c-aed5-4a9d-860d-8bc124a46994">
+  <name>НастройкиПубликацииМЛКЦветКнопкиНовостьЗаполнена</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройки публикации МЛКЦвет кнопки новость заполнена</value>
+  </synonym>
+  <value xsi:type="core:ColorValue">
+    <value xsi:type="core:ColorDef">
+      <red>255</red>
+      <green>255</green>
+    </value>
+  </value>
+</mdclass:StyleItem>

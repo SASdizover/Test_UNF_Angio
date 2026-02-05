@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="742da848-06cb-47c3-baec-e9f6be39e79c">
+  <name>Онлайн</name>
+  <synonym>
+    <key>ru</key>
+    <value>Онлайн</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.ПодсистемаОнлайн</picture>
+  </picture>
+  <content>FunctionalOption.ИспользоватьПодсистемуОнлайн</content>
+  <content>Constant.ИспользоватьПодсистемуОнлайн</content>
+  <content>CommonPicture.ПодсистемаОнлайн</content>
+  <subsystems>Аналитика</subsystems>
+  <subsystems>КаналыПродаж</subsystems>
+  <subsystems>Продажи</subsystems>
+  <subsystems>ТоварыИУслуги</subsystems>
+</mdclass:Subsystem>

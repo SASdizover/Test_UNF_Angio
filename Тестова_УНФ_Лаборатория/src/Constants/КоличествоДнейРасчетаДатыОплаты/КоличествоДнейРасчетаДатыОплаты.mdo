@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a0da9c07-7323-43b1-82d4-162335cbdc80">
+  <producedTypes>
+    <managerType typeId="27a082d1-db92-4564-ab14-a7a6f01ae7e4" valueTypeId="f6e5044c-36b6-461a-9733-e4238205e2d9"/>
+    <valueManagerType typeId="ce3a681c-fd35-40aa-93ee-09416876e445" valueTypeId="1c7373bb-1605-4468-ba70-e58e77f94a49"/>
+    <valueKeyType typeId="069267f0-372d-49f4-85f0-287feb6fd58c" valueTypeId="2a8cf540-2d1f-4488-a771-a5e96844c7a8"/>
+  </producedTypes>
+  <name>КоличествоДнейРасчетаДатыОплаты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Количество дней для расчета даты оплаты</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>10</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

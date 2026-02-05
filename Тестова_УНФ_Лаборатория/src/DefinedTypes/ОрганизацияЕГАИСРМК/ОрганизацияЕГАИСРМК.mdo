@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0d74bc97-d673-404a-99a2-276369ff121f">
+  <producedTypes>
+    <containerType typeId="ed4cc70f-5e56-45b6-84f4-687b838d4bd8" valueTypeId="3772eaf8-68be-48ae-9d3b-6bb3244a7389"/>
+  </producedTypes>
+  <name>ОрганизацияЕГАИСРМК</name>
+  <synonym>
+    <key>ru</key>
+    <value>Организация ЕГАИС РМК</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.КлассификаторОрганизацийЕГАИС</types>
+  </type>
+</mdclass:DefinedType>

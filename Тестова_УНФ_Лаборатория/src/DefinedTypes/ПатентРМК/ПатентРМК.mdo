@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="684713c4-99d6-479e-8ff7-384211824886">
+  <producedTypes>
+    <containerType typeId="b1d9b89e-1c40-4d80-8eae-8d7377e0b0e9" valueTypeId="0f9add7d-c1b5-47b2-96cd-0bb7099e9c68"/>
+  </producedTypes>
+  <name>ПатентРМК</name>
+  <synonym>
+    <key>ru</key>
+    <value>Патент РМК</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.Патенты</types>
+  </type>
+</mdclass:DefinedType>

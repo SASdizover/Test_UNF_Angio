@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="61279468-9719-45c8-b2dd-6e7e6bc71c8f">
+  <producedTypes>
+    <managerType typeId="c6cf0aeb-e745-4544-bc2d-23cd20dbdf09" valueTypeId="942d3fc9-ee13-4838-bedd-92edae5e5dc2"/>
+    <valueManagerType typeId="1597f58b-80b1-412c-8c03-a38f36a7133f" valueTypeId="f9a5f4d9-90d8-4579-a88d-85de3d3f2cc7"/>
+    <valueKeyType typeId="c1910569-71f3-49f9-b46b-1593af9830d4" valueTypeId="0251ffb6-13d9-4980-946c-e92c8a349f2c"/>
+  </producedTypes>
+  <name>ИспользоватьЗагрузкуДанныхИзБП3</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать загрузку данных из БП 3.0</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

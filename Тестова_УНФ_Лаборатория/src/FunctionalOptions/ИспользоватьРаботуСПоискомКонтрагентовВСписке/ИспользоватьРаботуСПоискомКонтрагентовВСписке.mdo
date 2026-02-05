@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4d08d221-2c38-4759-afb2-4e797ff94291">
+  <name>ИспользоватьРаботуСПоискомКонтрагентовВСписке</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать работу с поиском контрагентов в списке</value>
+  </synonym>
+  <location>Constant.ИспользоватьРаботуСПоискомКонтрагентовВСписке</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

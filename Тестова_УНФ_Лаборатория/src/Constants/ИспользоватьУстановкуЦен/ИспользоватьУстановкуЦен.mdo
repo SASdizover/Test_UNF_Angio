@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b522822e-8cff-498b-b1e1-000d04232897">
+  <producedTypes>
+    <managerType typeId="3fc46a68-926b-4d0e-b6df-ebd04eccffff" valueTypeId="f319b480-3351-4598-a6bf-540603b5887d"/>
+    <valueManagerType typeId="d0fc441b-4369-4ea1-ae95-24e2ca4e77dc" valueTypeId="d7105023-a1cc-4d53-9bdc-9a88b9e78a51"/>
+    <valueKeyType typeId="5f8f812c-a591-4529-a7b5-b2012d875181" valueTypeId="9245dc7f-a06e-4e6c-9aae-aaedc3a0fcf3"/>
+  </producedTypes>
+  <name>ИспользоватьУстановкуЦен</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать установку цен</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

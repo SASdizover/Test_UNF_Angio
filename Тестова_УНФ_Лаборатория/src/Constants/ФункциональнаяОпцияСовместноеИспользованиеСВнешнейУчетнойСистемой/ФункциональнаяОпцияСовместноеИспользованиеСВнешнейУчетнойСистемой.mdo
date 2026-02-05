@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a96df4c2-a88f-4455-8f2c-ba46302328d0">
+  <producedTypes>
+    <managerType typeId="dc431d1b-da6a-4528-925b-57731d6b576b" valueTypeId="1480d97d-bb47-4360-8679-7006859592a5"/>
+    <valueManagerType typeId="c7b20dc4-7c87-4e6f-8247-bbc14cc20b5e" valueTypeId="3c3476de-0a28-4210-8da7-d0efe1af2189"/>
+    <valueKeyType typeId="7a3b956f-a45e-41b4-9214-bfa1dec9eb8a" valueTypeId="5b64c30a-e7b2-4c87-af1f-67ba5d177033"/>
+  </producedTypes>
+  <name>ФункциональнаяОпцияСовместноеИспользованиеСВнешнейУчетнойСистемой</name>
+  <synonym>
+    <key>ru</key>
+    <value>Совместное использование с внешней учетной системой</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

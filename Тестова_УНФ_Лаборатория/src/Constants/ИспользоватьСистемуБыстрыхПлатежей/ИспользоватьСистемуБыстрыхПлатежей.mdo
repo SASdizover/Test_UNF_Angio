@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="119fbe2d-18a3-4abf-ab68-5d08d7f6d4b5">
+  <producedTypes>
+    <managerType typeId="35c0e343-871f-4e7d-9f69-23ec82033502" valueTypeId="c1067b0f-6178-4434-9443-6cada851f712"/>
+    <valueManagerType typeId="e93bbaa7-3bd9-404e-80d6-8b242a403cc3" valueTypeId="af1118e7-42b2-4bbd-bdb1-45bf2e1c8ff5"/>
+    <valueKeyType typeId="8b524323-a46d-49e4-8da7-9d384f20e101" valueTypeId="b1075231-51b1-4e56-a42f-fdbb5f83655b"/>
+  </producedTypes>
+  <name>ИспользоватьСистемуБыстрыхПлатежей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать систему быстрых платежей</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

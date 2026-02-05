@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e6bb6cb3-8eaf-4f5c-af61-1251be91b52c">
+  <name>МессенджерыWhatsAppКлиент</name>
+  <synonym>
+    <key>ru</key>
+    <value>Мессенджеры whats app клиент</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

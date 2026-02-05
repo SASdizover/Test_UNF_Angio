@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b00cf635-4d91-4248-8246-22524a96344e">
+  <name>ИспользоватьПростуюКоманднуюПанельВЗаказеПокупателя</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать простую командную панель в заказе покупателя</value>
+  </synonym>
+  <location>Constant.ИспользоватьПростуюКоманднуюПанельВЗаказеПокупателя</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

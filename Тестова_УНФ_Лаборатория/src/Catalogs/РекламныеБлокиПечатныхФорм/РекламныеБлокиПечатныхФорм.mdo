@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a7a8b78e-bb69-4429-af93-f3a9d5dd3cbc">
+  <producedTypes>
+    <objectType typeId="64b14aa5-a7ae-4f73-b76f-a557e09225df" valueTypeId="8675ab2f-9661-44c2-b6fd-e3175d8b5a15"/>
+    <refType typeId="0616a9c4-139c-4aa8-bca6-3469adeef420" valueTypeId="16b9ece0-1fc4-42be-a467-6e49006a3836"/>
+    <selectionType typeId="0fe1c1cd-12ae-4d53-941b-822a9945b0e9" valueTypeId="32a5b13e-d47d-481d-b33c-cbcc434993cb"/>
+    <listType typeId="52171a61-602b-4089-94ff-d1fe47682d33" valueTypeId="787e0051-fa1b-4579-a946-de0d2f9d6bf9"/>
+    <managerType typeId="cfb42ca3-0638-4d99-99eb-d0a76907ed5d" valueTypeId="a4b824c8-5e02-4ac5-9c38-cbb5edb9855e"/>
+  </producedTypes>
+  <name>РекламныеБлокиПечатныхФорм</name>
+  <synonym>
+    <key>ru</key>
+    <value>Рекламные блоки печатных форм</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.РекламныеБлокиПечатныхФорм.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.РекламныеБлокиПечатныхФорм.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>PredefinedDataName</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Predefined</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>IsFolder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Owner</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Parent</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Description</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Code</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.РекламныеБлокиПечатныхФорм.Form.ФормаЭлемента</defaultObjectForm>
+  <attributes uuid="e5b8ed0f-047c-4667-8151-2ef3322b16fb">
+    <name>ВыводитьРекламуВШапке</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выводить рекламу в шапке</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="9f6ec433-0b5e-423c-8d18-d59745ac5ce8">
+    <name>ВыводитьРекламуВПодвале</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выводить рекламу в подвале</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="5da45854-1489-423b-9e8c-0f2fc477bec8">
+    <producedTypes>
+      <objectType typeId="8de47d39-abdd-43b3-9f43-458d0debb3f2" valueTypeId="2421611c-ec31-40a5-b752-3b70de41897b"/>
+      <rowType typeId="68a76e5a-9b5a-4046-8150-ae8e6de3a749" valueTypeId="160aeb7e-b696-41bf-a13d-d280469ecc88"/>
+    </producedTypes>
+    <name>РекламныеБлокиШапка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Рекламные блоки шапка</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="99970d0d-438b-4e01-a58d-d582096fe8fa">
+      <name>ПрисоединенныйФайл</name>
+      <synonym>
+        <key>ru</key>
+        <value>Присоединенный файл</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.РекламныеБлокиПечатныхФормПрисоединенныеФайлы</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="72297ea4-0f34-45c8-8205-41935cee71e2">
+    <producedTypes>
+      <objectType typeId="44424638-d2d6-479d-82d8-62ee418e711f" valueTypeId="17771fa8-f864-450f-afc9-ffb7792ce666"/>
+      <rowType typeId="0a4dc7ed-064f-4728-be2c-c5d173f930b5" valueTypeId="e9fccc32-fb2c-48fc-9aec-f0e2574ab099"/>
+    </producedTypes>
+    <name>РекламныеБлокиПодвал</name>
+    <synonym>
+      <key>ru</key>
+      <value>Рекламные блоки подвал</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="20236b86-62a2-4f2b-a32a-3e01b13caaf0">
+      <name>ПрисоединенныйФайл</name>
+      <synonym>
+        <key>ru</key>
+        <value>Присоединенный файл</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.РекламныеБлокиПечатныхФормПрисоединенныеФайлы</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <forms uuid="54290687-10c1-4f17-baf6-2db2da4e40fd">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

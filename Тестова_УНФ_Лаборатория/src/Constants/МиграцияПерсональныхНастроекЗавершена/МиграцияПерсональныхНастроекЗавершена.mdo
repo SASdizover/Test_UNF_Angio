@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c5bc6b3c-a444-4fa1-9c9f-7b10139138ac">
+  <producedTypes>
+    <managerType typeId="ba43f0fd-c468-4a61-9833-703c19c5af3a" valueTypeId="606ae9c2-a9b2-41c7-b778-1e9cd7472103"/>
+    <valueManagerType typeId="f57bf1b4-d21e-463b-a13b-0ed446a89cba" valueTypeId="51e3a597-0ea9-4e94-802a-24ff328f29a5"/>
+    <valueKeyType typeId="094207c1-e7cb-4026-83c5-be54a6676bd2" valueTypeId="9e9e7ffb-4397-43bb-85f6-380adfd375b0"/>
+  </producedTypes>
+  <name>МиграцияПерсональныхНастроекЗавершена</name>
+  <synonym>
+    <key>ru</key>
+    <value>Миграция персональных настроек завершена</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

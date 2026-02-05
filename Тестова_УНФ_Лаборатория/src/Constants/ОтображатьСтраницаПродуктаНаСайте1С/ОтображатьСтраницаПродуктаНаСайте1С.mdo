@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4b2d4501-148c-4e48-bb6a-d62177947f78">
+  <producedTypes>
+    <managerType typeId="6e6bca9a-4212-42ce-9326-12ea461aad2a" valueTypeId="c44135e2-a101-4be8-86d0-4e7b6240d769"/>
+    <valueManagerType typeId="b579b412-7707-4c69-a101-62fc961106d5" valueTypeId="b6364ed7-f243-4bdc-b64e-57f467cbc972"/>
+    <valueKeyType typeId="01e86912-5cb4-4f8d-976e-1269dc86b3e2" valueTypeId="61e10443-d3f8-483a-8af9-8ff8ad36990c"/>
+  </producedTypes>
+  <name>ОтображатьСтраницаПродуктаНаСайте1С</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать страница продукта на сайте1 С</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

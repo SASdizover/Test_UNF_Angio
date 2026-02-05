@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2c0bda82-2ff3-470a-a3f6-40f19fa23130">
+  <name>ИспользоватьСегментыКонтрагентов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать сегменты контрагентов</value>
+  </synonym>
+  <location>Constant.ИспользоватьСегментыКонтрагентов</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.СегментыКонтрагентов</content>
+</mdclass:FunctionalOption>

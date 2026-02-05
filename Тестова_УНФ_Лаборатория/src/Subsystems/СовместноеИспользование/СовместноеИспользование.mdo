@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="958fb9a1-945b-499e-b19d-406775daef1f">
+  <name>СовместноеИспользование</name>
+  <synonym>
+    <key>ru</key>
+    <value>Совместное использование</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>FunctionalOption.ИспользоватьПодсистемуБухгалтерия</content>
+  <content>CommonPicture.ПростойИнтерфейсБухгалтерия</content>
+  <content>Catalog.НастройкиОтраженияДокументовВБухгалтерии</content>
+  <content>DataProcessor.ОтражениеДокументовВБухгалтерии</content>
+  <content>InformationRegister.НастройкиИнтеграцииСБухгалтерией</content>
+  <content>CommonModule.СовместноеИспользованиеКлиент</content>
+  <content>Role.ПодсистемаБухгалтерия</content>
+  <content>StyleItem.ЦветФонаРазделаУчетаСПредупреждениями</content>
+  <content>StyleItem.ЦветФонаРазделаУчетаБезПредупреждений</content>
+  <content>CommonPicture.РазделУчетаБезПредупреждений</content>
+  <content>CommonPicture.РазделУчетаСПредупреждениями</content>
+  <content>InformationRegister.ПубличныеИдентификаторыБухгалтерии</content>
+  <content>CommonModule.СовместноеИспользование</content>
+  <content>CommonModule.СовместноеИспользованиеПереопределяемый</content>
+  <content>CommonModule.СовместноеИспользованиеИнтеграция</content>
+  <content>CommonModule.СовместноеИспользованиеВызовСервера</content>
+  <content>CommonModule.СовместноеИспользованиеКлиентПереопределяемый</content>
+  <content>Role.ИспользованиеОбработкиОтражениеДокументовВБухгалтерии</content>
+  <content>CommonModule.СовместноеИспользованиеКлиентСерверПереопределяемый</content>
+  <content>CommonModule.СовместноеИспользованиеКлиентСервер</content>
+  <content>InformationRegister.СвязанныеИдентификаторыСинхронизируемыхОбъектов</content>
+  <content>CommonCommand.НастроитьСовместноеИспользованиеСВнешнейУчетнойСистемой</content>
+  <content>Constant.ФункциональнаяОпцияСовместноеИспользованиеСВнешнейУчетнойСистемой</content>
+  <content>FunctionalOption.СовместноеИспользованиеСВнешнейУчетнойСистемой</content>
+</mdclass:Subsystem>

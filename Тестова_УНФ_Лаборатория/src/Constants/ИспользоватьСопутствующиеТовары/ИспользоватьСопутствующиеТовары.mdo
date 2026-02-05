@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8c700952-db9c-405c-9e0a-ec570fcd127c">
+  <producedTypes>
+    <managerType typeId="17cb7bce-51a1-458d-9421-c03fb6ade1f4" valueTypeId="92dc8e46-56b3-4157-87c0-9d4245e5700b"/>
+    <valueManagerType typeId="796414d1-a8e8-4b9c-8a65-7e8c7c74f78a" valueTypeId="428092db-4d17-486f-bfbf-fa58ce633f57"/>
+    <valueKeyType typeId="dc206d03-a946-4ab2-ab43-73904ae69785" valueTypeId="11412a1e-4dcc-4aa3-875d-667237c62cf2"/>
+  </producedTypes>
+  <name>ИспользоватьСопутствующиеТовары</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать сопутствующие товары</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

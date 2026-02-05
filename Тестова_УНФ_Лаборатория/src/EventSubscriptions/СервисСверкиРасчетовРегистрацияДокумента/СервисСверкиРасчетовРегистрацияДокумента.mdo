@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bda62945-f990-4803-bb4a-bd4a3ffe8827">
+  <name>СервисСверкиРасчетовРегистрацияДокумента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сервис сверки расчетов регистрация документа</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.ПередачаТоваровМеждуОрганизациями</types>
+    <types>DocumentObject.ОтчетПереработчика</types>
+    <types>DocumentObject.РасходСоСчета</types>
+    <types>DocumentObject.ОтчетОПереработке</types>
+    <types>DocumentObject.ДополнительныеРасходы</types>
+    <types>DocumentObject.РасходИзКассы</types>
+    <types>DocumentObject.ЗаказПокупателя</types>
+    <types>DocumentObject.ПрочиеРасходы</types>
+    <types>DocumentObject.ОтчетКомиссионера</types>
+    <types>DocumentObject.Взаимозачет</types>
+    <types>DocumentObject.ПередачаВА</types>
+    <types>DocumentObject.СчетФактура</types>
+    <types>DocumentObject.КорректировкаПоступления</types>
+    <types>DocumentObject.ОперацияПоПлатежнымКартам</types>
+    <types>DocumentObject.ОтчетКомитенту</types>
+    <types>DocumentObject.КорректировкаРеализации</types>
+    <types>DocumentObject.ПриходнаяНакладная</types>
+    <types>DocumentObject.РасходнаяНакладная</types>
+    <types>DocumentObject.АктВыполненныхРабот</types>
+    <types>DocumentObject.ПоступлениеНаСчет</types>
+    <types>DocumentObject.СчетФактураПолученный</types>
+    <types>DocumentObject.ПоступлениеВКассу</types>
+  </source>
+  <event>OnWrite</event>
+  <handler>CommonModule.СервисСверкиРасчетов.ОбменССервисомСверкиРасчетовРегистрацияДокументаПередЗаписью</handler>
+</mdclass:EventSubscription>

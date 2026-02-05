@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e42711f0-dd6a-45f3-a111-8eb5087622df">
+  <name>ИспользоватьУпрощеннуюФормуНоменклатуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать упрощенную форму номенклатуры</value>
+  </synonym>
+  <location>Constant.ИспользоватьУпрощеннуюФормуНоменклатуры</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b8ee5c19-8ab1-4f6c-bc19-bcf9752bcda4">
+  <name>ИспользоватьУпрощеннуюФормуКонтрагентов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать упрощенную форму контрагентов</value>
+  </synonym>
+  <location>Constant.ИспользоватьУпрощеннуюФормуКонтрагентов</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

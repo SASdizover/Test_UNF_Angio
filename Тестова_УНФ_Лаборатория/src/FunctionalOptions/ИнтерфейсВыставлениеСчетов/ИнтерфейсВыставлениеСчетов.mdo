@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b6168f2d-7a16-4263-8444-48c3126f9b8d">
+  <name>ИнтерфейсВыставлениеСчетов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Интерфейс выставление счетов</value>
+  </synonym>
+  <location>Constant.ИнтерфейсВыставлениеСчетов</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Subsystem.ВыставлениеСчетовСчета</content>
+  <content>Subsystem.ВыставлениеСчетовТовары</content>
+  <content>Subsystem.ВыставлениеСчетовПокупатели</content>
+  <content>CommonCommand.НастройкаПочтыВыставлениеСчетов</content>
+  <content>CommonCommand.СчетаВыставлениеСчетов</content>
+  <content>CommonCommand.УдалениеПомеченныхОбъектовВыставлениеСчетов</content>
+  <content>CommonCommand.ПодключитьСБПВыставлениеСчетов</content>
+  <content>Document.ЗаказПокупателя.Attribute.Организация</content>
+  <content>CommonCommand.ПодключитьОнлайнЗаказыВыставлениеСчетов</content>
+</mdclass:FunctionalOption>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="88506a97-2b6f-4195-aa27-05cf39946e8c">
+  <producedTypes>
+    <managerType typeId="491809cd-f204-491c-b754-41ecb0bee494" valueTypeId="db3e1843-88a6-46bc-aa09-a1262be40bab"/>
+    <valueManagerType typeId="1b6a412d-e206-456c-9c77-67ac8c0f9898" valueTypeId="8840f6f9-16b0-4956-bf57-ed226167e3af"/>
+    <valueKeyType typeId="33fd8ea3-2ae5-45a7-a14b-192362311189" valueTypeId="e1bdfb5c-222e-4bf7-b805-79a78bc5d322"/>
+  </producedTypes>
+  <name>КонтролироватьОстаткиДенегВКассах</name>
+  <synonym>
+    <key>ru</key>
+    <value>Контролировать остатки денег в кассах</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

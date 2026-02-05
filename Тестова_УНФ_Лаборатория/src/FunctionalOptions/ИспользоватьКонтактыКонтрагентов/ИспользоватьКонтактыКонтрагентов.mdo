@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="be07e9a5-1d02-45b0-b2e5-ffda0e327e84">
+  <name>ИспользоватьКонтактыКонтрагентов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать контакты контрагентов</value>
+  </synonym>
+  <location>Constant.ИспользоватьКонтактыКонтрагентов</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.КонтактныеЛица</content>
+  <content>Catalog.Контрагенты.Command.УправлениеСвязямиСКонтактами</content>
+  <content>Catalog.Контрагенты.Command.КонтрагентыКонтакта</content>
+  <content>Catalog.Контрагенты.Command.ОткрытьФормуКонтактнойИнформации</content>
+</mdclass:FunctionalOption>

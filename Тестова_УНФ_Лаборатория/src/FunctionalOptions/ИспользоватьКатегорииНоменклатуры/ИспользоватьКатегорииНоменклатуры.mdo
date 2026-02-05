@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fbcbdb85-9fab-4808-8993-1d7ecd3a82a4">
+  <name>ИспользоватьКатегорииНоменклатуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать категории номенклатуры</value>
+  </synonym>
+  <location>Constant.ИспользоватьКатегорииНоменклатуры</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.КатегорииНоменклатуры</content>
+</mdclass:FunctionalOption>

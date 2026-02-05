@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="04f4c7de-53b0-408f-b85f-5dd8f3e0906b">
+  <name>ЗакрытьКассовуюСмену</name>
+  <synonym>
+    <key>ru</key>
+    <value>Закрыть кассовую смену</value>
+  </synonym>
+  <availabilityForChoice>true</availabilityForChoice>
+</mdclass:CommonPicture>

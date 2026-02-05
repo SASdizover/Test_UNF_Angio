@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9e893ca2-f224-4ef8-ae47-92f191fc4386">
+  <name>ЧтениеРасходыПредпринимателя</name>
+  <synonym>
+    <key>ru</key>
+    <value>Чтение расходов предпринимателя</value>
+  </synonym>
+</mdclass:Role>

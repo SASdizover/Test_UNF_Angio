@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8b968409-0b35-4b7c-8173-e821a0134dfc">
+  <name>УправлениеДоступомУНФКлиент</name>
+  <synonym>
+    <key>ru</key>
+    <value>Управление доступом УНФ клиент</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

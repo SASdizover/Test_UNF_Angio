@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="62cca8eb-eb63-4fc8-9788-30dd058a78ba">
+  <name>БазовыеПраваСерверЛояльности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Базовые права сервер лояльности</value>
+  </synonym>
+</mdclass:Role>

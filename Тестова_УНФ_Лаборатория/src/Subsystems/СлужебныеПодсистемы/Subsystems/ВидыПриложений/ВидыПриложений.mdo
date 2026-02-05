@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="34fcda55-c911-4748-9be2-9c1d59eb599a">
+  <name>ВидыПриложений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды приложений</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>CommonModule.БизнесПриложениеCRM</content>
+  <content>CommonModule.БизнесПриложениеБухгалтерия</content>
+  <content>CommonModule.БизнесПриложениеВыставлениеСчетов</content>
+  <content>CommonModule.БизнесПриложениеОнлайнПродажи</content>
+  <content>CommonModule.БизнесПриложениеОптовыеПродажи</content>
+  <content>CommonModule.БизнесПриложениеПоискИПроверкаКонтрагентов</content>
+  <content>CommonModule.БизнесПриложениеПроизводство</content>
+  <content>CommonModule.БизнесПриложениеРозничныеПродажи</content>
+  <content>CommonModule.БизнесПриложениеУслуги</content>
+  <content>InformationRegister.ПодключениеКомбинированныхПриложений</content>
+  <content>CommonModule.ТарификацияБизнес</content>
+  <content>Enum.СтатусКомбинированногоПриложения</content>
+  <content>CommonModule.ТарификацияБизнесКлиент</content>
+  <content>CommonModule.ТарификацияБизнесКлиентСервер</content>
+  <content>CommonPicture.БизнесПриложениеБухгалтерия</content>
+  <content>DataProcessor.БизнесПриложения</content>
+  <content>CommonPicture.БизнесПриложениеCRM</content>
+  <content>CommonPicture.БизнесПриложениеВыставлениеСчетов</content>
+  <content>CommonPicture.БизнесПриложениеОнлайнПродажи</content>
+  <content>CommonPicture.БизнесПриложениеОптовыеПродажи</content>
+  <content>CommonPicture.БизнесПриложениеПоискИПроверкаКонтрагентов</content>
+  <content>CommonPicture.БизнесПриложениеПроизводство</content>
+  <content>CommonPicture.БизнесПриложениеРозничныеПродажи</content>
+  <content>CommonPicture.БизнесПриложениеУслуги</content>
+  <content>ScheduledJob.АктуализацияСостоянийПодключенныхПодписок</content>
+  <content>CommonModule.ВозможностиПриложения</content>
+  <content>CommonModule.ВозможностиПриложенияВызовСервера</content>
+  <content>CommonModule.ВозможностиПриложенияКлиент</content>
+  <content>CommonModule.ВозможностиПриложенияКлиентСервер</content>
+  <content>CommonModule.ВозможностиПриложенияПереопределяемый</content>
+  <parentSubsystem>Subsystem.СлужебныеПодсистемы</parentSubsystem>
+</mdclass:Subsystem>

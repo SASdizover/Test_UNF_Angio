@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c9a61c0e-8a1d-4516-853b-34c4597eaa93">
+  <producedTypes>
+    <managerType typeId="cf847262-f3e5-4971-9f55-01bac57a3615" valueTypeId="15e56260-061b-4290-843e-feba46216206"/>
+    <valueManagerType typeId="25409cef-4cf5-4ec6-b254-95ff2232d995" valueTypeId="071b7679-88a5-422c-8a9d-1151ca68797a"/>
+    <valueKeyType typeId="2a169f08-27d1-478b-8bce-66e6f0593f63" valueTypeId="927e6fde-f29c-4d57-a8f8-65835aae89a4"/>
+  </producedTypes>
+  <name>ИспользоватьУпрощеннуюРаботуСПодписями</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать упрощенную работу с подписями</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8bd2b407-d3d9-4dc3-94f5-8a5a39d9e3b8">
+  <producedTypes>
+    <managerType typeId="cdad2371-4be1-419e-ae07-5667338db85f" valueTypeId="d4a683b2-5ebc-42d6-850b-5f6ca474fc03"/>
+    <valueManagerType typeId="a50024e2-f240-432b-9db5-b289743961d0" valueTypeId="3710ad6f-a71b-4b62-a8f4-9e788668dde9"/>
+    <valueKeyType typeId="87ee2e2e-d19a-4fa9-b2bf-745db1745eeb" valueTypeId="423c409c-1516-481c-853c-a27e6ed9e10c"/>
+  </producedTypes>
+  <name>НеДобавлятьИдентификаторВСтатистику</name>
+  <synonym>
+    <key>ru</key>
+    <value>Не добавлять идентификатор в статистику</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="719c4c3f-9b4c-4c7b-a07d-6b9fc3bf556d">
+  <name>БыстрыеФормыУНФКлиент</name>
+  <synonym>
+    <key>ru</key>
+    <value>Бустрые формы УНФ клиент</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

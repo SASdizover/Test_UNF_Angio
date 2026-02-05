@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c06cc0f2-e9a8-44d9-bb43-382eeea8d426">
+  <name>ИспользоватьПодсистемуОнлайн</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать подсистему онлайн</value>
+  </synonym>
+  <location>Constant.ИспользоватьПодсистемуОнлайн</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Subsystem.Онлайн</content>
+</mdclass:FunctionalOption>

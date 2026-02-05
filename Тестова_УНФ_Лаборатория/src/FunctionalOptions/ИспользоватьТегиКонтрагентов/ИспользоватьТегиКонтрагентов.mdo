@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b8fb4808-9eb2-4a86-a4a6-117abb6a5989">
+  <name>ИспользоватьТегиКонтрагентов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать теги контрагентов</value>
+  </synonym>
+  <location>Constant.ИспользоватьТегиКонтрагентов</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.Теги.Command.РедактироватьТеги</content>
+</mdclass:FunctionalOption>

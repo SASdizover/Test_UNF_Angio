@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:StyleItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="66d351f1-97da-42ab-bbb1-81939e30ea47">
+  <name>ЦветФонаЗаголовкаТабДокУЦ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Цвет фона заголовка табличного документа (установка цен)</value>
+  </synonym>
+  <value xsi:type="core:ColorValue">
+    <value xsi:type="core:ColorDef">
+      <red>236</red>
+      <green>236</green>
+      <blue>236</blue>
+    </value>
+  </value>
+</mdclass:StyleItem>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6080567b-2c06-49a5-82c2-88190b992f5a">
+  <name>ОтображатьКомандуОплатаСервиса</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать команду оплата сервиса</value>
+  </synonym>
+  <location>Constant.ОтображатьКомандуОплатаСервиса</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>CommonCommand.ОплатаСервиса</content>
+</mdclass:FunctionalOption>

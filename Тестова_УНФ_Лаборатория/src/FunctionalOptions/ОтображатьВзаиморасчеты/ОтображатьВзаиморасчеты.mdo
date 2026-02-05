@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3f6e04f1-9623-44e3-bd58-fcc1ece955b4">
+  <name>ОтображатьВзаиморасчеты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать взаиморасчеты</value>
+  </synonym>
+  <location>Constant.ОтображатьВзаиморасчеты</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.Контрагенты.Attribute.ВестиРасчетыПоДоговорам</content>
+  <content>Catalog.Контрагенты.Attribute.ВестиРасчетыПоДокументам</content>
+  <content>Catalog.Контрагенты.Attribute.ВестиРасчетыПоЗаказам</content>
+  <content>Catalog.Контрагенты.Attribute.ВестиУчетОплатыПоСчетам</content>
+  <content>Catalog.Контрагенты.Attribute.ВалютаРасчетовПоУмолчанию</content>
+  <content>Catalog.Контрагенты.Attribute.СпособЗачетаПредоплатыПоУмолчанию</content>
+  <content>Catalog.Контрагенты.Attribute.СпособРазнесенияОплатыПоУмолчанию</content>
+</mdclass:FunctionalOption>

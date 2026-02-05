@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7cad398c-aaef-4fea-b358-4dd25d3adc6a">
+  <name>УведомлениеОбИзмененииОбъектов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Уведомление об изменении объектов</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>CommonModule.УведомлениеОбИзмененииОбъектов</content>
+  <content>CommonModule.УведомлениеОбИзмененииОбъектовПереопределяемый</content>
+  <content>EventSubscription.ОтправитьУведомлениеОбИзмененииОбъектаПередЗаписью</content>
+  <content>EventSubscription.ОтправитьУведомлениеОбИзмененииОбъектаПриЗаписи</content>
+  <parentSubsystem>Subsystem.СлужебныеПодсистемы</parentSubsystem>
+</mdclass:Subsystem>

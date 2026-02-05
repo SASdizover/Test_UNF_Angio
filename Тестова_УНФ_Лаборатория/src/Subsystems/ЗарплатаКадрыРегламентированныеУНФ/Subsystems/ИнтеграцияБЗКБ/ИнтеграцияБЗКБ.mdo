@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="95445700-be56-4f81-afb3-e50e14e0ba2f">
+  <name>ИнтеграцияБЗКБ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Интеграция БЗКБ</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>CommonModule.КонтрольВеденияУчета</content>
+  <content>CommonModule.КонтрольВеденияУчетаВызовСервера</content>
+  <content>CommonModule.КонтрольВеденияУчетаГлобальный</content>
+  <content>CommonModule.КонтрольВеденияУчетаКлиент</content>
+  <content>CommonModule.КонтрольВеденияУчетаПереопределяемый</content>
+  <content>CommonModule.КонтрольВеденияУчетаСлужебный</content>
+  <content>CommonModule.КонтрольВеденияУчетаСлужебныйКлиент</content>
+  <content>CommonModule.КонтрольВеденияУчетаСлужебныйПовтИсп</content>
+  <content>SessionParameter.СчетчикПроблемВеденияУчета</content>
+  <content>Role.ЧтениеРезультатовПроверкиУчета</content>
+  <content>ScheduledJob.ПроверкаВеденияУчета</content>
+  <content>DefinedType.КонтекстПроверокВеденияУчета</content>
+  <content>DefinedType.УточнениеКонтекстаПроверокВеденияУчета</content>
+  <content>CommonPicture.КоллекцияВажностьПроблемВеденияУчета</content>
+  <content>CommonPicture.ПолезныйСоветКонтрольВеденияУчета</content>
+  <content>Catalog.ВидыПроверок</content>
+  <content>Catalog.ПравилаПроверкиУчета</content>
+  <content>Enum.ВажностьПроблемыУчета</content>
+  <content>Enum.СпособыВыполненияПроверки</content>
+  <content>Report.РезультатыПроверкиУчета</content>
+  <content>InformationRegister.КлючиДоступаКРегиструРезультатыПроверкиУчета</content>
+  <content>InformationRegister.РезультатыПроверкиУчета</content>
+  <content>InformationRegister.СостоянияПроверокВеденияУчета</content>
+  <parentSubsystem>Subsystem.ЗарплатаКадрыРегламентированныеУНФ</parentSubsystem>
+</mdclass:Subsystem>

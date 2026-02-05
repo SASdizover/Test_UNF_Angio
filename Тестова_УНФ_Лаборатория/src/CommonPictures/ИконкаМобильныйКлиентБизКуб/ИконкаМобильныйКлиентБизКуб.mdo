@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="51fd4e2c-604c-4124-9aa7-73dbaf2b05b3">
+  <name>ИконкаМобильныйКлиентБизКуб</name>
+  <synonym>
+    <key>ru</key>
+    <value>Иконка мобильный клиент биз куб</value>
+  </synonym>
+</mdclass:CommonPicture>

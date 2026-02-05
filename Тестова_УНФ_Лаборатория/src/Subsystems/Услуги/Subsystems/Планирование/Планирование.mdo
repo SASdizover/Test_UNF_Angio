@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="233c7d8a-6d0a-432b-9e63-52d97d296e55">
+  <name>Планирование</name>
+  <synonym>
+    <key>ru</key>
+    <value>Планирование</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Document.ПланПродаж</content>
+  <content>DataProcessor.ПланировщикРесурсов</content>
+  <content>Catalog.КлючевыеРесурсы</content>
+  <content>Role.РазделCRMПланирование</content>
+  <content>Report.ПланФактныйАнализПродаж</content>
+  <content>Report.ПланыПродаж</content>
+  <parentSubsystem>Subsystem.Услуги</parentSubsystem>
+</mdclass:Subsystem>

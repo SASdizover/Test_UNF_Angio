@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e4d49dde-5b6b-46ff-a391-3ebfcd87f38c">
+  <name>ОтображатьВсеСправочникиОсновнойРаздел</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать все справочники основной раздел</value>
+  </synonym>
+  <location>Constant.ОтображатьВсеСправочникиОсновнойРаздел</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>CommonCommand.ВсеСправочники</content>
+</mdclass:FunctionalOption>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1c03fab8-f8ca-4f9a-8c41-e998e963e3e0">
+  <name>ИспользоватьГоловнуюОрганизацию</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать головную организацию</value>
+  </synonym>
+  <location>Constant.ИспользоватьГоловнуюОрганизацию</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.Организации.Attribute.ГоловнаяОрганизация</content>
+</mdclass:FunctionalOption>

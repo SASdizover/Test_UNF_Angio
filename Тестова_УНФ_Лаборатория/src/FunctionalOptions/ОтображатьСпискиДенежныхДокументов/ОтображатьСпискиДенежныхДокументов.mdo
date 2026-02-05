@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e8240392-4a68-4a60-a5b6-07803ee974cd">
+  <name>ОтображатьСпискиДенежныхДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать списки денежных документов</value>
+  </synonym>
+  <location>Constant.ОтображатьСпискиДенежныхДокументов</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Document.ПоступлениеВКассу.Command.ПоступленияВКассу</content>
+  <content>Document.ПоступлениеНаСчет.Command.ПоступленияНаСчет</content>
+  <content>Document.ПеремещениеДС.Command.ПеремещенияДС</content>
+  <content>Document.РасходСоСчета.Command.РасходыСоСчета</content>
+  <content>Document.РасходИзКассы.Command.РасходыИзКассы</content>
+  <content>Subsystem.НормативноСправочнаяИнформация</content>
+</mdclass:FunctionalOption>

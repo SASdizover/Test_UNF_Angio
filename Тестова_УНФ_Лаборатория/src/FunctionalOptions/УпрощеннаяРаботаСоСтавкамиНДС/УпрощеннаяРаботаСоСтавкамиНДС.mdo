@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="89f55065-d32d-466d-8afe-b0eb000682dc">
+  <name>УпрощеннаяРаботаСоСтавкамиНДС</name>
+  <synonym>
+    <key>ru</key>
+    <value>Упрощенная работа со ставками НДС</value>
+  </synonym>
+  <location>Constant.УпрощеннаяРаботаСоСтавкамиНДС</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fc7f9696-6d31-4756-9a0d-966aea6fb0d1">
+  <name>ОбновитьИспользованиеСистемыБыстрыхПлатежей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обновить использование системы быстрых платежей</value>
+  </synonym>
+  <source>
+    <types>InformationRegisterRecordSet.СоответствиеНастроекИнтеграцииУНФ</types>
+    <types>InformationRegisterRecordSet.СоответствиеНастроекИнтеграцииРМК</types>
+  </source>
+  <event>OnWrite</event>
+  <handler>CommonModule.ИнтеграцияСПлатежнымиСистемамиУНФ.ОбновитьИспользованиеСистемыБыстрыхПлатежейПриЗаписи</handler>
+</mdclass:EventSubscription>

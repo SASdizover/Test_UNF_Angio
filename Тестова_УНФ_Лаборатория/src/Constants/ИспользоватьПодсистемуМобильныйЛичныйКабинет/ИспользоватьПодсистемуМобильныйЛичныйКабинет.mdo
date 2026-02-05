@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fed89d8b-e8a4-44f8-9e07-c09cdeafdee5">
+  <producedTypes>
+    <managerType typeId="2c6193c6-a760-4a3a-9207-c0e04dd40697" valueTypeId="02f6552a-d03c-4176-ab21-9adcd2a693d8"/>
+    <valueManagerType typeId="d10fcbe4-cab4-4a08-adf4-82ace6726b5d" valueTypeId="91cfff35-55a7-492f-bcd2-1ba818f001e8"/>
+    <valueKeyType typeId="edf9663f-1d46-46e2-b97b-904564ac173d" valueTypeId="ae2812d2-10ed-47dc-b933-e0b12923f9f6"/>
+  </producedTypes>
+  <name>ИспользоватьПодсистемуМобильныйЛичныйКабинет</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать подсистему мобильный личный кабинет</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

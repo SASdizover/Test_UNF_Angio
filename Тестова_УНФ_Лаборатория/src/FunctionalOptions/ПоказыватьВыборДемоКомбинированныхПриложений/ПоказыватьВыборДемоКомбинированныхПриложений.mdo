@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="385d3258-b6e6-4a62-9c66-2fcf22d59a42">
+  <name>ПоказыватьВыборДемоКомбинированныхПриложений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Показывать выбор демо комбинированных приложений</value>
+  </synonym>
+  <location>Constant.ПоказыватьВыборДемоКомбинированныхПриложений</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Subsystem.Демо</content>
+</mdclass:FunctionalOption>

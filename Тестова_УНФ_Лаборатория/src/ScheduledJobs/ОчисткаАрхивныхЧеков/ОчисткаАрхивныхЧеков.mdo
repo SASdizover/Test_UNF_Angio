@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bcb466c5-8a9f-4c96-bfc0-451b86daf629">
+  <name>ОчисткаАрхивныхЧеков</name>
+  <synonym>
+    <key>ru</key>
+    <value>Очистка архивных чеков</value>
+  </synonym>
+  <methodName>CommonModule.ОбщегоНазначенияРМК.ОчиститьАрхивныеЧеки</methodName>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

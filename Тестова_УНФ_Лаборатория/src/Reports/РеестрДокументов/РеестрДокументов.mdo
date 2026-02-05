@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="262f7c66-919e-4c9d-a47d-2fd7ccaf8f9f">
+  <producedTypes>
+    <objectType typeId="b0106e92-68f0-4109-af60-1ee4ae66102a" valueTypeId="fb4356c2-5604-4626-93c5-ba6a0611d003"/>
+    <managerType typeId="4eafaf2b-01f6-4e6e-83e9-f9390602f80c" valueTypeId="c21cc120-c71c-4aef-a33d-c5c250c93177"/>
+  </producedTypes>
+  <name>РеестрДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Реестр документов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.РеестрДокументов.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <variantsStorage>SettingsStorage.ХранилищеВариантовОтчетов</variantsStorage>
+  <templates uuid="e1f4321b-4f11-4659-a25b-6813f1adec24">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

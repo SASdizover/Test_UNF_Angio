@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f57b7171-eda1-4275-8201-810e7c55894b">
+  <producedTypes>
+    <objectType typeId="401dd1e1-7f1a-468b-b8fd-0c7a72b37a4a" valueTypeId="78e3bdc2-7aca-451b-bce4-c7f0e0699541"/>
+    <managerType typeId="fcdd63bf-96b3-4bca-aca7-c0f4332c15fc" valueTypeId="22f47558-5077-4ed2-b188-7bbb8d1d5189"/>
+  </producedTypes>
+  <name>БизнесПриложения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Бизнес приложения</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <forms uuid="c8c657d2-b3fb-4ef6-b415-b6bc9c1c00b3">
+    <name>ОповещениеОНовомПриложении</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оповещение о новом приложении</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="ebaad9e6-0a00-4e49-8b17-a080fa3004f2">
+    <name>ВыборДемоПриложений</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выбор демо приложений</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <commands uuid="593bdad5-574c-4b05-aabe-4e5dc99918ae">
+    <name>ПоказатьВыборДемоПриложений</name>
+    <synonym>
+      <key>ru</key>
+      <value>Показать выбор демо приложений</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <commandParameterType/>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:DataProcessor>

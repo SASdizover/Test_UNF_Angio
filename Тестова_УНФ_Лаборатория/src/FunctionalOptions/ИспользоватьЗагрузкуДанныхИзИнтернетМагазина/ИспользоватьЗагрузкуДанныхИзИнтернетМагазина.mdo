@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="76791497-e7b3-4210-8b10-0f8383190feb">
+  <name>ИспользоватьЗагрузкуДанныхИзИнтернетМагазина</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать загрузку данных из интернет-магазина</value>
+  </synonym>
+  <location>Constant.ИспользоватьЗагрузкуДанныхИзИнтернетМагазина</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>DataProcessor.ЗагрузитьДанныеСайта</content>
+</mdclass:FunctionalOption>

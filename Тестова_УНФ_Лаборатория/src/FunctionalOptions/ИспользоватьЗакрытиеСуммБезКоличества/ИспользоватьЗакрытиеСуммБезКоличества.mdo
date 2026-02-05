@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dd34a264-0beb-4389-b8db-e12732a6a541">
+  <name>ИспользоватьЗакрытиеСуммБезКоличества</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать закрытие сумм без количества</value>
+  </synonym>
+  <location>Constant.ИспользоватьЗакрытиеСуммБезКоличества</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

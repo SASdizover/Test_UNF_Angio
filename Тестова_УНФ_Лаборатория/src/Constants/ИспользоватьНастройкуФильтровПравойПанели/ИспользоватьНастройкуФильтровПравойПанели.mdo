@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="206ff6fa-2db4-4c3a-a334-79c62dfc015b">
+  <producedTypes>
+    <managerType typeId="ad4ab287-abfb-4aa0-ba5f-a944e3442ab2" valueTypeId="cdf590c8-0c69-4f4f-8908-086585dac595"/>
+    <valueManagerType typeId="abf09e74-c65c-42f3-b8c3-021603415407" valueTypeId="4dd7f86b-5f6a-45c7-a8da-f6a96911a45a"/>
+    <valueKeyType typeId="4be8f41e-c7ba-44f0-b9bc-682fb5d5f9bf" valueTypeId="b388d2ba-c0f0-4c96-8af5-c72a2b636fe7"/>
+  </producedTypes>
+  <name>ИспользоватьНастройкуФильтровПравойПанели</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать настройку фильтров правой панели</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

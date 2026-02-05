@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a0627ebd-32d4-4967-a683-d5017b302c5b">
+  <name>НДСприУСНВнедрение</name>
+  <synonym>
+    <key>ru</key>
+    <value>НДС при УСН внедрение</value>
+  </synonym>
+  <content>CommonModule.УчетНДСОтчетыПереопределяемый</content>
+  <content>CommonTemplate.КнигаПокупок534</content>
+  <content>CommonPicture.ПанельНастроек</content>
+  <content>Enum.СтавкиНДС</content>
+  <content>CommonModule.УчетНДСУНФ</content>
+  <content>Enum.ВидыЦенностей</content>
+  <content>CommonModule.УчетНДСУНФВызовСервераПовтИсп</content>
+  <content>CommonModule.ЗаполнениеРасшифровкаРегламентированнойОтчетности</content>
+  <content>CommonTemplate.ЖурналУчетаСчетовФактур534</content>
+  <content>StyleItem.БыстрыеОтборыФонГруппы</content>
+  <content>CommonModule.УчетНДСПереопределяемый</content>
+  <content>CommonTemplate.КнигаПродаж534</content>
+  <content>InformationRegister.НастройкиУчетаНДС</content>
+  <content>AccumulationRegister.НДСАвансыПолученные</content>
+  <content>AccumulationRegister.НДСПредъявленныйРеализация0</content>
+  <content>AccumulationRegister.НДСРеализация0</content>
+  <content>AccumulationRegister.НДСАвансыВыданные</content>
+  <content>Document.ФормированиеЗаписейКнигиПродаж</content>
+  <content>Document.ФормированиеЗаписейКнигиПокупок</content>
+  <content>Enum.ВидыАгентскихДоговоров</content>
+  <content>FunctionalOption.ПлательщикНДСПрименяющийУСН</content>
+  <content>Enum.СобытияНДСАвансы</content>
+  <content>AccumulationRegister.НДСПредъявленный</content>
+  <content>FunctionalOption.ПрименяетсяОсвобождениеОтУплатыНДС</content>
+  <content>AccumulationRegister.НДСАвансыПоДоговорамКомиссии</content>
+  <content>Document.ДокументРасчетовСКонтрагентом</content>
+  <content>Document.ОтражениеНДСКВычету</content>
+  <content>Enum.СпособыУчетаНДС</content>
+  <content>Enum.РолиУчастниковСделкиДокументаПоТребованиюФНС</content>
+  <content>Document.ПодтверждениеНулевойСтавкиНДС</content>
+  <content>Document.ПодтверждениеОплатыНДСВБюджет</content>
+  <content>Document.СписаниеНДС</content>
+  <content>Document.ЗаявлениеОВвозеТоваров</content>
+  <content>Enum.СубъектыГражданскоПравовыхОтношений</content>
+  <content>Enum.НДСВидНачисления</content>
+  <content>Role.ДобавлениеИзменениеОтчетаДекларацияНДС</content>
+  <content>Role.ПросмотрОтчетаДекларацияНДС</content>
+  <content>CommonTemplate.КнигаПродаж1448</content>
+  <content>CommonTemplate.СведенияИзСчетовФактур2025Кв1</content>
+  <content>Enum.ПорядокРегистрацииСчетовФактурНаАванс</content>
+  <content>DataProcessor.РегистрацияСчетовФактурНаАванс</content>
+  <content>FunctionalOption.ПорядокРегистрацииСчетовФактурНаАванс</content>
+</mdclass:Subsystem>

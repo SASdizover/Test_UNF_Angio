@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="411d25ae-2123-446f-9dd1-7b4911b5bd51">
+  <name>Услуги</name>
+  <synonym>
+    <key>ru</key>
+    <value>Услуги</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.РазделРаботы</picture>
+  </picture>
+  <content>Constant.ИспользоватьПодсистемуУслуги</content>
+  <content>FunctionalOption.ИспользоватьПодсистемуУслуги</content>
+  <content>CommonPicture.ПодсистемаУслуги</content>
+  <subsystems>Задания</subsystems>
+  <subsystems>Планирование</subsystems>
+  <subsystems>Работы</subsystems>
+  <subsystems>Справочники</subsystems>
+</mdclass:Subsystem>

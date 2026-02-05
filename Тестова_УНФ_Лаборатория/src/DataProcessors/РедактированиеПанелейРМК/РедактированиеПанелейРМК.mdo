@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dbc1abb0-3abd-41e4-b5d6-00863bb71bd6">
+  <producedTypes>
+    <objectType typeId="fe49d8f2-66cd-4157-8eb6-0c3d53459320" valueTypeId="09f35f6d-01ff-4038-9f10-147601b5a8f7"/>
+    <managerType typeId="8d94917d-81a0-460f-9ab3-b2d03684327e" valueTypeId="6dcfcf38-6ad0-46a1-b8ee-db1f7662c806"/>
+  </producedTypes>
+  <name>РедактированиеПанелейРМК</name>
+  <synonym>
+    <key>ru</key>
+    <value>Редактирование панелей РМК</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.РедактированиеПанелейРМК.Form.ФормаРедактированияПанели</defaultForm>
+  <forms uuid="f0f30dbd-8dac-491e-8219-a280b9f40568">
+    <name>ФормаРедактированияПанели</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма редактирования панели</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

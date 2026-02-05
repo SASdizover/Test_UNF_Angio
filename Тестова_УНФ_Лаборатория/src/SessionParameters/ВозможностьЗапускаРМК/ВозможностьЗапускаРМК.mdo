@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:SessionParameter xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2b454a8f-1d85-4316-88c5-be75dc4564f7">
+  <name>ВозможностьЗапускаРМК</name>
+  <synonym>
+    <key>ru</key>
+    <value>Возможность запуска РМК</value>
+  </synonym>
+  <type>
+    <types>FixedStructure</types>
+  </type>
+</mdclass:SessionParameter>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ea732da9-9cb2-4c49-a40d-63fa4ad9f40a">
+  <name>УчетНДСУНФВызовСервераПовтИсп</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учет НДСУНФВызов сервера повт исп</value>
+  </synonym>
+  <server>true</server>
+  <serverCall>true</serverCall>
+  <returnValuesReuse>DuringSession</returnValuesReuse>
+</mdclass:CommonModule>

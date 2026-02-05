@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3b0e5727-d4bc-407d-92cb-5d35663a0b24">
+  <producedTypes>
+    <managerType typeId="131351f3-6ca1-497e-bd5d-4212cc874293" valueTypeId="bd28620a-630f-45d0-927a-8b5b5271d0a4"/>
+    <valueManagerType typeId="0670475a-5770-4a21-ac01-1297caf02396" valueTypeId="2cc42bcf-c642-4f00-b985-0411bd4ffa58"/>
+    <valueKeyType typeId="359cd76f-1232-4b8e-b747-cfa0add24561" valueTypeId="9ac30907-8308-40ef-afb4-69f0a6af4adc"/>
+  </producedTypes>
+  <name>ОтображатьСодержаниеДокументаВСписке</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать содержание документа в списке</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="83d29efd-9495-45f4-a3cc-d08797c2baf7">
+  <producedTypes>
+    <selectionType typeId="b44f6a40-1e8b-42c3-af7f-5580f70ffe7f" valueTypeId="7f6f4a49-bb4c-4d55-bd5d-19f41d8d7efb"/>
+    <listType typeId="9f8acc1b-f0a7-4d41-99eb-96ef91183e14" valueTypeId="033df859-2419-41a3-9e9e-8e43ddc13978"/>
+    <managerType typeId="8b157802-c6f0-4376-8458-5a8efc891d15" valueTypeId="78359312-ebe8-4486-af59-5f6689bfe824"/>
+    <recordSetType typeId="2c6cc8cd-a662-4f90-9114-957637345021" valueTypeId="f42cc193-2510-4a14-902f-2205ac69f2d1"/>
+    <recordKeyType typeId="91a334c9-20d7-43b8-8b15-3dbe3b00e688" valueTypeId="a859cb8a-82a4-44bb-8cd2-45d218f3b871"/>
+    <recordType typeId="28411e78-97e8-4b64-b123-868eeb574bfe" valueTypeId="29e9e6ad-5848-4d47-8eee-259a5a1bf8c7"/>
+    <recordManagerType typeId="f28cefa3-9d71-4eee-bd36-2ac4f7e5b9af" valueTypeId="c0b142fd-a545-4092-a3ee-c8214da1b17a"/>
+  </producedTypes>
+  <name>НастройкиИнтеграцииСБухгалтерией</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройки интеграции с бухгалтерией</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="3f09e8b1-0284-48d6-b5d9-0713cd985941">
+    <name>Использование</name>
+    <synonym>
+      <key>ru</key>
+      <value>Использование</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="f5d645de-8451-428c-b19a-1a8948d9f02b">
+    <name>АдресПриложения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Адрес приложения</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </resources>
+  <resources uuid="dce625c1-0d0c-4aab-9a76-06af6f10805e">
+    <name>НомерОбласти</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номер области</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>7</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="28a80eeb-959d-4111-9a7f-b7e7168a3066">
+    <name>ВнешняяУчетнаяСистема</name>
+    <synonym>
+      <key>ru</key>
+      <value>Внешняя учетная система</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+</mdclass:InformationRegister>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ed05b6f4-6b36-4068-9104-f268b5bca3f9">
+  <name>ДобавлениеИзменениеПричинВозвратов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Добавление и изменение причин возвратов</value>
+  </synonym>
+</mdclass:Role>

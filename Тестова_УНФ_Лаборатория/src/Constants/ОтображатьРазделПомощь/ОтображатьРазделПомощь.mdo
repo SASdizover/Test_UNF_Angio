@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="59284e84-effe-4c54-b9f5-71c548ddd665">
+  <producedTypes>
+    <managerType typeId="105a536b-c7b1-45b6-923e-6604481896a1" valueTypeId="16bff9e5-91fd-4ece-a7e1-772878ff9fa4"/>
+    <valueManagerType typeId="f777f3e8-570f-404c-9985-f00625eeffdb" valueTypeId="0e796401-4199-4ca4-a6ac-d60c9227f326"/>
+    <valueKeyType typeId="defec0c7-e0be-4c16-9537-052d27ebf768" valueTypeId="0d21037f-fe78-41c6-8a82-5a6a1987a526"/>
+  </producedTypes>
+  <name>ОтображатьРазделПомощь</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать раздел помощь</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

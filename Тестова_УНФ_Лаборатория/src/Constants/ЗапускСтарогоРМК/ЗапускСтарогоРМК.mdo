@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b163dcb5-a13d-487a-8e52-e1db68d7ded5">
+  <producedTypes>
+    <managerType typeId="f0957c55-e9e2-490e-87fc-c1b415852300" valueTypeId="06b87631-f091-447a-8d5b-f615eeb30a7b"/>
+    <valueManagerType typeId="5a5a0dde-f398-4105-809c-d16b4af32445" valueTypeId="40dacef0-e173-4c32-b6ce-6806eddc92f6"/>
+    <valueKeyType typeId="c7c0b3a3-f207-4d48-8c34-c06998624687" valueTypeId="7901a112-89db-47f6-9d36-39f4e4466eb5"/>
+  </producedTypes>
+  <name>ЗапускСтарогоРМК</name>
+  <synonym>
+    <key>ru</key>
+    <value>Запуск старого РМК</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>CommonForm.ЗапускСтарогоРМК</defaultForm>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

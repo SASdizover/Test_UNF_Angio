@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="69818629-9f61-40eb-aaac-71843fb9a9e1">
+  <name>ОтображатьРеквизитыНалогообложения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать реквизиты налогообложения</value>
+  </synonym>
+  <location>Constant.ОтображатьРеквизитыНалогообложения</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Catalog.Организации.Attribute.КодНалоговогоОрганаПолучателя</content>
+  <content>Catalog.Организации.Attribute.ДатаРегистрации</content>
+  <content>Catalog.Организации.Attribute.ДатаЗакрытия</content>
+  <content>Catalog.Организации.Attribute.КрупнейшийНалогоплательщик</content>
+  <content>Catalog.Организации.Attribute.НаименованиеПлательщикаПриПеречисленииНалогов</content>
+  <content>Catalog.Организации.Attribute.КодПоОКАТО</content>
+  <content>Catalog.Организации.Attribute.КодПоОКПО</content>
+  <content>Catalog.Организации.Attribute.КодПоОКТМО</content>
+  <content>Catalog.Организации.Attribute.КодОрганаФСС</content>
+  <content>Catalog.Организации.Attribute.ОГРН</content>
+  <content>Catalog.Организации.Attribute.СвидетельствоДатаВыдачи</content>
+  <content>Catalog.Организации.Attribute.СвидетельствоСерияНомер</content>
+  <content>Catalog.Организации.Attribute.КодОКВЭД</content>
+  <content>Catalog.Организации.Attribute.НаименованиеОКВЭД</content>
+  <content>Catalog.Организации.Attribute.КодОКВЭД2</content>
+  <content>Catalog.Организации.Attribute.НаименованиеОКВЭД2</content>
+  <content>Catalog.Организации.Attribute.КодОКОПФ</content>
+  <content>Catalog.Организации.Attribute.НаименованиеОКОПФ</content>
+  <content>Catalog.Организации.Attribute.КодОКФС</content>
+  <content>Catalog.Организации.Attribute.НаименованиеОКФС</content>
+  <content>Catalog.Организации.Attribute.РайонныйКоэффициентРФ</content>
+  <content>Catalog.Организации.Attribute.КодОрганаПФР</content>
+  <content>Catalog.Организации.Attribute.РегистрационныйНомерФСС</content>
+  <content>Catalog.Организации.Attribute.СтраховойНомерПФР</content>
+  <content>Catalog.Организации.Attribute.РегистрационныйНомерПФР</content>
+  <content>Catalog.Организации.Attribute.НаименованиеТерриториальногоОрганаФСС</content>
+  <content>Catalog.Организации.Attribute.НаименованиеТерриториальногоОрганаПФР</content>
+  <content>Catalog.Организации.Attribute.КодПодчиненностиФСС</content>
+  <content>Catalog.Организации.Attribute.ДополнительныйКодФСС</content>
+  <content>Catalog.Организации.Attribute.КодОрганаФСГС</content>
+  <content>Catalog.Контрагенты.Attribute.СтранаРегистрации</content>
+  <content>Catalog.Контрагенты.Attribute.КодПоОКПО</content>
+  <content>Catalog.Контрагенты.Attribute.РегистрационныйНомер</content>
+  <content>Catalog.Контрагенты.Attribute.СвидетельствоДатаВыдачи</content>
+  <content>Catalog.Контрагенты.Attribute.СвидетельствоСерияНомер</content>
+  <content>Catalog.Организации.Attribute.РегистрационныйНомерПФР_ИП</content>
+  <content>Catalog.Организации.Attribute.РегистрационныйНомерСФР</content>
+  <content>Catalog.Организации.Attribute.ИПРегистрационныйНомерСФР</content>
+  <content>Catalog.Организации.Attribute.РегистрацияВНалоговомОргане</content>
+</mdclass:FunctionalOption>

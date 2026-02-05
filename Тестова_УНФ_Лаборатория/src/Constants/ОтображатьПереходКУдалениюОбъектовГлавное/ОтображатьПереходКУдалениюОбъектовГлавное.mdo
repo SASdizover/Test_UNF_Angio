@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e2ccdd3b-2564-476c-b530-27a5fbd25094">
+  <producedTypes>
+    <managerType typeId="b7a5adcd-755f-4601-968a-54f9c32d1a1b" valueTypeId="c6f2c65e-7dc7-4621-b967-7aa734fc51a7"/>
+    <valueManagerType typeId="99a14362-4d9f-41c2-9d1b-ee3ea5c70053" valueTypeId="d7defadf-13e7-42fd-a53a-481d4c3c91e2"/>
+    <valueKeyType typeId="8fc81d92-faf1-4b18-a2b7-b86eecc465be" valueTypeId="06df856d-bbd5-4b01-8bfa-c2d244a884d3"/>
+  </producedTypes>
+  <name>ОтображатьПереходКУдалениюОбъектовГлавное</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать переход к удалению объектов главное</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

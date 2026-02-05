@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="605d625b-7af0-4377-9eba-42aaa12c3216">
+  <producedTypes>
+    <managerType typeId="6b10464b-90a4-4283-8114-42a078d855df" valueTypeId="44dcc556-6eb6-4230-98ff-56b80bb037ba"/>
+    <valueManagerType typeId="1e49519d-c5b6-49fd-8a88-74c2e59f73c5" valueTypeId="f80f7eca-6cb1-499b-a19a-9909f66c806b"/>
+    <valueKeyType typeId="27fba209-c4fb-4afd-960c-9952128f2fbc" valueTypeId="59b999ed-402a-40ef-8926-e2542f9cc016"/>
+  </producedTypes>
+  <name>ИспользоватьЗагрузкуДанныхИзУТ103</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать загрузку данных из УТ 10.3</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

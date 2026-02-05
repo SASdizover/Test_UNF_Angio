@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ebf65d71-2054-4d3e-907a-02983e702727">
+  <producedTypes>
+    <managerType typeId="1d66f79c-d8e9-48a9-8472-dc64f6e58959" valueTypeId="dc7e545c-d1d0-41de-9266-99dc9105ef35"/>
+    <valueManagerType typeId="5bb6ccdc-32a2-4d22-af34-a413434a6b19" valueTypeId="42cd5232-fdd2-4c3d-9245-e0844d8c5568"/>
+    <valueKeyType typeId="af6a5db1-6bff-4967-aa1c-102a2f4e61b3" valueTypeId="d9e4053c-6018-4b51-b25a-27c701e3b5d5"/>
+  </producedTypes>
+  <name>ИспользоватьПростуюКоманднуюПанельВЗаказеПокупателя</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать простую командную панель в заказе покупателя</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0512b84b-ef1c-47d8-b6bd-ccccdf1e1d5a">
+  <producedTypes>
+    <managerType typeId="0b3ff57f-9763-483f-8bef-d2ef7f0f6075" valueTypeId="b70cc1d1-d124-452d-ac80-4db30ffc93a3"/>
+    <valueManagerType typeId="8b00d118-6a28-4069-ad08-1f0e1e7d90ce" valueTypeId="e541fb40-3316-4845-bdbb-2e72e0809744"/>
+    <valueKeyType typeId="fcb53f22-e2e4-4f4b-b10f-37fea331832a" valueTypeId="2885d363-40e5-4ce7-a22b-6953cce98834"/>
+  </producedTypes>
+  <name>ИспользоватьЗагрузкуДанныхИзРТ23</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать загрузку данных из Розницы 2.3</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

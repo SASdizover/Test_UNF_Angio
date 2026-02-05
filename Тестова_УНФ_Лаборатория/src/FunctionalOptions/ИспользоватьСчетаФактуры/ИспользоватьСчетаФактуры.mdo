@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="06f67faa-398c-44e2-9cfc-3b8ecbbb010b">
+  <name>ИспользоватьСчетаФактуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать счета фактуры</value>
+  </synonym>
+  <location>Constant.ИспользоватьСчетаФактуры</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Document.СчетФактура</content>
+  <content>Document.СчетФактураПолученный</content>
+  <content>Document.СчетФактура.Command.ОткрытьСчетаФактуры</content>
+  <content>Document.СчетФактура.Command.СоздатьИзСписка</content>
+  <content>Document.СчетФактура.Command.СчетФактураСуммоваяРазница</content>
+  <content>Document.СчетФактураПолученный.Command.ОткрытьСчетаФактурыПолученные</content>
+  <content>Document.СчетФактураПолученный.Command.СоздатьИзСписка</content>
+  <content>Document.СчетФактураПолученный.Command.СчетФактураПолученныйСуммоваяРазница</content>
+</mdclass:FunctionalOption>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b48a5644-8877-4a32-986b-fc7f54a9dda7">
+  <name>ИспользоватьЗагрузкуДанныхИзБП3</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать загрузку данных из БП 3.0</value>
+  </synonym>
+  <location>Constant.ИспользоватьЗагрузкуДанныхИзБП3</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>DataProcessor.ЗагрузкаДанныхИзБП3</content>
+</mdclass:FunctionalOption>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7b14838a-6731-4e45-99dc-ff615da95109">
+  <name>ИспользоватьЗагрузкуДанныхИзУТ103</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать загрузку данных из УТ 10.3</value>
+  </synonym>
+  <location>Constant.ИспользоватьЗагрузкуДанныхИзУТ103</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>DataProcessor.ЗагрузкаДанныхИзУТ103</content>
+</mdclass:FunctionalOption>

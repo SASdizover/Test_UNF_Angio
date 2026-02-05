@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e6d59c53-3fb0-4dd3-b159-133a35593af0">
+  <producedTypes>
+    <managerType typeId="1f42d637-0257-4d55-9a31-3603c53a4277" valueTypeId="f40cb568-942b-4ad3-9cd2-e5776adfbffa"/>
+    <valueManagerType typeId="68e2e564-c8cd-4e50-ad89-6b184495f840" valueTypeId="9f5a4c77-4bd5-4867-abc5-e757915a0031"/>
+    <valueKeyType typeId="368bf327-bbe6-4d28-b11f-950895984a60" valueTypeId="ac1362b3-df30-4d27-a51f-76597f5af497"/>
+  </producedTypes>
+  <name>ОтображатьВыборВидаБизнеса</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать выбор вида бизнеса</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

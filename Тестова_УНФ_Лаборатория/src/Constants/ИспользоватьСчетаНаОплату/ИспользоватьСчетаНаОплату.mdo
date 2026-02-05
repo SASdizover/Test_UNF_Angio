@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6fb364bb-3527-44c4-a521-a0960c75558b">
+  <producedTypes>
+    <managerType typeId="d5507c04-c9ba-4cd8-81d1-a851a0d39f1f" valueTypeId="09c93c39-17fe-45bb-9c34-caa1f21a69a9"/>
+    <valueManagerType typeId="2ffa0f0c-75d4-4d52-bdb3-3509a180a5be" valueTypeId="7475265c-257b-4c56-99ef-e8e4f20ff07f"/>
+    <valueKeyType typeId="68e48d48-0802-43f6-8c4f-e48848704f72" valueTypeId="772fb92e-2b7e-4222-b76e-62ea3219939a"/>
+  </producedTypes>
+  <name>ИспользоватьСчетаНаОплату</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать счета на оплату</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

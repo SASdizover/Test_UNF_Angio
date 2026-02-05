@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="870c0731-58f4-4b9f-98e8-e18baf1cb0cf">
+  <producedTypes>
+    <managerType typeId="c76448a8-b36f-43e9-a496-6304c3b008f5" valueTypeId="f8311cea-8636-4d9d-ac62-afd1bf16e709"/>
+    <valueManagerType typeId="aa241259-1ed5-4b93-ac76-966e30e32474" valueTypeId="914c1ac7-6595-42d8-a207-41c1589d2ba2"/>
+    <valueKeyType typeId="6601b5c2-1211-414a-bed5-bc2d16679a46" valueTypeId="b2e20103-dd64-4308-b2fa-f50544ef45bc"/>
+  </producedTypes>
+  <name>ИспользоватьПодсистемуРозница</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать подсистему розница</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

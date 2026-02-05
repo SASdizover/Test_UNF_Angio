@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1ac34f9f-1f47-425f-9a9a-3970d696a0c6">
+  <name>ФункциональныеОпцииУНФ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Функциональные опции УНФ</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

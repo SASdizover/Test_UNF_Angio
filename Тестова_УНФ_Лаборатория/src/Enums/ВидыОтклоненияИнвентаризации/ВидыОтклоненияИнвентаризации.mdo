@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d0f74fe6-a9d8-40cd-abdf-5250960f102a">
+  <producedTypes>
+    <refType typeId="56b6e31c-4cc0-45b9-84fb-43a952b8b318" valueTypeId="90114979-b042-4fca-bb85-4de911c61080"/>
+    <listType typeId="f65594a0-2ed5-4c4a-b613-c5ee37e6703f" valueTypeId="4dc39d99-d5dd-443b-9f57-7ae34619613e"/>
+    <managerType typeId="57e8ef92-f0f8-465d-b7c3-a6b9a00659a5" valueTypeId="70781bd6-990f-4158-a6e5-d5844f6dbae0"/>
+  </producedTypes>
+  <name>ВидыОтклоненияИнвентаризации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды отклонения инвентаризации</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="bd6a1d7e-9e71-447d-a441-7eb99d3467b0">
+    <name>Излишки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Только излишки</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="76288648-5db1-4b06-bd14-6676bb232c79">
+    <name>Недостачи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Только недостачи</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="bae1b2e1-17ba-427c-8c8c-57520dc4fc20">
+    <name>ИзлишкиИНедостачи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Излишки и недостачи</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7134e9e6-12e7-4352-a79c-17f866888d75">
+    <name>БезОтклонений</name>
+    <synonym>
+      <key>ru</key>
+      <value>Без отклонений</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0ed817ce-5b84-4341-ae8f-b10f6a9e73b2">
+  <name>ОтображатьСтраницаПродуктаНаСайте1С</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать страница продукта на сайте1 С</value>
+  </synonym>
+  <location>Constant.ОтображатьСтраницаПродуктаНаСайте1С</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>CommonCommand.СтраницаПродуктаНаСайте1С</content>
+</mdclass:FunctionalOption>

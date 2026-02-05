@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0ebe301c-5217-4863-9260-54143866b905">
+  <producedTypes>
+    <managerType typeId="e4d0d694-bdf0-4a7b-9525-5c734dbb5434" valueTypeId="bf6224d1-dde1-48e6-a4af-ed36f2927b4c"/>
+    <valueManagerType typeId="e2527a03-70d8-404d-956e-b9b5b0440b6a" valueTypeId="835c0c74-632e-4118-857f-2fbfee3178ea"/>
+    <valueKeyType typeId="b731b20e-d08d-462a-a86d-63fc2a5f9a8c" valueTypeId="bbde9fe4-4272-41c2-af07-04a486e60336"/>
+  </producedTypes>
+  <name>ИспользоватьСервисыИнтеграций</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать сервисы интеграций</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

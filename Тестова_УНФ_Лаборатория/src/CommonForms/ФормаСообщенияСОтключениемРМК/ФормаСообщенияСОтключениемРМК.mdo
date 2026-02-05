@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f12d3dae-7b92-4b5a-849d-7bb2fcdf099e">
+  <name>ФормаСообщенияСОтключениемРМК</name>
+  <synonym>
+    <key>ru</key>
+    <value>Форма сообщения с отключением РМК</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+</mdclass:CommonForm>

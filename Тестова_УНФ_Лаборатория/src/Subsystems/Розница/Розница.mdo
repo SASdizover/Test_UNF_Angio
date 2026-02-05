@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d6fedfef-8b2a-4807-b739-39af772ba3b4">
+  <name>Розница</name>
+  <synonym>
+    <key>ru</key>
+    <value>Розница</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.ПодсистемаРозница</picture>
+  </picture>
+  <content>DataProcessor.ПечатьЭтикетокИЦенников</content>
+  <content>FunctionalOption.ИспользоватьПодсистемуРозница</content>
+  <content>Constant.ИспользоватьПодсистемуРозница</content>
+  <content>CommonPicture.ПодсистемаРозница</content>
+  <subsystems>Аналитика</subsystems>
+  <subsystems>Посетители</subsystems>
+  <subsystems>РозничныеПродажи</subsystems>
+</mdclass:Subsystem>

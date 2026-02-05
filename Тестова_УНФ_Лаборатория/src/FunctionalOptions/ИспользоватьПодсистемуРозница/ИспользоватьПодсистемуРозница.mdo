@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c2f635ad-7e87-4142-a603-7618d698500c">
+  <name>ИспользоватьПодсистемуРозница</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать подсистему розница</value>
+  </synonym>
+  <location>Constant.ИспользоватьПодсистемуРозница</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Subsystem.Розница</content>
+</mdclass:FunctionalOption>

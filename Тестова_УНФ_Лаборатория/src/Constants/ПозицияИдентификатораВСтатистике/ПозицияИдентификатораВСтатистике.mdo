@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="11f12061-f1df-46f1-a3fe-e82ef29f9b9e">
+  <producedTypes>
+    <managerType typeId="fdccab39-c2df-4dfc-b86b-4dccf4e7f65d" valueTypeId="0a08d9a6-879c-4b22-b2ab-e7185a6afb25"/>
+    <valueManagerType typeId="cc2a813e-73b1-46cf-ba78-04a85b12f664" valueTypeId="1e22d9cd-c318-4873-a636-1763039e4add"/>
+    <valueKeyType typeId="8d11051e-0f48-44f2-b36e-962c46c53a7b" valueTypeId="71a36a35-1e86-43b8-a533-11f103e9e524"/>
+  </producedTypes>
+  <name>ПозицияИдентификатораВСтатистике</name>
+  <synonym>
+    <key>ru</key>
+    <value>Позиция идентификатора в статистике</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>1</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

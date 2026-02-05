@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dcb7e7e8-3860-4441-babb-58fb5e5752ea">
+  <name>ЗапускСтарогоРМК</name>
+  <synonym>
+    <key>ru</key>
+    <value>Запуск старого РМК</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+</mdclass:CommonForm>

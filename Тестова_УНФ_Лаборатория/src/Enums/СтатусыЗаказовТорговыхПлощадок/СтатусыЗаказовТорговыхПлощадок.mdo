@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="909e63a2-1767-4f6c-b8ac-71652935df29">
+  <producedTypes>
+    <refType typeId="ace4a301-ef60-422d-8437-03f434209a07" valueTypeId="4aaa22de-0ac5-4d15-92f1-3eb745895de0"/>
+    <listType typeId="4e64de7f-979b-4d8a-b105-9e189ff900c9" valueTypeId="2b1c9507-3608-43bc-9990-e4365029494e"/>
+    <managerType typeId="c03e4afe-75c7-4a91-ae1c-0da4b0af4aba" valueTypeId="28748386-ec0d-4a2f-88c9-73988dc92943"/>
+  </producedTypes>
+  <name>СтатусыЗаказовТорговыхПлощадок</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы заказов торговых площадок</value>
+  </synonym>
+  <synonym>
+    <key>en</key>
+    <value>Marketplaces order statuses</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="506ccc61-b57e-4a6e-8e33-d4e0f64df7b2">
+    <name>ОжидаетСборки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ожидает сборки</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Awaits picking</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="c7b78359-1e90-4a9b-a23d-1d8f1bf1e2f0">
+    <name>ГотовКОтгрузке</name>
+    <synonym>
+      <key>ru</key>
+      <value>Готов к отгрузке</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Ready to ship</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f88abdd6-a414-441b-ab21-2b481bae7283">
+    <name>ПринятВДоставку</name>
+    <synonym>
+      <key>ru</key>
+      <value>Принят в доставку</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Received by delivery service</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e10f2440-9337-47fd-9879-cb6c3cf8afe3">
+    <name>Доставляется</name>
+    <synonym>
+      <key>ru</key>
+      <value>Доставляется</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Delivery in progress</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="8d45b64d-9aeb-475a-a3e5-92c77c8861f6">
+    <name>ВПунктеВыдачи</name>
+    <synonym>
+      <key>ru</key>
+      <value>В пункте выдачи</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>At pickup point</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="31da563f-fb46-426f-bd30-b0cd9c1c1e6b">
+    <name>Доставлен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Доставлен</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Delivered</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="6859a1ee-676f-4da7-b0e4-fa0135cfb40c">
+    <name>Возвращен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Возвращен</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Returned</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="bbcd9d26-a380-4105-8606-c192dd637875">
+    <name>Отменен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отменен</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Canceled</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

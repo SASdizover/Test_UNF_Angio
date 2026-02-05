@@ -1,0 +1,601 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ee63e930-c7ec-4c43-b006-6f9296c67e84">
+  <producedTypes>
+    <selectionType typeId="6049e66d-2457-4c0e-8adc-ace29035bfa8" valueTypeId="522cc123-221e-4f50-b23b-112a41ab1f97"/>
+    <listType typeId="4f72d1b1-e85d-4dcf-9278-153e20eca4bd" valueTypeId="cd256ce2-3352-40f6-a009-8c9b72ebf631"/>
+    <managerType typeId="8f87c56b-40fc-4b92-9d8b-72ad058f7f2d" valueTypeId="a04c2b0b-fa12-4333-87c7-b671ee0558c3"/>
+    <recordSetType typeId="602ef558-af25-436e-8162-91c8c7b9bca1" valueTypeId="e80ab52c-9fe9-4c31-b3c3-1ee6d509ce79"/>
+    <recordKeyType typeId="f69a9e33-1bbe-457b-9af6-dee0813aa0c4" valueTypeId="ac63b78d-584c-4d3c-8145-1a3dbb2559b5"/>
+    <recordType typeId="1fcbfb98-c598-42b2-ab92-f008827be905" valueTypeId="8be38484-f89f-4ab7-9561-6b0d2b0ac8f8"/>
+    <recordManagerType typeId="01841707-d423-4cb4-86a9-00e3d76d817a" valueTypeId="199ddf04-ca7b-486d-b52b-7496946c480e"/>
+  </producedTypes>
+  <name>ЗаказыТорговыхПлощадок</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заказы торговых площадок</value>
+  </synonym>
+  <synonym>
+    <key>en</key>
+    <value>Marketplace orders</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Заказ торговой площадки</value>
+  </recordPresentation>
+  <recordPresentation>
+    <key>en</key>
+    <value>Marketplace order</value>
+  </recordPresentation>
+  <resources uuid="2eb92119-20ad-40a6-bf06-7682bbbe4460">
+    <name>УчетнаяЗапись</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учетная запись</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Account</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УчетныеЗаписиМаркетплейсов</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Учетная запись торговой площадки</value>
+    </toolTip>
+    <toolTip>
+      <key>en</key>
+      <value>Marketplace account</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </resources>
+  <resources uuid="53505724-b166-4557-9ff3-05eea65dcb79">
+    <name>Статус</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Status</value>
+    </synonym>
+    <type>
+      <types>EnumRef.СтатусыЗаказовТорговыхПлощадок</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Статус по данным торговой площадки</value>
+    </toolTip>
+    <toolTip>
+      <key>en</key>
+      <value>Status according to the marketplace data</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </resources>
+  <resources uuid="bd944c7f-adaa-42be-ac9f-9fdacf4288ba">
+    <name>ДатаПлановойОтгрузки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата плановой отгрузки</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Planned shipment date</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Плановая дата отгрузки по данным торговой площадки</value>
+    </toolTip>
+    <toolTip>
+      <key>en</key>
+      <value>Planned shipment date according to the marketplace data</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="751cc4ab-35fe-4354-be52-7fda5e81b40f">
+    <name>ИдентификаторЗаказа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор заказа</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Order ID</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Идентификатор заказа на торговой площадке</value>
+    </toolTip>
+    <toolTip>
+      <key>en</key>
+      <value>Order ID on the marketplace</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </resources>
+  <resources uuid="3e74171d-e645-45c2-8d5a-c00bad790b39">
+    <name>НомерЗаказа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номер заказа</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Order number</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Номер заказа по данным торговой площадки</value>
+    </toolTip>
+    <toolTip>
+      <key>en</key>
+      <value>Order number according to the marketplace data</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <indexing>Index</indexing>
+  </resources>
+  <resources uuid="21c9cca7-0b4f-4022-8d03-186fd635cdb0">
+    <name>НомерОтправления</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номер отправления</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Shipment number</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Номер документа отгрузки по данным торговой площадки</value>
+    </toolTip>
+    <toolTip>
+      <key>en</key>
+      <value>Shipping document number according to the marketplace data</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <indexing>Index</indexing>
+  </resources>
+  <resources uuid="90cd9df8-c87d-4741-a42e-39d80119fc07">
+    <name>ИдентификаторСкладаТорговойПлощадки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор склада торговой площадки</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Marketplace warehouse ID</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </resources>
+  <attributes uuid="510c167b-17ce-47fa-8dea-af8628d4933f">
+    <name>ДатаУстановкиСтатуса</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата установки статуса</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Status setting date</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Дата изменения статуса на торговой площадке</value>
+    </toolTip>
+    <toolTip>
+      <key>en</key>
+      <value>Date when the status was changed on the marketplace</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="4d926818-a60f-46b1-9923-f3bdd5e8d9c7">
+    <name>ДатаСозданияЗаказа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата создания заказа</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Order creation date</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Дата создания заказа по данным торговой площадки</value>
+    </toolTip>
+    <toolTip>
+      <key>en</key>
+      <value>Order creation date according to the marketplace data</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="df3fee30-4a24-468a-9659-e3fe6a599f85">
+    <name>НомерРодительскогоОтправления</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номер родительского отправления</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Parent shipment number</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Номер документа отгрузки по данным торговой площадки, на основании которого создан текущий документ отгрузки</value>
+    </toolTip>
+    <toolTip>
+      <key>en</key>
+      <value>Shipping document number according to the marketplace data, based on which the current shipping document was created</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="baa2b1a2-e120-4106-aa4e-a79ab7c9c753">
+    <name>НаименованиеСкладаТорговойПлощадки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наименование склада торговой площадки</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Marketplace warehouse name</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </attributes>
+  <attributes uuid="a5842a88-5a9d-4d0f-98f0-85f6e6924a7e">
+    <name>ТребуетсяЗаполнениеСведенийПоТоварам</name>
+    <synonym>
+      <key>ru</key>
+      <value>Требуется заполнение сведений по товарам</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Filling goods information is required</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Признак необходимости заполнения сведений по товарам, запрашиваемых торговой площадкой</value>
+    </toolTip>
+    <toolTip>
+      <key>en</key>
+      <value>Indicates whether it is required to fill in goods information requested by the marketplace</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="b972967e-70dc-44fd-8368-a572d26a87ea">
+    <name>ТребуетсяПолучениеЭтикеток</name>
+    <synonym>
+      <key>ru</key>
+      <value>Требуется получение этикеток</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Labels are required</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Признак необходимости запроса этикеток с торговой площадки</value>
+    </toolTip>
+    <toolTip>
+      <key>en</key>
+      <value>Indicates whether it is required to request labels from the marketplace</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:BooleanValue"/>
+  </attributes>
+  <attributes uuid="0a8176eb-08a3-4607-9db8-05706b0227ca">
+    <name>НомерЗаданияПолученияЭтикеток</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номер задания получения этикеток</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Number of label receipt job</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Номер задания получения этикеток на торговой площадке</value>
+    </toolTip>
+    <toolTip>
+      <key>en</key>
+      <value>Number of the job to receive labels on the marketplace</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </attributes>
+  <attributes uuid="415e8d3a-9929-451a-b7d0-c5a9acb3e34f">
+    <name>ОписаниеОшибки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Описание ошибки</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Error description</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </attributes>
+  <dimensions uuid="452ce450-59ce-4fb0-b03f-9f89b7ce2cb2">
+    <name>Заказ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заказ</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Order</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ЗаказПокупателя</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Документ заказа</value>
+    </toolTip>
+    <toolTip>
+      <key>en</key>
+      <value>Order document</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="725a9cb3-402d-4ce5-a126-7c69ca66cd9f">
+    <name>ДокументОтгрузки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ отгрузки</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Shipping document</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.РасходнаяНакладная</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <commands uuid="8332cc0c-251a-432c-bdcc-b9002bc4d2d7">
+    <name>ЗагрузитьЗаказы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загрузить заказы</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Import orders</value>
+    </synonym>
+    <group>FormCommandBarImportant</group>
+    <commandParameterType/>
+    <representation>PictureAndText</representation>
+    <picture xsi:type="core:PictureRef">
+      <picture>CommonPicture.Загрузить</picture>
+    </picture>
+  </commands>
+  <commands uuid="1e4d32b8-0bfe-4051-8d5c-b31170724754">
+    <name>ОбновитьСтатусыЗаказов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обновить статусы заказов</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Update order statuses</value>
+    </synonym>
+    <group>FormCommandBarImportant</group>
+    <commandParameterType/>
+    <representation>PictureAndText</representation>
+    <picture xsi:type="core:PictureRef">
+      <picture>CommonPicture.ОбновлениеВнешнихКомпонентССайта</picture>
+    </picture>
+  </commands>
+  <commands uuid="abe02d9c-6981-4f83-849d-f79386f1328f">
+    <name>ЗагрузитьЗаказыПовторно</name>
+    <synonym>
+      <key>en</key>
+      <value>Import orders</value>
+    </synonym>
+    <synonym>
+      <key>ru</key>
+      <value>Перезаполнить заказы</value>
+    </synonym>
+    <comment>Только перезаполнение существующих в 1С заказов</comment>
+    <group>FormCommandBarImportant</group>
+    <commandParameterType/>
+    <representation>PictureAndText</representation>
+    <picture xsi:type="core:PictureRef">
+      <picture>CommonPicture.Загрузить</picture>
+    </picture>
+  </commands>
+</mdclass:InformationRegister>

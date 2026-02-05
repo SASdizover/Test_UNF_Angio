@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2fcf6f0a-9862-4f1f-a49e-1ed18c56586d">
+  <name>ЗначениеУменьшилосьЗеленая</name>
+  <synonym>
+    <key>ru</key>
+    <value>Значение уменьшилось зеленая</value>
+  </synonym>
+</mdclass:CommonPicture>

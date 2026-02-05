@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="efe5d6e2-7f10-4135-860b-7b68348711a2">
+  <name>Видеовстречи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Видеовстречи</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>CommonModule.ВидеовстречиВызовСервера</content>
+  <content>CommonModule.ВидеовстречиКлиентСервер</content>
+  <content>CommonModule.ВидеовстречиКлиент</content>
+  <content>CommonModule.Видеовстречи</content>
+  <content>DataProcessor.СозданиеВидеовстречи</content>
+  <content>DefinedType.ОснованиеВидеовстречи</content>
+  <parentSubsystem>Subsystem.CRM.Subsystem.CRMСлужебный</parentSubsystem>
+</mdclass:Subsystem>

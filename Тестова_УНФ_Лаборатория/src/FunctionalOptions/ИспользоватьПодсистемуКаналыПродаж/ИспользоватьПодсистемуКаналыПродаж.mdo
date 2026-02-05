@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="76209b30-a4d0-48c0-b4fa-8437dadcb72f">
+  <name>ИспользоватьПодсистемуКаналыПродаж</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать подсистему каналы продаж</value>
+  </synonym>
+  <location>Constant.ИспользоватьПодсистемуКаналыПродаж</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>Subsystem.CRM.Subsystem.КаналыПродаж</content>
+  <content>Subsystem.Онлайн.Subsystem.КаналыПродаж</content>
+  <content>DataProcessor.ПанельАдминистрированияИнтеграцийУНФ.Command.КаналыПродаж</content>
+  <content>InformationRegister.ЗаказыПокупателейССайта</content>
+</mdclass:FunctionalOption>

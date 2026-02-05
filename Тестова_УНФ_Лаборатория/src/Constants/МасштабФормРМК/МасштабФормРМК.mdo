@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9674269f-9e63-438f-9de3-6e18d34e0d3b">
+  <producedTypes>
+    <managerType typeId="05ae2bf4-a234-4599-a82d-285e5a208de1" valueTypeId="37b820b3-a40f-4e88-a817-231956d5e36b"/>
+    <valueManagerType typeId="258ada96-3849-4b2f-b48f-ac8496dd9f75" valueTypeId="8b0cf7ef-e094-473a-a177-512c6f47ae39"/>
+    <valueKeyType typeId="068e81f5-d44e-4fb1-a7b3-a7655f987971" valueTypeId="32fc8338-ebbb-4300-b768-1c707e7fb262"/>
+  </producedTypes>
+  <name>МасштабФормРМК</name>
+  <synonym>
+    <key>ru</key>
+    <value>Масштаб форм РМК</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>3</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1e292353-e997-412a-b332-22d385a43c24">
+  <producedTypes>
+    <managerType typeId="270f75ac-47d7-4231-b441-53f02e73b824" valueTypeId="7206344a-30e2-48d7-8ed4-404013c6499f"/>
+    <valueManagerType typeId="2e5e57c8-37ee-4e32-8cea-d07e3927f386" valueTypeId="ca42da67-63d2-429b-8454-4fbea2657eb6"/>
+    <valueKeyType typeId="5f4f1fdf-8e43-4c87-9493-a722aa11b270" valueTypeId="7b5d2b5d-4add-4e34-a2c7-b123f5e477ba"/>
+  </producedTypes>
+  <name>ИспользоватьЧастичныеОплаты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать частичные оплаты</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8444ee80-ecac-4139-9c28-aad63fd4d83a">
+  <name>ПодсистемаБухгалтерия</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подсистема бухгалтерия</value>
+  </synonym>
+</mdclass:Role>

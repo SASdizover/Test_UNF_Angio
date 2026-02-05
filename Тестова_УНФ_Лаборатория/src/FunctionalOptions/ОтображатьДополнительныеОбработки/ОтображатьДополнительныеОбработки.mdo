@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d6dcc07b-bf2f-4bdb-85d7-2cbb9a19d539">
+  <name>ОтображатьДополнительныеОбработки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать дополнительные обработки</value>
+  </synonym>
+  <location>Constant.ОтображатьДополнительныеОбработки</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>CommonCommand.ДополнительныеОбработкиЗакупки</content>
+  <content>CommonCommand.ДополнительныеОбработкиПроизводство</content>
+  <content>CommonCommand.ДополнительныеОбработкиКомпания</content>
+  <content>CommonCommand.ДополнительныеОбработкиНастройки</content>
+  <content>CommonCommand.ДополнительныеОбработкиСклад</content>
+  <content>CommonCommand.ДополнительныеОбработкиАдминистрирование</content>
+  <content>CommonCommand.ДополнительныеОбработкиДеньги</content>
+  <content>CommonCommand.ДополнительныеОбработкиРаботы</content>
+  <content>CommonCommand.ДополнительныеОбработкиАнализ</content>
+  <content>CommonCommand.ДополнительныеОбработкиПерсонал</content>
+  <content>CommonCommand.ДополнительныеОбработкиПродажи</content>
+</mdclass:FunctionalOption>

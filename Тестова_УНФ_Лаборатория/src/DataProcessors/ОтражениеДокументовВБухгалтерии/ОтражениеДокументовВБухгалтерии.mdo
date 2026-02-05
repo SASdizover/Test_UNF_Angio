@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dff01fb8-81ac-473d-9d1c-57f44a8a8021">
+  <producedTypes>
+    <objectType typeId="a592059d-82dc-46c9-87d4-d3fe4fba2a54" valueTypeId="237452f8-4271-46a6-8340-9658d8f1e6bf"/>
+    <managerType typeId="eb61aa51-e6de-4703-a00c-2192b3c5bc71" valueTypeId="9c0b62ef-f120-4d2d-b1c7-447c5535a41c"/>
+  </producedTypes>
+  <name>ОтражениеДокументовВБухгалтерии</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отражение документов в бухгалтерии</value>
+  </synonym>
+  <defaultForm>DataProcessor.ОтражениеДокументовВБухгалтерии.Form.РазделБухгалтерия</defaultForm>
+  <forms uuid="a485455e-60b1-4503-9ead-9fe02de9f0c3">
+    <name>РазделБухгалтерия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Раздел бухгалтерия</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="33a054ac-e8b2-4adf-a43d-d9be67d6acd3">
+    <name>ЖурналОтраженияДокументов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Журнал отражения документов</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="19c2dab0-646e-4f4b-b13e-68a6f80578b3">
+    <name>НастройкиРаздела</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки раздела</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="fce266d3-0985-4e8f-a61b-fbe1904c4b48">
+    <name>ПараметрыПодключенияКВнешнейУчетнойСистеме</name>
+    <synonym>
+      <key>ru</key>
+      <value>Параметры подключения к внешней учетной системе</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <commands uuid="4f47a4f8-7b35-42ce-8dd6-9fef4e68fdf5">
+    <name>РазделБухгалтерия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Раздел Бухгалтерия</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <commandParameterType/>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:DataProcessor>

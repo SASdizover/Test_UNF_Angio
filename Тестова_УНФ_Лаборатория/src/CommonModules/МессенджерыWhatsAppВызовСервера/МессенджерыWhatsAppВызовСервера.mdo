@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2a894b85-a94e-44d8-9028-1dca2606da81">
+  <name>МессенджерыWhatsAppВызовСервера</name>
+  <synonym>
+    <key>ru</key>
+    <value>Мессенджеры whats app вызов сервера</value>
+  </synonym>
+  <server>true</server>
+  <serverCall>true</serverCall>
+</mdclass:CommonModule>

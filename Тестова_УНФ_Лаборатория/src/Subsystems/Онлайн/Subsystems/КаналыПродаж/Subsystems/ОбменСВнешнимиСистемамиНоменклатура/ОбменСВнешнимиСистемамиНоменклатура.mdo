@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="271ebec6-ba1a-40d0-b451-8f75e55f7dae">
+  <name>ОбменСВнешнимиСистемамиНоменклатура</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обмен с внешними системами: Номенклатура</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>CommonModule.ОбменСВнешнимиСистемамиНоменклатура</content>
+  <parentSubsystem>Subsystem.Онлайн.Subsystem.КаналыПродаж</parentSubsystem>
+</mdclass:Subsystem>
